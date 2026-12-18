@@ -80,11 +80,16 @@ def content_words(text: str) -> set:
 
 
 def remove_invalid(text: str, valid: set) -> str:
-    """Drop citation numbers that point to no source: '[2][9]' -> '[2]' when there are 8 sources."""
+    """Drop citation numbers that point to no source ('[2][9]' -> '[2]' with 8 sources), merge repeats
+    ('[4][4][4]' -> '[4]') and remove citations placed before any words at the start of the answer."""
     def fix(match):
         kept = [n for n in parse_citations(match.group(0)) if n in valid]
         return "".join(f"[{n}]" for n in kept)
-    return CITE_RE.sub(fix, text)
+    text = CITE_RE.sub(fix, text)
+    text = re.sub(r"\[\d+\](?:[ \t]*\[\d+\])*",
+                  lambda m: "".join(f"[{n}]" for n in parse_citations(m.group(0))), text)
+    text = re.sub(r"[ \t]+([.,;:])", r"\1", text)
+    return re.sub(r"^(?:\s*\[\d+\])+\s*", "", text).strip()
 
 
 def verify(answer: str, source_texts: list[str], min_support: float = 0.5) -> Verification:

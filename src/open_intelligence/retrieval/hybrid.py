@@ -25,7 +25,9 @@ class HybridResult:
 
 def search(question: str, k: int | None = None, access_levels: list | None = None, use_graph: bool = True,
            use_rerank: bool = True, year_from: int | None = None, year_to: int | None = None,
-           sections: list | None = None, cfg: dict | None = None) -> HybridResult:
+           sections: list | None = None, cfg: dict | None = None,
+           weights: dict | None = None) -> HybridResult:
+    """weights: RRF weight per retriever, e.g. {'graph': 2.0} (the agent uses it for graph questions)."""
     cfg = cfg or vector_retriever.get_config()
     rcfg = cfg["retrieval"]
     k = k or rcfg["rerank_top_k"]
@@ -75,7 +77,7 @@ def search(question: str, k: int | None = None, access_levels: list | None = Non
     result.entities = graph.entities
 
     t0 = time.time()
-    fused = fusion.rrf({"vector": vector_chunks, "graph": graph_chunks}, rrf_k=rcfg["rrf_k"])
+    fused = fusion.rrf({"vector": vector_chunks, "graph": graph_chunks}, rrf_k=rcfg["rrf_k"], weights=weights)
     candidates = fused[: rcfg["rerank_candidates"]]
     result.timings["fuse"] = round(time.time() - t0, 3)
 

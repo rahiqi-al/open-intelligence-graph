@@ -52,6 +52,9 @@ def test_no_answer_is_recognised():
 def test_remove_invalid_citations():
     assert citations.remove_invalid("x [2][9] y [1, 9]", {1, 2}) == "x [2] y [1]"
 
+def test_citations_are_tidied():
+    assert citations.remove_invalid("[1][3] Datasets include A [4][4][4] .", {1, 3, 4}) == "Datasets include A [4]."
+
 
 # ---------------------------------------------------------------- prompt
 def test_prompt_numbers_sources_and_shortens():

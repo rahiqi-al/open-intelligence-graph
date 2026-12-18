@@ -10,13 +10,16 @@ from functools import lru_cache
 from open_intelligence.retrieval.models import RetrievedChunk
 
 
-def rrf(lists: dict[str, list[RetrievedChunk]], rrf_k: int = 60) -> list[RetrievedChunk]:
-    """lists: {'vector': [...], 'graph': [...]} each ranked best first. Returns one list, deduplicated."""
+def rrf(lists: dict[str, list[RetrievedChunk]], rrf_k: int = 60,
+        weights: dict[str, float] | None = None) -> list[RetrievedChunk]:
+    """lists: {'vector': [...], 'graph': [...]} each ranked best first. Returns one list, deduplicated.
+    weights: optional trust per list (default 1.0), e.g. {'graph': 2.0} for relationship questions."""
+    weights = weights or {}
     merged: dict[str, RetrievedChunk] = {}
     scores: dict[str, float] = {}
     for name, chunks in lists.items():
         for rank, chunk in enumerate(chunks, start=1):
-            scores[chunk.chunk_id] = scores.get(chunk.chunk_id, 0.0) + 1.0 / (rrf_k + rank)
+            scores[chunk.chunk_id] = scores.get(chunk.chunk_id, 0.0) + weights.get(name, 1.0) / (rrf_k + rank)
             if chunk.chunk_id not in merged:
                 merged[chunk.chunk_id] = deepcopy(chunk)
                 merged[chunk.chunk_id].extra = dict(chunk.extra)

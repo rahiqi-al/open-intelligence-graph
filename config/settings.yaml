@@ -46,6 +46,14 @@ retrieval:
   rerank_top_k: 8
   max_graph_hops: 2
 
+
+agent:
+  max_retries: 1          # weak retrieval -> rewrite the query and search once more
+  min_top_logit: 0.0      # best reranker score below this = weak retrieval (relevant chunks are usually > 2)
+  graph_weight: 2.0       # RRF weight of graph results for relationship questions
+  max_sub_questions: 3    # comparison questions are split into one search per compared item
+
+
 security:
   access_levels: [public, internal, confidential]   # from least to most restricted
   roles:                                            # role -> access levels it may read
@@ -138,3 +146,4 @@ generation:
   max_chars_per_chunk: 900   # long chunks are cut at a word boundary (shorter prompt = faster on CPU)
   min_support: 0.5           # share of a sentence's words found in its cited sources
   repair_attempts: 1         # if citations are missing, ask the LLM once to rewrite with [n]
+  max_answer_tokens: 350 
