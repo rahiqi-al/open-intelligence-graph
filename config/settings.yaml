@@ -111,3 +111,17 @@ retrieval:
   rerank_top_k: 8            # final chunks (the LLM context on Day 14)
   reranker_model: cross-encoder/ms-marco-MiniLM-L-6-v2
   reranker_max_length: 512
+
+
+generation:
+  ollama_url: http://localhost:11435   # OLLAMA_URL in the environment wins (Docker)
+  model: qwen2.5:3b
+  temperature: 0.1
+  keep_alive: 30m            # Ollama unloads an idle model after 5 min by default; reloading is slow
+  num_ctx: 4096              # must fit system + sources + answer; Ollama's default may be smaller
+  max_answer_tokens: 600
+  timeout_s: 600             # CPU answers can take minutes while extraction also uses Ollama
+  context_chunks: 8          # chunks given to the LLM
+  max_chars_per_chunk: 900   # long chunks are cut at a word boundary (shorter prompt = faster on CPU)
+  min_support: 0.5           # share of a sentence's words found in its cited sources
+  repair_attempts: 1         # if citations are missing, ask the LLM once to rewrite with [n]
