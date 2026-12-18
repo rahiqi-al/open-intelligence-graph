@@ -1,1 +1,2 @@
-ragas
+ragas>=0.4,<0.5
+openai>=1.40

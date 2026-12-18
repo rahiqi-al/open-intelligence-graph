@@ -1,0 +1,12 @@
+.venv
+.git
+.env
+data
+logs
+notebooks
+airflow
+**/__pycache__
+.pytest_cache
+*.egg-info
+*.log
+command.sh
