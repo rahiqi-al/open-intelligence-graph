@@ -75,3 +75,18 @@ def search(client: QdrantClient, name: str, vector: list, k: int = 5, access_lev
     return client.query_points(
         collection_name=name, query=vector, limit=k, query_filter=query_filter, with_payload=True
     ).points
+
+
+
+def search_per_paper(client: QdrantClient, name: str, vector: list, paper_ids: list, per_paper: int = 2,
+                     access_levels: list | None = None) -> dict[int, list]:
+    """Best chunks for each of the given papers (one Qdrant call, grouped by paper_id).
+    Returns {paper_id: [points]}; a paper with no chunks is missing from the result."""
+    if not paper_ids:
+        return {}
+    result = client.query_points_groups(
+        collection_name=name, query=vector, group_by="paper_id", limit=len(paper_ids),
+        group_size=per_paper, with_payload=True,
+        query_filter=build_filter(access_levels=access_levels, paper_ids=paper_ids),
+    )
+    return {int(group.id): group.hits for group in result.groups}

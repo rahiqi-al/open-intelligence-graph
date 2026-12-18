@@ -66,9 +66,10 @@ def attach_papers(chunks: list[RetrievedChunk], conn) -> None:
 
 def retrieve(question: str, k: int | None = None, access_levels: list | None = None,
              year_from: int | None = None, year_to: int | None = None, sections: list | None = None,
-             paper_ids: list | None = None, client=None, conn=None, cfg: dict | None = None
-             ) -> list[RetrievedChunk]:
-    """The top chunks for a question. access_levels=None uses the safe default from settings (public)."""
+             paper_ids: list | None = None, client=None, conn=None, cfg: dict | None = None,
+             vector: list | None = None) -> list[RetrievedChunk]:
+    """The top chunks for a question. access_levels=None uses the safe default from settings (public).
+    vector: the question embedding, if the caller already has it (hybrid search embeds once)."""
     cfg = cfg or get_config()
     rcfg, icfg = cfg["retrieval"], cfg["indexing"]
     k = k or rcfg["vector_top_k"]
@@ -76,7 +77,7 @@ def retrieve(question: str, k: int | None = None, access_levels: list | None = N
     if not question.strip():
         return []
 
-    vector = embedder.embed_query(question, icfg)
+    vector = vector or embedder.embed_query(question, icfg)
     client = client or qdrant_store.get_client()
     points = qdrant_store.search(
         client, icfg["collection"], vector, k=max(k, rcfg["vector_candidates"]),

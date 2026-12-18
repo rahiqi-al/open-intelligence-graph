@@ -93,11 +93,21 @@ extraction:
 
 
 retrieval:
+  # vector (Day 12)
   vector_top_k: 20           # chunks returned by vector retrieval
   vector_candidates: 80      # chunks fetched from Qdrant before filtering (more = more variety)
   max_chunks_per_paper: 2    # so one paper cannot fill all the results
   min_score: 0.45            # cosine similarity; weaker matches are dropped
   default_access_levels: [public]
-  graph_top_k: 20
-  rerank_top_k: 8
-  max_graph_hops: 2
+  # graph (Day 13)
+  graph_top_k: 20            # chunks returned by graph retrieval
+  graph_max_papers: 12       # papers taken from the graph walk
+  graph_papers_per_entity: 25
+  max_graph_hops: 2          # 0 = direct links only, 1 = + related entities, 2 = + citing papers
+  min_entity_key_chars: 3    # shorter names in the question are ignored ("qa")
+  # fusion + rerank (Day 13)
+  rrf_k: 60
+  rerank_candidates: 30      # fused chunks given to the reranker
+  rerank_top_k: 8            # final chunks (the LLM context on Day 14)
+  reranker_model: cross-encoder/ms-marco-MiniLM-L-6-v2
+  reranker_max_length: 512
