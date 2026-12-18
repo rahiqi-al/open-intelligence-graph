@@ -42,7 +42,7 @@ class AgentState(TypedDict, total=False):
     attempts: int
     grade: str               # ok | weak
     answer: Any              # generation.answer.Answer
-    trace: list              # [{step, seconds, ...}] for the console now, Langfuse on Day 17
+    trace: list              # [{step, seconds, ...}] for the console now, Langfuse on Day 18
 
 
 def _step(state: AgentState, step: str, started: float, **info) -> list:
@@ -62,8 +62,9 @@ def link_entities(question: str, cfg: dict) -> list[str]:
 
 
 def build(cfg: dict, gen_cfg: dict, prepare_chunks=None, search=None, rerank=None, chat=None,
-          entities=None):
-    """Compile the agent. search, rerank, chat and entities can be replaced in tests."""
+          entities=None, retrieve_only: bool = False):
+    """Compile the agent. search, rerank, chat and entities can be replaced in tests.
+    retrieve_only: stop after grading (no LLM call) - used by the retrieval evaluation."""
     search = search or hybrid.search
     rerank = rerank or fusion.rerank
     entities = entities or (lambda q: link_entities(q, cfg))
@@ -144,19 +145,33 @@ def build(cfg: dict, gen_cfg: dict, prepare_chunks=None, search=None, rerank=Non
     graph.add_node("retrieve", retrieve_node)
     graph.add_node("grade", grade_node)
     graph.add_node("rewrite", rewrite_node)
-    graph.add_node("generate", generate_node)
     graph.add_edge(START, "plan")
     graph.add_edge("plan", "retrieve")
     graph.add_edge("retrieve", "grade")
-    graph.add_conditional_edges("grade", after_grade, {"rewrite": "rewrite", "generate": "generate"})
     graph.add_edge("rewrite", "retrieve")
-    graph.add_edge("generate", END)
+    if retrieve_only:
+        graph.add_conditional_edges("grade", after_grade, {"rewrite": "rewrite", "generate": END})
+    else:
+        graph.add_node("generate", generate_node)
+        graph.add_conditional_edges("grade", after_grade, {"rewrite": "rewrite", "generate": "generate"})
+        graph.add_edge("generate", END)
     return graph.compile()
 
 
 def get_config() -> dict:
     config = settings.load_config()
     return {"indexing": config["indexing"], "retrieval": config["retrieval"], "agent": config["agent"]}
+
+
+def retrieve(question: str, access_levels: list, k: int, use_graph: bool = True, use_rerank: bool = True,
+             cfg: dict | None = None, **deps) -> dict:
+    """The agent's retrieval only (plan, retrieve, grade, maybe rewrite). Returns the final state:
+    state['found'] (HybridResult), state['plan'], state['attempts'], state['trace']."""
+    cfg = cfg or get_config()
+    agent = build(cfg, {"context_chunks": k}, retrieve_only=True, **deps)
+    filters = {"access_levels": access_levels, "year_from": None, "year_to": None}
+    return agent.invoke({"question": question, "filters": filters, "use_graph": use_graph,
+                         "use_rerank": use_rerank, "trace": []})
 
 
 def answer_fn(question: str, access_levels: list, year_from: int | None = None, year_to: int | None = None,

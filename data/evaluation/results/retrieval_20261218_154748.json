@@ -1,0 +1,7953 @@
+{
+  "meta": {
+    "questions": 60,
+    "systems": [
+      "vector",
+      "vector+rerank",
+      "hybrid",
+      "hybrid+rerank",
+      "agent"
+    ],
+    "types": null,
+    "levels": [
+      "public",
+      "internal",
+      "confidential"
+    ],
+    "created_at": "20261218_154748"
+  },
+  "summary": {
+    "vector": {
+      "mrr": 0.742,
+      "recall@5": 0.8472,
+      "hit@5": 0.9,
+      "ndcg@5": 0.7481,
+      "recall@10": 0.9194,
+      "hit@10": 0.95,
+      "ndcg@10": 0.7741,
+      "seconds": 0.1883
+    },
+    "vector+rerank": {
+      "mrr": 0.8436,
+      "recall@5": 0.8917,
+      "hit@5": 0.9333,
+      "ndcg@5": 0.8406,
+      "recall@10": 0.9361,
+      "hit@10": 0.9667,
+      "ndcg@10": 0.8592,
+      "seconds": 2.3222
+    },
+    "hybrid": {
+      "mrr": 0.5981,
+      "recall@5": 0.8278,
+      "hit@5": 0.8833,
+      "ndcg@5": 0.6342,
+      "recall@10": 0.9,
+      "hit@10": 0.95,
+      "ndcg@10": 0.6604,
+      "seconds": 0.1813
+    },
+    "hybrid+rerank": {
+      "mrr": 0.8478,
+      "recall@5": 0.9,
+      "hit@5": 0.95,
+      "ndcg@5": 0.8472,
+      "recall@10": 0.9361,
+      "hit@10": 0.9667,
+      "ndcg@10": 0.8621,
+      "seconds": 2.8911
+    },
+    "agent": {
+      "mrr": 0.8375,
+      "recall@5": 0.9,
+      "hit@5": 0.95,
+      "ndcg@5": 0.8431,
+      "recall@10": 0.9278,
+      "hit@10": 0.9667,
+      "ndcg@10": 0.8544,
+      "seconds": 2.627
+    }
+  },
+  "by_type": {
+    "comparison": {
+      "vector": {
+        "mrr": 0.381,
+        "recall@5": 0.2778,
+        "hit@5": 0.6667,
+        "ndcg@5": 0.2277,
+        "recall@10": 0.8333,
+        "hit@10": 1.0,
+        "ndcg@10": 0.4567,
+        "seconds": 0.2133
+      },
+      "vector+rerank": {
+        "mrr": 0.5111,
+        "recall@5": 0.5556,
+        "hit@5": 1.0,
+        "ndcg@5": 0.4222,
+        "recall@10": 0.8333,
+        "hit@10": 1.0,
+        "ndcg@10": 0.5507,
+        "seconds": 1.9267
+      },
+      "hybrid": {
+        "mrr": 0.5555,
+        "recall@5": 0.4444,
+        "hit@5": 1.0,
+        "ndcg@5": 0.3848,
+        "recall@10": 0.6667,
+        "hit@10": 1.0,
+        "ndcg@10": 0.4771,
+        "seconds": 0.1767
+      },
+      "hybrid+rerank": {
+        "mrr": 0.5278,
+        "recall@5": 0.5556,
+        "hit@5": 1.0,
+        "ndcg@5": 0.4311,
+        "recall@10": 0.8333,
+        "hit@10": 1.0,
+        "ndcg@10": 0.5597,
+        "seconds": 2.4633
+      },
+      "agent": {
+        "mrr": 0.3055,
+        "recall@5": 0.5556,
+        "hit@5": 1.0,
+        "ndcg@5": 0.329,
+        "recall@10": 0.6667,
+        "hit@10": 1.0,
+        "ndcg@10": 0.3847,
+        "seconds": 2.88
+      }
+    },
+    "generated": {
+      "vector": {
+        "mrr": 0.8062,
+        "recall@5": 0.95,
+        "hit@5": 0.95,
+        "ndcg@5": 0.8429,
+        "recall@10": 0.95,
+        "hit@10": 0.95,
+        "ndcg@10": 0.8429,
+        "seconds": 0.1542
+      },
+      "vector+rerank": {
+        "mrr": 0.8958,
+        "recall@5": 0.925,
+        "hit@5": 0.925,
+        "ndcg@5": 0.9,
+        "recall@10": 0.95,
+        "hit@10": 0.95,
+        "ndcg@10": 0.9089,
+        "seconds": 2.0852
+      },
+      "hybrid": {
+        "mrr": 0.6235,
+        "recall@5": 0.925,
+        "hit@5": 0.925,
+        "ndcg@5": 0.6963,
+        "recall@10": 0.95,
+        "hit@10": 0.95,
+        "ndcg@10": 0.7042,
+        "seconds": 0.1695
+      },
+      "hybrid+rerank": {
+        "mrr": 0.9,
+        "recall@5": 0.925,
+        "hit@5": 0.925,
+        "ndcg@5": 0.9033,
+        "recall@10": 0.95,
+        "hit@10": 0.95,
+        "ndcg@10": 0.9122,
+        "seconds": 2.6422
+      },
+      "agent": {
+        "mrr": 0.9,
+        "recall@5": 0.925,
+        "hit@5": 0.925,
+        "ndcg@5": 0.9033,
+        "recall@10": 0.95,
+        "hit@10": 0.95,
+        "ndcg@10": 0.9122,
+        "seconds": 2.4035
+      }
+    },
+    "graph": {
+      "vector": {
+        "mrr": 0.75,
+        "recall@5": 0.5,
+        "hit@5": 1.0,
+        "ndcg@5": 0.4955,
+        "recall@10": 0.7222,
+        "hit@10": 1.0,
+        "ndcg@10": 0.5901,
+        "seconds": 0.1667
+      },
+      "vector+rerank": {
+        "mrr": 0.5556,
+        "recall@5": 0.4445,
+        "hit@5": 0.6667,
+        "ndcg@5": 0.3899,
+        "recall@10": 0.7222,
+        "hit@10": 1.0,
+        "ndcg@10": 0.5148,
+        "seconds": 2.56
+      },
+      "hybrid": {
+        "mrr": 0.5,
+        "recall@5": 0.2778,
+        "hit@5": 0.6667,
+        "ndcg@5": 0.2826,
+        "recall@10": 0.5,
+        "hit@10": 1.0,
+        "ndcg@10": 0.3905,
+        "seconds": 0.22
+      },
+      "hybrid+rerank": {
+        "mrr": 0.5667,
+        "recall@5": 0.6111,
+        "hit@5": 1.0,
+        "ndcg@5": 0.4689,
+        "recall@10": 0.7222,
+        "hit@10": 1.0,
+        "ndcg@10": 0.5211,
+        "seconds": 4.0133
+      },
+      "agent": {
+        "mrr": 0.5833,
+        "recall@5": 0.6111,
+        "hit@5": 1.0,
+        "ndcg@5": 0.4887,
+        "recall@10": 0.7222,
+        "hit@10": 1.0,
+        "ndcg@10": 0.5409,
+        "seconds": 3.7033
+      }
+    },
+    "vector": {
+      "vector": {
+        "mrr": 0.6341,
+        "recall@5": 0.75,
+        "hit@5": 0.7857,
+        "ndcg@5": 0.6428,
+        "recall@10": 0.8929,
+        "hit@10": 0.9286,
+        "ndcg@10": 0.6849,
+        "seconds": 0.2836
+      },
+      "vector+rerank": {
+        "mrr": 0.8274,
+        "recall@5": 0.9643,
+        "hit@5": 1.0,
+        "ndcg@5": 0.8571,
+        "recall@10": 0.9643,
+        "hit@10": 1.0,
+        "ndcg@10": 0.8571,
+        "seconds": 3.0343
+      },
+      "hybrid": {
+        "mrr": 0.5555,
+        "recall@5": 0.75,
+        "hit@5": 0.7857,
+        "ndcg@5": 0.5857,
+        "recall@10": 0.8929,
+        "hit@10": 0.9286,
+        "ndcg@10": 0.6326,
+        "seconds": 0.2086
+      },
+      "hybrid+rerank": {
+        "mrr": 0.8274,
+        "recall@5": 0.9643,
+        "hit@5": 1.0,
+        "ndcg@5": 0.8571,
+        "recall@10": 0.9643,
+        "hit@10": 1.0,
+        "ndcg@10": 0.8571,
+        "seconds": 3.4543
+      },
+      "agent": {
+        "mrr": 0.8274,
+        "recall@5": 0.9643,
+        "hit@5": 1.0,
+        "ndcg@5": 0.8571,
+        "recall@10": 0.9643,
+        "hit@10": 1.0,
+        "ndcg@10": 0.8571,
+        "seconds": 2.98
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "m01",
+      "type": "vector",
+      "system": "vector",
+      "question": "How does Self-RAG decide when to retrieve?",
+      "relevant": [
+        3715
+      ],
+      "top5": [
+        3715,
+        2542,
+        9482,
+        9716,
+        1371
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.38
+    },
+    {
+      "id": "m01",
+      "type": "vector",
+      "system": "vector+rerank",
+      "question": "How does Self-RAG decide when to retrieve?",
+      "relevant": [
+        3715
+      ],
+      "top5": [
+        3715,
+        3740,
+        3884,
+        584,
+        4801
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 3.26
+    },
+    {
+      "id": "m01",
+      "type": "vector",
+      "system": "hybrid",
+      "question": "How does Self-RAG decide when to retrieve?",
+      "relevant": [
+        3715
+      ],
+      "top5": [
+        3715,
+        2542,
+        9482,
+        9716,
+        1371
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.11
+    },
+    {
+      "id": "m01",
+      "type": "vector",
+      "system": "hybrid+rerank",
+      "question": "How does Self-RAG decide when to retrieve?",
+      "relevant": [
+        3715
+      ],
+      "top5": [
+        3715,
+        3740,
+        3884,
+        584,
+        4801
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.51
+    },
+    {
+      "id": "m01",
+      "type": "vector",
+      "system": "agent",
+      "question": "How does Self-RAG decide when to retrieve?",
+      "relevant": [
+        3715
+      ],
+      "top5": [
+        3715,
+        3740,
+        3884,
+        584,
+        4801
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.4,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "m02",
+      "type": "vector",
+      "system": "vector",
+      "question": "Which metrics can evaluate a RAG pipeline without human reference answers?",
+      "relevant": [
+        3803
+      ],
+      "top5": [
+        1292,
+        3803,
+        9533,
+        4871,
+        9239
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6309,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6309,
+      "seconds": 0.09
+    },
+    {
+      "id": "m02",
+      "type": "vector",
+      "system": "vector+rerank",
+      "question": "Which metrics can evaluate a RAG pipeline without human reference answers?",
+      "relevant": [
+        3803
+      ],
+      "top5": [
+        3803,
+        9701,
+        9379,
+        1292,
+        9533
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.46
+    },
+    {
+      "id": "m02",
+      "type": "vector",
+      "system": "hybrid",
+      "question": "Which metrics can evaluate a RAG pipeline without human reference answers?",
+      "relevant": [
+        3803
+      ],
+      "top5": [
+        1292,
+        3803,
+        4291,
+        9533,
+        4871
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6309,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6309,
+      "seconds": 0.13
+    },
+    {
+      "id": "m02",
+      "type": "vector",
+      "system": "hybrid+rerank",
+      "question": "Which metrics can evaluate a RAG pipeline without human reference answers?",
+      "relevant": [
+        3803
+      ],
+      "top5": [
+        3803,
+        9701,
+        1292,
+        9533,
+        3715
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.02
+    },
+    {
+      "id": "m02",
+      "type": "vector",
+      "system": "agent",
+      "question": "Which metrics can evaluate a RAG pipeline without human reference answers?",
+      "relevant": [
+        3803
+      ],
+      "top5": [
+        3803,
+        9701,
+        1292,
+        9533,
+        3715
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.97,
+      "route": "hybrid",
+      "retries": 0
+    },
+    {
+      "id": "m03",
+      "type": "vector",
+      "system": "vector",
+      "question": "Can dense passage retrieval beat BM25 for open-domain question answering?",
+      "relevant": [
+        1909
+      ],
+      "top5": [
+        1909,
+        4361,
+        3304,
+        4463,
+        4302
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.1
+    },
+    {
+      "id": "m03",
+      "type": "vector",
+      "system": "vector+rerank",
+      "question": "Can dense passage retrieval beat BM25 for open-domain question answering?",
+      "relevant": [
+        1909
+      ],
+      "top5": [
+        1909,
+        4437,
+        3304,
+        4361,
+        4316
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.41
+    },
+    {
+      "id": "m03",
+      "type": "vector",
+      "system": "hybrid",
+      "question": "Can dense passage retrieval beat BM25 for open-domain question answering?",
+      "relevant": [
+        1909
+      ],
+      "top5": [
+        1909,
+        3304,
+        1750,
+        4361,
+        1142
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.14
+    },
+    {
+      "id": "m03",
+      "type": "vector",
+      "system": "hybrid+rerank",
+      "question": "Can dense passage retrieval beat BM25 for open-domain question answering?",
+      "relevant": [
+        1909
+      ],
+      "top5": [
+        1909,
+        4437,
+        3304,
+        4361,
+        4316
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.91
+    },
+    {
+      "id": "m03",
+      "type": "vector",
+      "system": "agent",
+      "question": "Can dense passage retrieval beat BM25 for open-domain question answering?",
+      "relevant": [
+        1909
+      ],
+      "top5": [
+        1909,
+        4437,
+        3304,
+        4361,
+        4316
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.81,
+      "route": "graph",
+      "retries": 0
+    },
+    {
+      "id": "m04",
+      "type": "vector",
+      "system": "vector",
+      "question": "How can an entity graph with community summaries answer global questions about a whole corpus?",
+      "relevant": [
+        584
+      ],
+      "top5": [
+        584,
+        8148,
+        1739,
+        7004,
+        7908
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.12
+    },
+    {
+      "id": "m04",
+      "type": "vector",
+      "system": "vector+rerank",
+      "question": "How can an entity graph with community summaries answer global questions about a whole corpus?",
+      "relevant": [
+        584
+      ],
+      "top5": [
+        584,
+        4456,
+        6655,
+        7748,
+        8148
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.05
+    },
+    {
+      "id": "m04",
+      "type": "vector",
+      "system": "hybrid",
+      "question": "How can an entity graph with community summaries answer global questions about a whole corpus?",
+      "relevant": [
+        584
+      ],
+      "top5": [
+        584,
+        8148,
+        1739,
+        7004,
+        7908
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.19
+    },
+    {
+      "id": "m04",
+      "type": "vector",
+      "system": "hybrid+rerank",
+      "question": "How can an entity graph with community summaries answer global questions about a whole corpus?",
+      "relevant": [
+        584
+      ],
+      "top5": [
+        584,
+        4456,
+        6655,
+        7748,
+        8148
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.1
+    },
+    {
+      "id": "m04",
+      "type": "vector",
+      "system": "agent",
+      "question": "How can an entity graph with community summaries answer global questions about a whole corpus?",
+      "relevant": [
+        584
+      ],
+      "top5": [
+        584,
+        4456,
+        6655,
+        7748,
+        8148
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.17,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "m05",
+      "type": "vector",
+      "system": "vector",
+      "question": "What are the naive, advanced and modular paradigms of retrieval-augmented generation?",
+      "relevant": [
+        1292
+      ],
+      "top5": [
+        4826,
+        9434,
+        2566,
+        9805,
+        9307
+      ],
+      "first_hit_rank": 12,
+      "mrr": 0.0833,
+      "recall@5": 0.0,
+      "hit@5": 0.0,
+      "ndcg@5": 0.0,
+      "recall@10": 0.0,
+      "hit@10": 0.0,
+      "ndcg@10": 0.0,
+      "seconds": 0.19
+    },
+    {
+      "id": "m05",
+      "type": "vector",
+      "system": "vector+rerank",
+      "question": "What are the naive, advanced and modular paradigms of retrieval-augmented generation?",
+      "relevant": [
+        1292
+      ],
+      "top5": [
+        2762,
+        1292,
+        9505,
+        9597,
+        3578
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6309,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6309,
+      "seconds": 3.53
+    },
+    {
+      "id": "m05",
+      "type": "vector",
+      "system": "hybrid",
+      "question": "What are the naive, advanced and modular paradigms of retrieval-augmented generation?",
+      "relevant": [
+        1292
+      ],
+      "top5": [
+        1292,
+        4826,
+        9434,
+        2566,
+        4291
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.29
+    },
+    {
+      "id": "m05",
+      "type": "vector",
+      "system": "hybrid+rerank",
+      "question": "What are the naive, advanced and modular paradigms of retrieval-augmented generation?",
+      "relevant": [
+        1292
+      ],
+      "top5": [
+        2762,
+        1292,
+        9597,
+        3578,
+        2566
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6309,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6309,
+      "seconds": 3.16
+    },
+    {
+      "id": "m05",
+      "type": "vector",
+      "system": "agent",
+      "question": "What are the naive, advanced and modular paradigms of retrieval-augmented generation?",
+      "relevant": [
+        1292
+      ],
+      "top5": [
+        2762,
+        1292,
+        9505,
+        9597,
+        3578
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6309,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6309,
+      "seconds": 2.03,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "m06",
+      "type": "vector",
+      "system": "vector",
+      "question": "How can language model pipelines be optimized automatically instead of hand-writing prompts?",
+      "relevant": [
+        3740
+      ],
+      "top5": [
+        3759,
+        3740,
+        3503,
+        8353,
+        8373
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6309,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6309,
+      "seconds": 0.15
+    },
+    {
+      "id": "m06",
+      "type": "vector",
+      "system": "vector+rerank",
+      "question": "How can language model pipelines be optimized automatically instead of hand-writing prompts?",
+      "relevant": [
+        3740
+      ],
+      "top5": [
+        3740,
+        3759,
+        1911,
+        2688,
+        3503
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.09
+    },
+    {
+      "id": "m06",
+      "type": "vector",
+      "system": "hybrid",
+      "question": "How can language model pipelines be optimized automatically instead of hand-writing prompts?",
+      "relevant": [
+        3740
+      ],
+      "top5": [
+        3824,
+        3759,
+        3740,
+        3503,
+        3299
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.5,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.5,
+      "seconds": 0.18
+    },
+    {
+      "id": "m06",
+      "type": "vector",
+      "system": "hybrid+rerank",
+      "question": "How can language model pipelines be optimized automatically instead of hand-writing prompts?",
+      "relevant": [
+        3740
+      ],
+      "top5": [
+        3740,
+        3759,
+        1911,
+        2688,
+        3503
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.8
+    },
+    {
+      "id": "m06",
+      "type": "vector",
+      "system": "agent",
+      "question": "How can language model pipelines be optimized automatically instead of hand-writing prompts?",
+      "relevant": [
+        3740
+      ],
+      "top5": [
+        3740,
+        3759,
+        1911,
+        2688,
+        3503
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.11,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "m07",
+      "type": "vector",
+      "system": "vector",
+      "question": "How are hard negatives built from an asynchronously updated ANN index for dense retriever training?",
+      "relevant": [
+        4293
+      ],
+      "top5": [
+        3,
+        1145,
+        1909,
+        3257,
+        261
+      ],
+      "first_hit_rank": 9,
+      "mrr": 0.1111,
+      "recall@5": 0.0,
+      "hit@5": 0.0,
+      "ndcg@5": 0.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.301,
+      "seconds": 0.16
+    },
+    {
+      "id": "m07",
+      "type": "vector",
+      "system": "vector+rerank",
+      "question": "How are hard negatives built from an asynchronously updated ANN index for dense retriever training?",
+      "relevant": [
+        4293
+      ],
+      "top5": [
+        4293,
+        1909,
+        3,
+        4436,
+        3757
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.99
+    },
+    {
+      "id": "m07",
+      "type": "vector",
+      "system": "hybrid",
+      "question": "How are hard negatives built from an asynchronously updated ANN index for dense retriever training?",
+      "relevant": [
+        4293
+      ],
+      "top5": [
+        3,
+        1145,
+        1909,
+        3257,
+        261
+      ],
+      "first_hit_rank": 9,
+      "mrr": 0.1111,
+      "recall@5": 0.0,
+      "hit@5": 0.0,
+      "ndcg@5": 0.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.301,
+      "seconds": 0.13
+    },
+    {
+      "id": "m07",
+      "type": "vector",
+      "system": "hybrid+rerank",
+      "question": "How are hard negatives built from an asynchronously updated ANN index for dense retriever training?",
+      "relevant": [
+        4293
+      ],
+      "top5": [
+        4293,
+        1909,
+        3,
+        4436,
+        3757
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.95
+    },
+    {
+      "id": "m07",
+      "type": "vector",
+      "system": "agent",
+      "question": "How are hard negatives built from an asynchronously updated ANN index for dense retriever training?",
+      "relevant": [
+        4293
+      ],
+      "top5": [
+        4293,
+        1909,
+        3,
+        4436,
+        3757
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 3.15,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "m08",
+      "type": "vector",
+      "system": "vector",
+      "question": "Should a corpus be indexed by propositions instead of passages or sentences?",
+      "relevant": [
+        4868
+      ],
+      "top5": [
+        4868,
+        1292,
+        4481,
+        4991,
+        3304
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.21
+    },
+    {
+      "id": "m08",
+      "type": "vector",
+      "system": "vector+rerank",
+      "question": "Should a corpus be indexed by propositions instead of passages or sentences?",
+      "relevant": [
+        4868
+      ],
+      "top5": [
+        4868,
+        1292,
+        4991,
+        113,
+        3803
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 3.84
+    },
+    {
+      "id": "m08",
+      "type": "vector",
+      "system": "hybrid",
+      "question": "Should a corpus be indexed by propositions instead of passages or sentences?",
+      "relevant": [
+        4868
+      ],
+      "top5": [
+        4868,
+        1292,
+        4481,
+        4991,
+        3304
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.28
+    },
+    {
+      "id": "m08",
+      "type": "vector",
+      "system": "hybrid+rerank",
+      "question": "Should a corpus be indexed by propositions instead of passages or sentences?",
+      "relevant": [
+        4868
+      ],
+      "top5": [
+        4868,
+        1292,
+        4991,
+        113,
+        3803
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 5.01
+    },
+    {
+      "id": "m08",
+      "type": "vector",
+      "system": "agent",
+      "question": "Should a corpus be indexed by propositions instead of passages or sentences?",
+      "relevant": [
+        4868
+      ],
+      "top5": [
+        4868,
+        1292,
+        4991,
+        113,
+        3803
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 4.9,
+      "route": "hybrid",
+      "retries": 0
+    },
+    {
+      "id": "m09",
+      "type": "vector",
+      "system": "vector",
+      "question": "How can a model decide when and what to retrieve during long-form generation?",
+      "relevant": [
+        3715,
+        3721
+      ],
+      "top5": [
+        3834,
+        3817,
+        3721,
+        9535,
+        2542
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 0.5,
+      "hit@5": 1.0,
+      "ndcg@5": 0.3066,
+      "recall@10": 0.5,
+      "hit@10": 1.0,
+      "ndcg@10": 0.3066,
+      "seconds": 0.34
+    },
+    {
+      "id": "m09",
+      "type": "vector",
+      "system": "vector+rerank",
+      "question": "How can a model decide when and what to retrieve during long-form generation?",
+      "relevant": [
+        3715,
+        3721
+      ],
+      "top5": [
+        9535,
+        2542,
+        3721,
+        1292,
+        3980
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 0.5,
+      "hit@5": 1.0,
+      "ndcg@5": 0.3066,
+      "recall@10": 0.5,
+      "hit@10": 1.0,
+      "ndcg@10": 0.3066,
+      "seconds": 5.24
+    },
+    {
+      "id": "m09",
+      "type": "vector",
+      "system": "hybrid",
+      "question": "How can a model decide when and what to retrieve during long-form generation?",
+      "relevant": [
+        3715,
+        3721
+      ],
+      "top5": [
+        3834,
+        3817,
+        3721,
+        9535,
+        2542
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 0.5,
+      "hit@5": 1.0,
+      "ndcg@5": 0.3066,
+      "recall@10": 0.5,
+      "hit@10": 1.0,
+      "ndcg@10": 0.3066,
+      "seconds": 0.35
+    },
+    {
+      "id": "m09",
+      "type": "vector",
+      "system": "hybrid+rerank",
+      "question": "How can a model decide when and what to retrieve during long-form generation?",
+      "relevant": [
+        3715,
+        3721
+      ],
+      "top5": [
+        9535,
+        2542,
+        3721,
+        1292,
+        3980
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 0.5,
+      "hit@5": 1.0,
+      "ndcg@5": 0.3066,
+      "recall@10": 0.5,
+      "hit@10": 1.0,
+      "ndcg@10": 0.3066,
+      "seconds": 4.84
+    },
+    {
+      "id": "m09",
+      "type": "vector",
+      "system": "agent",
+      "question": "How can a model decide when and what to retrieve during long-form generation?",
+      "relevant": [
+        3715,
+        3721
+      ],
+      "top5": [
+        9535,
+        2542,
+        3721,
+        1292,
+        3980
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 0.5,
+      "hit@5": 1.0,
+      "ndcg@5": 0.3066,
+      "recall@10": 0.5,
+      "hit@10": 1.0,
+      "ndcg@10": 0.3066,
+      "seconds": 4.07,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "m10",
+      "type": "vector",
+      "system": "vector",
+      "question": "How can an LLM agent organize its long-term memory as linked notes?",
+      "relevant": [
+        685
+      ],
+      "top5": [
+        685,
+        2693,
+        2716,
+        2833,
+        3819
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.32
+    },
+    {
+      "id": "m10",
+      "type": "vector",
+      "system": "vector+rerank",
+      "question": "How can an LLM agent organize its long-term memory as linked notes?",
+      "relevant": [
+        685
+      ],
+      "top5": [
+        685,
+        3819,
+        2932,
+        8630,
+        2716
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 4.17
+    },
+    {
+      "id": "m10",
+      "type": "vector",
+      "system": "hybrid",
+      "question": "How can an LLM agent organize its long-term memory as linked notes?",
+      "relevant": [
+        685
+      ],
+      "top5": [
+        3968,
+        685,
+        2693,
+        1132,
+        2716
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6309,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6309,
+      "seconds": 0.31
+    },
+    {
+      "id": "m10",
+      "type": "vector",
+      "system": "hybrid+rerank",
+      "question": "How can an LLM agent organize its long-term memory as linked notes?",
+      "relevant": [
+        685
+      ],
+      "top5": [
+        685,
+        3819,
+        2932,
+        8630,
+        2716
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 5.08
+    },
+    {
+      "id": "m10",
+      "type": "vector",
+      "system": "agent",
+      "question": "How can an LLM agent organize its long-term memory as linked notes?",
+      "relevant": [
+        685
+      ],
+      "top5": [
+        685,
+        3819,
+        2932,
+        8630,
+        2716
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 3.27,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "m11",
+      "type": "vector",
+      "system": "vector",
+      "question": "Can adding random irrelevant documents to the context improve RAG accuracy?",
+      "relevant": [
+        4801
+      ],
+      "top5": [
+        1292,
+        9325,
+        3803,
+        4952,
+        4902
+      ],
+      "first_hit_rank": 10,
+      "mrr": 0.1,
+      "recall@5": 0.0,
+      "hit@5": 0.0,
+      "ndcg@5": 0.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.2891,
+      "seconds": 0.29
+    },
+    {
+      "id": "m11",
+      "type": "vector",
+      "system": "vector+rerank",
+      "question": "Can adding random irrelevant documents to the context improve RAG accuracy?",
+      "relevant": [
+        4801
+      ],
+      "top5": [
+        1292,
+        4801,
+        9520,
+        9325,
+        9510
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6309,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6309,
+      "seconds": 3.75
+    },
+    {
+      "id": "m11",
+      "type": "vector",
+      "system": "hybrid",
+      "question": "Can adding random irrelevant documents to the context improve RAG accuracy?",
+      "relevant": [
+        4801
+      ],
+      "top5": [
+        1292,
+        9325,
+        4291,
+        3803,
+        4952
+      ],
+      "first_hit_rank": null,
+      "mrr": 0.0,
+      "recall@5": 0.0,
+      "hit@5": 0.0,
+      "ndcg@5": 0.0,
+      "recall@10": 0.0,
+      "hit@10": 0.0,
+      "ndcg@10": 0.0,
+      "seconds": 0.21
+    },
+    {
+      "id": "m11",
+      "type": "vector",
+      "system": "hybrid+rerank",
+      "question": "Can adding random irrelevant documents to the context improve RAG accuracy?",
+      "relevant": [
+        4801
+      ],
+      "top5": [
+        1292,
+        4801,
+        9520,
+        9325,
+        2542
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6309,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6309,
+      "seconds": 3.99
+    },
+    {
+      "id": "m11",
+      "type": "vector",
+      "system": "agent",
+      "question": "Can adding random irrelevant documents to the context improve RAG accuracy?",
+      "relevant": [
+        4801
+      ],
+      "top5": [
+        1292,
+        4801,
+        9520,
+        9325,
+        2542
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6309,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6309,
+      "seconds": 3.88,
+      "route": "hybrid",
+      "retries": 0
+    },
+    {
+      "id": "m12",
+      "type": "vector",
+      "system": "vector",
+      "question": "How are hallucinations of large language models categorized and what causes them?",
+      "relevant": [
+        2542
+      ],
+      "top5": [
+        2542,
+        2427,
+        3929,
+        4163,
+        8872
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.18
+    },
+    {
+      "id": "m12",
+      "type": "vector",
+      "system": "vector+rerank",
+      "question": "How are hallucinations of large language models categorized and what causes them?",
+      "relevant": [
+        2542
+      ],
+      "top5": [
+        2550,
+        4163,
+        3876,
+        2542,
+        2544
+      ],
+      "first_hit_rank": 4,
+      "mrr": 0.25,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.4307,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.4307,
+      "seconds": 2.75
+    },
+    {
+      "id": "m12",
+      "type": "vector",
+      "system": "hybrid",
+      "question": "How are hallucinations of large language models categorized and what causes them?",
+      "relevant": [
+        2542
+      ],
+      "top5": [
+        1214,
+        3968,
+        2542,
+        1132,
+        2427
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.5,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.5,
+      "seconds": 0.18
+    },
+    {
+      "id": "m12",
+      "type": "vector",
+      "system": "hybrid+rerank",
+      "question": "How are hallucinations of large language models categorized and what causes them?",
+      "relevant": [
+        2542
+      ],
+      "top5": [
+        2550,
+        4163,
+        3876,
+        2542,
+        2544
+      ],
+      "first_hit_rank": 4,
+      "mrr": 0.25,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.4307,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.4307,
+      "seconds": 4.03
+    },
+    {
+      "id": "m12",
+      "type": "vector",
+      "system": "agent",
+      "question": "How are hallucinations of large language models categorized and what causes them?",
+      "relevant": [
+        2542
+      ],
+      "top5": [
+        2550,
+        4163,
+        3876,
+        2542,
+        2544
+      ],
+      "first_hit_rank": 4,
+      "mrr": 0.25,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.4307,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.4307,
+      "seconds": 2.76,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "m13",
+      "type": "vector",
+      "system": "vector",
+      "question": "What is the taxonomy of prompting techniques for generative AI?",
+      "relevant": [
+        3884
+      ],
+      "top5": [
+        3884,
+        2544,
+        3471,
+        498,
+        4803
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.22
+    },
+    {
+      "id": "m13",
+      "type": "vector",
+      "system": "vector+rerank",
+      "question": "What is the taxonomy of prompting techniques for generative AI?",
+      "relevant": [
+        3884
+      ],
+      "top5": [
+        3884,
+        2544,
+        498,
+        3743,
+        1304
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 3.58
+    },
+    {
+      "id": "m13",
+      "type": "vector",
+      "system": "hybrid",
+      "question": "What is the taxonomy of prompting techniques for generative AI?",
+      "relevant": [
+        3884
+      ],
+      "top5": [
+        3669,
+        3884,
+        2544,
+        290,
+        3471
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6309,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6309,
+      "seconds": 0.18
+    },
+    {
+      "id": "m13",
+      "type": "vector",
+      "system": "hybrid+rerank",
+      "question": "What is the taxonomy of prompting techniques for generative AI?",
+      "relevant": [
+        3884
+      ],
+      "top5": [
+        3884,
+        2544,
+        3669,
+        498,
+        3648
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 5.16
+    },
+    {
+      "id": "m13",
+      "type": "vector",
+      "system": "agent",
+      "question": "What is the taxonomy of prompting techniques for generative AI?",
+      "relevant": [
+        3884
+      ],
+      "top5": [
+        3884,
+        2544,
+        498,
+        3743,
+        1304
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 3.22,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "m14",
+      "type": "vector",
+      "system": "vector",
+      "question": "Should we use retrieval or long-context LLMs to process very long inputs?",
+      "relevant": [
+        9368
+      ],
+      "top5": [
+        747,
+        4653,
+        1292,
+        9368,
+        1300
+      ],
+      "first_hit_rank": 4,
+      "mrr": 0.25,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.4307,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.4307,
+      "seconds": 0.22
+    },
+    {
+      "id": "m14",
+      "type": "vector",
+      "system": "vector+rerank",
+      "question": "Should we use retrieval or long-context LLMs to process very long inputs?",
+      "relevant": [
+        9368
+      ],
+      "top5": [
+        9368,
+        747,
+        2718,
+        9616,
+        4653
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 3.36
+    },
+    {
+      "id": "m14",
+      "type": "vector",
+      "system": "hybrid",
+      "question": "Should we use retrieval or long-context LLMs to process very long inputs?",
+      "relevant": [
+        9368
+      ],
+      "top5": [
+        3968,
+        747,
+        4653,
+        1292,
+        1132
+      ],
+      "first_hit_rank": 6,
+      "mrr": 0.1667,
+      "recall@5": 0.0,
+      "hit@5": 0.0,
+      "ndcg@5": 0.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.3562,
+      "seconds": 0.24
+    },
+    {
+      "id": "m14",
+      "type": "vector",
+      "system": "hybrid+rerank",
+      "question": "Should we use retrieval or long-context LLMs to process very long inputs?",
+      "relevant": [
+        9368
+      ],
+      "top5": [
+        9368,
+        747,
+        2718,
+        9616,
+        4653
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 4.8
+    },
+    {
+      "id": "m14",
+      "type": "vector",
+      "system": "agent",
+      "question": "Should we use retrieval or long-context LLMs to process very long inputs?",
+      "relevant": [
+        9368
+      ],
+      "top5": [
+        9368,
+        747,
+        2718,
+        4653,
+        1292
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 4.98,
+      "route": "graph",
+      "retries": 0
+    },
+    {
+      "id": "m15",
+      "type": "graph",
+      "system": "vector",
+      "question": "Which papers combine large language models with knowledge graphs?",
+      "relevant": [
+        1369,
+        7890
+      ],
+      "top5": [
+        1369,
+        2450,
+        2499,
+        2656,
+        2647
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 0.5,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6131,
+      "recall@10": 0.5,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6131,
+      "seconds": 0.18
+    },
+    {
+      "id": "m15",
+      "type": "graph",
+      "system": "vector+rerank",
+      "question": "Which papers combine large language models with knowledge graphs?",
+      "relevant": [
+        1369,
+        7890
+      ],
+      "top5": [
+        2450,
+        7926,
+        2499,
+        1405,
+        2647
+      ],
+      "first_hit_rank": 6,
+      "mrr": 0.1667,
+      "recall@5": 0.0,
+      "hit@5": 0.0,
+      "ndcg@5": 0.0,
+      "recall@10": 0.5,
+      "hit@10": 1.0,
+      "ndcg@10": 0.2184,
+      "seconds": 2.76
+    },
+    {
+      "id": "m15",
+      "type": "graph",
+      "system": "hybrid",
+      "question": "Which papers combine large language models with knowledge graphs?",
+      "relevant": [
+        1369,
+        7890
+      ],
+      "top5": [
+        1369,
+        1136,
+        3968,
+        2450,
+        1132
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 0.5,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6131,
+      "recall@10": 0.5,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6131,
+      "seconds": 0.33
+    },
+    {
+      "id": "m15",
+      "type": "graph",
+      "system": "hybrid+rerank",
+      "question": "Which papers combine large language models with knowledge graphs?",
+      "relevant": [
+        1369,
+        7890
+      ],
+      "top5": [
+        2450,
+        2499,
+        1405,
+        2647,
+        1369
+      ],
+      "first_hit_rank": 5,
+      "mrr": 0.2,
+      "recall@5": 0.5,
+      "hit@5": 1.0,
+      "ndcg@5": 0.2372,
+      "recall@10": 0.5,
+      "hit@10": 1.0,
+      "ndcg@10": 0.2372,
+      "seconds": 4.17
+    },
+    {
+      "id": "m15",
+      "type": "graph",
+      "system": "agent",
+      "question": "Which papers combine large language models with knowledge graphs?",
+      "relevant": [
+        1369,
+        7890
+      ],
+      "top5": [
+        2450,
+        2499,
+        2647,
+        1369,
+        2049
+      ],
+      "first_hit_rank": 4,
+      "mrr": 0.25,
+      "recall@5": 0.5,
+      "hit@5": 1.0,
+      "ndcg@5": 0.2641,
+      "recall@10": 0.5,
+      "hit@10": 1.0,
+      "ndcg@10": 0.2641,
+      "seconds": 4.05,
+      "route": "graph",
+      "retries": 0
+    },
+    {
+      "id": "m16",
+      "type": "graph",
+      "system": "vector",
+      "question": "Which methods are used to evaluate the retrieval component of retrieval-augmented generation?",
+      "relevant": [
+        2577,
+        3803,
+        9434
+      ],
+      "top5": [
+        3578,
+        9805,
+        4826,
+        2577,
+        9355
+      ],
+      "first_hit_rank": 4,
+      "mrr": 0.25,
+      "recall@5": 0.3333,
+      "hit@5": 1.0,
+      "ndcg@5": 0.2021,
+      "recall@10": 0.6667,
+      "hit@10": 1.0,
+      "ndcg@10": 0.3378,
+      "seconds": 0.17
+    },
+    {
+      "id": "m16",
+      "type": "graph",
+      "system": "vector+rerank",
+      "question": "Which methods are used to evaluate the retrieval component of retrieval-augmented generation?",
+      "relevant": [
+        2577,
+        3803,
+        9434
+      ],
+      "top5": [
+        2577,
+        9355,
+        9670,
+        9434,
+        4826
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 0.6667,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6714,
+      "recall@10": 0.6667,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6714,
+      "seconds": 3.11
+    },
+    {
+      "id": "m16",
+      "type": "graph",
+      "system": "hybrid",
+      "question": "Which methods are used to evaluate the retrieval component of retrieval-augmented generation?",
+      "relevant": [
+        2577,
+        3803,
+        9434
+      ],
+      "top5": [
+        1292,
+        3578,
+        9805,
+        4826,
+        4291
+      ],
+      "first_hit_rank": 6,
+      "mrr": 0.1667,
+      "recall@5": 0.0,
+      "hit@5": 0.0,
+      "ndcg@5": 0.0,
+      "recall@10": 0.3333,
+      "hit@10": 1.0,
+      "ndcg@10": 0.1672,
+      "seconds": 0.16
+    },
+    {
+      "id": "m16",
+      "type": "graph",
+      "system": "hybrid+rerank",
+      "question": "Which methods are used to evaluate the retrieval component of retrieval-augmented generation?",
+      "relevant": [
+        2577,
+        3803,
+        9434
+      ],
+      "top5": [
+        2577,
+        9355,
+        9670,
+        9434,
+        4826
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 0.6667,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6714,
+      "recall@10": 0.6667,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6714,
+      "seconds": 4.64
+    },
+    {
+      "id": "m16",
+      "type": "graph",
+      "system": "agent",
+      "question": "Which methods are used to evaluate the retrieval component of retrieval-augmented generation?",
+      "relevant": [
+        2577,
+        3803,
+        9434
+      ],
+      "top5": [
+        2577,
+        9355,
+        9434,
+        4826,
+        3721
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 0.6667,
+      "hit@5": 1.0,
+      "ndcg@5": 0.7039,
+      "recall@10": 0.6667,
+      "hit@10": 1.0,
+      "ndcg@10": 0.7039,
+      "seconds": 4.07,
+      "route": "graph",
+      "retries": 0
+    },
+    {
+      "id": "m17",
+      "type": "graph",
+      "system": "vector",
+      "question": "Which graph neural network methods are used for recommender systems?",
+      "relevant": [
+        497,
+        624,
+        1516
+      ],
+      "top5": [
+        497,
+        1218,
+        3,
+        1516,
+        103
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 0.6667,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6714,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.8194,
+      "seconds": 0.15
+    },
+    {
+      "id": "m17",
+      "type": "graph",
+      "system": "vector+rerank",
+      "question": "Which graph neural network methods are used for recommender systems?",
+      "relevant": [
+        497,
+        624,
+        1516
+      ],
+      "top5": [
+        6025,
+        624,
+        1218,
+        497,
+        3
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 0.6667,
+      "hit@5": 1.0,
+      "ndcg@5": 0.4982,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6546,
+      "seconds": 1.81
+    },
+    {
+      "id": "m17",
+      "type": "graph",
+      "system": "hybrid",
+      "question": "Which graph neural network methods are used for recommender systems?",
+      "relevant": [
+        497,
+        624,
+        1516
+      ],
+      "top5": [
+        103,
+        101,
+        497,
+        99,
+        1218
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 0.3333,
+      "hit@5": 1.0,
+      "ndcg@5": 0.2346,
+      "recall@10": 0.6667,
+      "hit@10": 1.0,
+      "ndcg@10": 0.3911,
+      "seconds": 0.17
+    },
+    {
+      "id": "m17",
+      "type": "graph",
+      "system": "hybrid+rerank",
+      "question": "Which graph neural network methods are used for recommender systems?",
+      "relevant": [
+        497,
+        624,
+        1516
+      ],
+      "top5": [
+        6025,
+        624,
+        1218,
+        497,
+        3
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 0.6667,
+      "hit@5": 1.0,
+      "ndcg@5": 0.4982,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6546,
+      "seconds": 3.23
+    },
+    {
+      "id": "m17",
+      "type": "graph",
+      "system": "agent",
+      "question": "Which graph neural network methods are used for recommender systems?",
+      "relevant": [
+        497,
+        624,
+        1516
+      ],
+      "top5": [
+        6025,
+        624,
+        1218,
+        497,
+        3
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 0.6667,
+      "hit@5": 1.0,
+      "ndcg@5": 0.4982,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6546,
+      "seconds": 2.99,
+      "route": "graph",
+      "retries": 0
+    },
+    {
+      "id": "m18",
+      "type": "comparison",
+      "system": "vector",
+      "question": "Compare dense and sparse retrieval",
+      "relevant": [
+        1909,
+        4293,
+        4463
+      ],
+      "top5": [
+        1337,
+        1909,
+        4868,
+        1371,
+        5758
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 0.3333,
+      "hit@5": 1.0,
+      "ndcg@5": 0.2961,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.5854,
+      "seconds": 0.38
+    },
+    {
+      "id": "m18",
+      "type": "comparison",
+      "system": "vector+rerank",
+      "question": "Compare dense and sparse retrieval",
+      "relevant": [
+        1909,
+        4293,
+        4463
+      ],
+      "top5": [
+        4381,
+        4364,
+        4293,
+        4436,
+        1909
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 0.6667,
+      "hit@5": 1.0,
+      "ndcg@5": 0.4162,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.5833,
+      "seconds": 1.79
+    },
+    {
+      "id": "m18",
+      "type": "comparison",
+      "system": "hybrid",
+      "question": "Compare dense and sparse retrieval",
+      "relevant": [
+        1909,
+        4293,
+        4463
+      ],
+      "top5": [
+        3828,
+        1337,
+        1909,
+        4868,
+        1371
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 0.3333,
+      "hit@5": 1.0,
+      "ndcg@5": 0.2346,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.5116,
+      "seconds": 0.21
+    },
+    {
+      "id": "m18",
+      "type": "comparison",
+      "system": "hybrid+rerank",
+      "question": "Compare dense and sparse retrieval",
+      "relevant": [
+        1909,
+        4293,
+        4463
+      ],
+      "top5": [
+        4381,
+        4364,
+        4293,
+        4436,
+        1909
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 0.6667,
+      "hit@5": 1.0,
+      "ndcg@5": 0.4162,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.5833,
+      "seconds": 2.09
+    },
+    {
+      "id": "m18",
+      "type": "comparison",
+      "system": "agent",
+      "question": "Compare dense and sparse retrieval",
+      "relevant": [
+        1909,
+        4293,
+        4463
+      ],
+      "top5": [
+        4381,
+        4364,
+        4293,
+        4436,
+        1909
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 0.6667,
+      "hit@5": 1.0,
+      "ndcg@5": 0.4162,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.5833,
+      "seconds": 2.79,
+      "route": "decompose",
+      "retries": 0
+    },
+    {
+      "id": "m19",
+      "type": "comparison",
+      "system": "vector",
+      "question": "Compare Self-RAG and active retrieval augmented generation",
+      "relevant": [
+        3715,
+        3721
+      ],
+      "top5": [
+        4826,
+        3715,
+        9351,
+        2566,
+        9434
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 0.5,
+      "hit@5": 1.0,
+      "ndcg@5": 0.3869,
+      "recall@10": 0.5,
+      "hit@10": 1.0,
+      "ndcg@10": 0.3869,
+      "seconds": 0.13
+    },
+    {
+      "id": "m19",
+      "type": "comparison",
+      "system": "vector+rerank",
+      "question": "Compare Self-RAG and active retrieval augmented generation",
+      "relevant": [
+        3715,
+        3721
+      ],
+      "top5": [
+        9368,
+        9351,
+        9369,
+        9434,
+        3715
+      ],
+      "first_hit_rank": 5,
+      "mrr": 0.2,
+      "recall@5": 0.5,
+      "hit@5": 1.0,
+      "ndcg@5": 0.2372,
+      "recall@10": 0.5,
+      "hit@10": 1.0,
+      "ndcg@10": 0.2372,
+      "seconds": 2.09
+    },
+    {
+      "id": "m19",
+      "type": "comparison",
+      "system": "hybrid",
+      "question": "Compare Self-RAG and active retrieval augmented generation",
+      "relevant": [
+        3715,
+        3721
+      ],
+      "top5": [
+        1292,
+        4826,
+        3715,
+        4291,
+        9351
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 0.5,
+      "hit@5": 1.0,
+      "ndcg@5": 0.3066,
+      "recall@10": 0.5,
+      "hit@10": 1.0,
+      "ndcg@10": 0.3066,
+      "seconds": 0.16
+    },
+    {
+      "id": "m19",
+      "type": "comparison",
+      "system": "hybrid+rerank",
+      "question": "Compare Self-RAG and active retrieval augmented generation",
+      "relevant": [
+        3715,
+        3721
+      ],
+      "top5": [
+        9351,
+        9369,
+        9434,
+        3715,
+        2762
+      ],
+      "first_hit_rank": 4,
+      "mrr": 0.25,
+      "recall@5": 0.5,
+      "hit@5": 1.0,
+      "ndcg@5": 0.2641,
+      "recall@10": 0.5,
+      "hit@10": 1.0,
+      "ndcg@10": 0.2641,
+      "seconds": 2.82
+    },
+    {
+      "id": "m19",
+      "type": "comparison",
+      "system": "agent",
+      "question": "Compare Self-RAG and active retrieval augmented generation",
+      "relevant": [
+        3715,
+        3721
+      ],
+      "top5": [
+        9351,
+        9369,
+        9434,
+        3715,
+        4153
+      ],
+      "first_hit_rank": 4,
+      "mrr": 0.25,
+      "recall@5": 0.5,
+      "hit@5": 1.0,
+      "ndcg@5": 0.2641,
+      "recall@10": 0.5,
+      "hit@10": 1.0,
+      "ndcg@10": 0.2641,
+      "seconds": 3.06,
+      "route": "decompose",
+      "retries": 0
+    },
+    {
+      "id": "m20",
+      "type": "comparison",
+      "system": "vector",
+      "question": "Retrieval-augmented generation vs long-context language models?",
+      "relevant": [
+        1292,
+        9368
+      ],
+      "top5": [
+        3578,
+        4653,
+        3817,
+        9510,
+        9453
+      ],
+      "first_hit_rank": 7,
+      "mrr": 0.1429,
+      "recall@5": 0.0,
+      "hit@5": 0.0,
+      "ndcg@5": 0.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.3978,
+      "seconds": 0.13
+    },
+    {
+      "id": "m20",
+      "type": "comparison",
+      "system": "vector+rerank",
+      "question": "Retrieval-augmented generation vs long-context language models?",
+      "relevant": [
+        1292,
+        9368
+      ],
+      "top5": [
+        9368,
+        2718,
+        4653,
+        9453,
+        9246
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 0.5,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6131,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.8316,
+      "seconds": 1.9
+    },
+    {
+      "id": "m20",
+      "type": "comparison",
+      "system": "hybrid",
+      "question": "Retrieval-augmented generation vs long-context language models?",
+      "relevant": [
+        1292,
+        9368
+      ],
+      "top5": [
+        1292,
+        3817,
+        3578,
+        4653,
+        4291
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 0.5,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6131,
+      "recall@10": 0.5,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6131,
+      "seconds": 0.16
+    },
+    {
+      "id": "m20",
+      "type": "comparison",
+      "system": "hybrid+rerank",
+      "question": "Retrieval-augmented generation vs long-context language models?",
+      "relevant": [
+        1292,
+        9368
+      ],
+      "top5": [
+        9368,
+        2718,
+        4653,
+        9453,
+        9246
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 0.5,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6131,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.8316,
+      "seconds": 2.48
+    },
+    {
+      "id": "m20",
+      "type": "comparison",
+      "system": "agent",
+      "question": "Retrieval-augmented generation vs long-context language models?",
+      "relevant": [
+        1292,
+        9368
+      ],
+      "top5": [
+        4653,
+        9453,
+        1292,
+        9510,
+        4634
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 0.5,
+      "hit@5": 1.0,
+      "ndcg@5": 0.3066,
+      "recall@10": 0.5,
+      "hit@10": 1.0,
+      "ndcg@10": 0.3066,
+      "seconds": 2.79,
+      "route": "decompose",
+      "retries": 0
+    },
+    {
+      "id": "gen-3667",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does G-EVAL framework using LLMs with CoT improve NLG quality assessment compared to previous methods?",
+      "relevant": [
+        3667
+      ],
+      "top5": [
+        3667,
+        4908,
+        2543,
+        3884,
+        2554
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.14
+    },
+    {
+      "id": "gen-3667",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does G-EVAL framework using LLMs with CoT improve NLG quality assessment compared to previous methods?",
+      "relevant": [
+        3667
+      ],
+      "top5": [
+        3667,
+        3884,
+        2551,
+        3505,
+        4908
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.89
+    },
+    {
+      "id": "gen-3667",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does G-EVAL framework using LLMs with CoT improve NLG quality assessment compared to previous methods?",
+      "relevant": [
+        3667
+      ],
+      "top5": [
+        3667,
+        3968,
+        4908,
+        2543,
+        1132
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.18
+    },
+    {
+      "id": "gen-3667",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does G-EVAL framework using LLMs with CoT improve NLG quality assessment compared to previous methods?",
+      "relevant": [
+        3667
+      ],
+      "top5": [
+        3667,
+        3884,
+        2551,
+        3505,
+        4908
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 3.21
+    },
+    {
+      "id": "gen-3667",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does G-EVAL framework using LLMs with CoT improve NLG quality assessment compared to previous methods?",
+      "relevant": [
+        3667
+      ],
+      "top5": [
+        3667,
+        3884,
+        2551,
+        4908,
+        3470
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 3.13,
+      "route": "graph",
+      "retries": 0
+    },
+    {
+      "id": "gen-3651",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does automatically generated adversarial suffixes affect the generation of objectionable content across different LLMs?",
+      "relevant": [
+        3651
+      ],
+      "top5": [
+        3651,
+        9414,
+        3676,
+        9416,
+        1300
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.19
+    },
+    {
+      "id": "gen-3651",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does automatically generated adversarial suffixes affect the generation of objectionable content across different LLMs?",
+      "relevant": [
+        3651
+      ],
+      "top5": [
+        3651,
+        3982,
+        1438,
+        3676,
+        1300
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.94
+    },
+    {
+      "id": "gen-3651",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does automatically generated adversarial suffixes affect the generation of objectionable content across different LLMs?",
+      "relevant": [
+        3651
+      ],
+      "top5": [
+        3968,
+        3651,
+        1132,
+        9414,
+        3676
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6309,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6309,
+      "seconds": 0.17
+    },
+    {
+      "id": "gen-3651",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does automatically generated adversarial suffixes affect the generation of objectionable content across different LLMs?",
+      "relevant": [
+        3651
+      ],
+      "top5": [
+        3651,
+        3968,
+        3676,
+        1300,
+        2547
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 3.14
+    },
+    {
+      "id": "gen-3651",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does automatically generated adversarial suffixes affect the generation of objectionable content across different LLMs?",
+      "relevant": [
+        3651
+      ],
+      "top5": [
+        3651,
+        3982,
+        1438,
+        3676,
+        1300
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.05,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-3503",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does Automatic Prompt Engineer (APE) compare to human-generated instructions across different NLP tasks?",
+      "relevant": [
+        3503
+      ],
+      "top5": [
+        3503,
+        3884,
+        3750,
+        3023,
+        3620
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.13
+    },
+    {
+      "id": "gen-3503",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does Automatic Prompt Engineer (APE) compare to human-generated instructions across different NLP tasks?",
+      "relevant": [
+        3503
+      ],
+      "top5": [
+        3503,
+        1300,
+        4864,
+        1911,
+        3033
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.92
+    },
+    {
+      "id": "gen-3503",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does Automatic Prompt Engineer (APE) compare to human-generated instructions across different NLP tasks?",
+      "relevant": [
+        3503
+      ],
+      "top5": [
+        3503,
+        3665,
+        3824,
+        3884,
+        3750
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.16
+    },
+    {
+      "id": "gen-3503",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does Automatic Prompt Engineer (APE) compare to human-generated instructions across different NLP tasks?",
+      "relevant": [
+        3503
+      ],
+      "top5": [
+        3503,
+        1300,
+        4864,
+        1911,
+        3665
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.37
+    },
+    {
+      "id": "gen-3503",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does Automatic Prompt Engineer (APE) compare to human-generated instructions across different NLP tasks?",
+      "relevant": [
+        3503
+      ],
+      "top5": [
+        3503,
+        1300,
+        4864,
+        1911,
+        3665
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.45,
+      "route": "graph",
+      "retries": 0
+    },
+    {
+      "id": "gen-3308",
+      "type": "generated",
+      "system": "vector",
+      "question": "How do 0-shot prompts outperform few-shot ones in evaluating generative language models?",
+      "relevant": [
+        3308
+      ],
+      "top5": [
+        3100,
+        3308,
+        3477,
+        3968,
+        3302
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6309,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6309,
+      "seconds": 0.15
+    },
+    {
+      "id": "gen-3308",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How do 0-shot prompts outperform few-shot ones in evaluating generative language models?",
+      "relevant": [
+        3308
+      ],
+      "top5": [
+        3302,
+        3480,
+        3308,
+        3100,
+        3968
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.5,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.5,
+      "seconds": 1.94
+    },
+    {
+      "id": "gen-3308",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How do 0-shot prompts outperform few-shot ones in evaluating generative language models?",
+      "relevant": [
+        3308
+      ],
+      "top5": [
+        3302,
+        3471,
+        3824,
+        3100,
+        3308
+      ],
+      "first_hit_rank": 5,
+      "mrr": 0.2,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.3869,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.3869,
+      "seconds": 0.17
+    },
+    {
+      "id": "gen-3308",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How do 0-shot prompts outperform few-shot ones in evaluating generative language models?",
+      "relevant": [
+        3308
+      ],
+      "top5": [
+        3302,
+        3308,
+        3100,
+        3968,
+        388
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6309,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6309,
+      "seconds": 2.61
+    },
+    {
+      "id": "gen-3308",
+      "type": "generated",
+      "system": "agent",
+      "question": "How do 0-shot prompts outperform few-shot ones in evaluating generative language models?",
+      "relevant": [
+        3308
+      ],
+      "top5": [
+        3302,
+        3308,
+        3100,
+        3968,
+        388
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6309,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6309,
+      "seconds": 2.67,
+      "route": "graph",
+      "retries": 0
+    },
+    {
+      "id": "gen-589",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does Chronos framework achieve superior zero-shot performance in forecasting new datasets?",
+      "relevant": [
+        589
+      ],
+      "top5": [
+        589,
+        3736,
+        3968,
+        3512,
+        3302
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.14
+    },
+    {
+      "id": "gen-589",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does Chronos framework achieve superior zero-shot performance in forecasting new datasets?",
+      "relevant": [
+        589
+      ],
+      "top5": [
+        589,
+        3370,
+        3480,
+        3295,
+        3722
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.9
+    },
+    {
+      "id": "gen-589",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does Chronos framework achieve superior zero-shot performance in forecasting new datasets?",
+      "relevant": [
+        589
+      ],
+      "top5": [
+        589,
+        3736,
+        3968,
+        3512,
+        3302
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.13
+    },
+    {
+      "id": "gen-589",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does Chronos framework achieve superior zero-shot performance in forecasting new datasets?",
+      "relevant": [
+        589
+      ],
+      "top5": [
+        589,
+        3370,
+        3480,
+        3295,
+        3722
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.87
+    },
+    {
+      "id": "gen-589",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does Chronos framework achieve superior zero-shot performance in forecasting new datasets?",
+      "relevant": [
+        589
+      ],
+      "top5": [
+        589,
+        3370,
+        3480,
+        3295,
+        3722
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.92,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-2541",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does GPT-4o improve upon existing models in understanding audio and visual inputs?",
+      "relevant": [
+        2541
+      ],
+      "top5": [
+        2541,
+        3662,
+        3654,
+        3881,
+        3864
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.14
+    },
+    {
+      "id": "gen-2541",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does GPT-4o improve upon existing models in understanding audio and visual inputs?",
+      "relevant": [
+        2541
+      ],
+      "top5": [
+        2541,
+        1488,
+        3728,
+        9299,
+        3635
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.99
+    },
+    {
+      "id": "gen-2541",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does GPT-4o improve upon existing models in understanding audio and visual inputs?",
+      "relevant": [
+        2541
+      ],
+      "top5": [
+        2541,
+        3662,
+        3813,
+        3963,
+        3654
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.16
+    },
+    {
+      "id": "gen-2541",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does GPT-4o improve upon existing models in understanding audio and visual inputs?",
+      "relevant": [
+        2541
+      ],
+      "top5": [
+        2541,
+        3728,
+        9299,
+        3635,
+        3662
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 3.24
+    },
+    {
+      "id": "gen-2541",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does GPT-4o improve upon existing models in understanding audio and visual inputs?",
+      "relevant": [
+        2541
+      ],
+      "top5": [
+        2541,
+        3728,
+        9299,
+        3635,
+        3662
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 3.06,
+      "route": "graph",
+      "retries": 0
+    },
+    {
+      "id": "gen-1148",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does combining structure learning with graph neural networks improve anomaly detection in complex inter-sensor relationships?",
+      "relevant": [
+        1148
+      ],
+      "top5": [
+        1148,
+        1160,
+        291,
+        1529,
+        1185
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.17
+    },
+    {
+      "id": "gen-1148",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does combining structure learning with graph neural networks improve anomaly detection in complex inter-sensor relationships?",
+      "relevant": [
+        1148
+      ],
+      "top5": [
+        1148,
+        1160,
+        6021,
+        321,
+        5284
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.17
+    },
+    {
+      "id": "gen-1148",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does combining structure learning with graph neural networks improve anomaly detection in complex inter-sensor relationships?",
+      "relevant": [
+        1148
+      ],
+      "top5": [
+        291,
+        1053,
+        1148,
+        104,
+        99
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.5,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.5,
+      "seconds": 0.17
+    },
+    {
+      "id": "gen-1148",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does combining structure learning with graph neural networks improve anomaly detection in complex inter-sensor relationships?",
+      "relevant": [
+        1148
+      ],
+      "top5": [
+        1148,
+        1160,
+        6021,
+        321,
+        1185
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 3.27
+    },
+    {
+      "id": "gen-1148",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does combining structure learning with graph neural networks improve anomaly detection in complex inter-sensor relationships?",
+      "relevant": [
+        1148
+      ],
+      "top5": [
+        1148,
+        1160,
+        6021,
+        321,
+        5284
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.97,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-3875",
+      "type": "generated",
+      "system": "vector",
+      "question": "What inductive biases are most appropriate for maximizing human utility in language models?",
+      "relevant": [
+        3875
+      ],
+      "top5": [
+        1283,
+        393,
+        2402,
+        388,
+        3851
+      ],
+      "first_hit_rank": null,
+      "mrr": 0.0,
+      "recall@5": 0.0,
+      "hit@5": 0.0,
+      "ndcg@5": 0.0,
+      "recall@10": 0.0,
+      "hit@10": 0.0,
+      "ndcg@10": 0.0,
+      "seconds": 0.14
+    },
+    {
+      "id": "gen-3875",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "What inductive biases are most appropriate for maximizing human utility in language models?",
+      "relevant": [
+        3875
+      ],
+      "top5": [
+        393,
+        3658,
+        3724,
+        388,
+        3100
+      ],
+      "first_hit_rank": null,
+      "mrr": 0.0,
+      "recall@5": 0.0,
+      "hit@5": 0.0,
+      "ndcg@5": 0.0,
+      "recall@10": 0.0,
+      "hit@10": 0.0,
+      "ndcg@10": 0.0,
+      "seconds": 1.96
+    },
+    {
+      "id": "gen-3875",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "What inductive biases are most appropriate for maximizing human utility in language models?",
+      "relevant": [
+        3875
+      ],
+      "top5": [
+        3299,
+        1283,
+        3817,
+        393,
+        2402
+      ],
+      "first_hit_rank": null,
+      "mrr": 0.0,
+      "recall@5": 0.0,
+      "hit@5": 0.0,
+      "ndcg@5": 0.0,
+      "recall@10": 0.0,
+      "hit@10": 0.0,
+      "ndcg@10": 0.0,
+      "seconds": 0.17
+    },
+    {
+      "id": "gen-3875",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "What inductive biases are most appropriate for maximizing human utility in language models?",
+      "relevant": [
+        3875
+      ],
+      "top5": [
+        393,
+        3658,
+        3724,
+        3817,
+        388
+      ],
+      "first_hit_rank": null,
+      "mrr": 0.0,
+      "recall@5": 0.0,
+      "hit@5": 0.0,
+      "ndcg@5": 0.0,
+      "recall@10": 0.0,
+      "hit@10": 0.0,
+      "ndcg@10": 0.0,
+      "seconds": 2.8
+    },
+    {
+      "id": "gen-3875",
+      "type": "generated",
+      "system": "agent",
+      "question": "What inductive biases are most appropriate for maximizing human utility in language models?",
+      "relevant": [
+        3875
+      ],
+      "top5": [
+        393,
+        3658,
+        3724,
+        388,
+        3100
+      ],
+      "first_hit_rank": null,
+      "mrr": 0.0,
+      "recall@5": 0.0,
+      "hit@5": 0.0,
+      "ndcg@5": 0.0,
+      "recall@10": 0.0,
+      "hit@10": 0.0,
+      "ndcg@10": 0.0,
+      "seconds": 1.98,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-1146",
+      "type": "generated",
+      "system": "vector",
+      "question": "How can post hoc explanations improve our understanding of deep neural networks?",
+      "relevant": [
+        1146
+      ],
+      "top5": [
+        4,
+        1146,
+        459,
+        6080,
+        408
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6309,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6309,
+      "seconds": 0.14
+    },
+    {
+      "id": "gen-1146",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How can post hoc explanations improve our understanding of deep neural networks?",
+      "relevant": [
+        1146
+      ],
+      "top5": [
+        6138,
+        4,
+        1146,
+        6080,
+        459
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.5,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.5,
+      "seconds": 1.86
+    },
+    {
+      "id": "gen-1146",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How can post hoc explanations improve our understanding of deep neural networks?",
+      "relevant": [
+        1146
+      ],
+      "top5": [
+        4,
+        3,
+        1146,
+        459,
+        6080
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.5,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.5,
+      "seconds": 0.19
+    },
+    {
+      "id": "gen-1146",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How can post hoc explanations improve our understanding of deep neural networks?",
+      "relevant": [
+        1146
+      ],
+      "top5": [
+        6138,
+        4,
+        1146,
+        6080,
+        459
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.5,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.5,
+      "seconds": 2.04
+    },
+    {
+      "id": "gen-1146",
+      "type": "generated",
+      "system": "agent",
+      "question": "How can post hoc explanations improve our understanding of deep neural networks?",
+      "relevant": [
+        1146
+      ],
+      "top5": [
+        6138,
+        4,
+        1146,
+        6080,
+        459
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.5,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.5,
+      "seconds": 1.93,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-1073",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does the updated GNN benchmark framework facilitate new insights into graph positional encoding?",
+      "relevant": [
+        1073
+      ],
+      "top5": [
+        1073,
+        6105,
+        1069,
+        1053,
+        179
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.14
+    },
+    {
+      "id": "gen-1073",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does the updated GNN benchmark framework facilitate new insights into graph positional encoding?",
+      "relevant": [
+        1073
+      ],
+      "top5": [
+        1073,
+        6531,
+        2107,
+        1069,
+        197
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.0
+    },
+    {
+      "id": "gen-1073",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does the updated GNN benchmark framework facilitate new insights into graph positional encoding?",
+      "relevant": [
+        1073
+      ],
+      "top5": [
+        1053,
+        99,
+        1073,
+        6105,
+        103
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.5,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.5,
+      "seconds": 0.19
+    },
+    {
+      "id": "gen-1073",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does the updated GNN benchmark framework facilitate new insights into graph positional encoding?",
+      "relevant": [
+        1073
+      ],
+      "top5": [
+        1073,
+        6531,
+        2107,
+        1069,
+        197
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.86
+    },
+    {
+      "id": "gen-1073",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does the updated GNN benchmark framework facilitate new insights into graph positional encoding?",
+      "relevant": [
+        1073
+      ],
+      "top5": [
+        1073,
+        2107,
+        1069,
+        197,
+        6105
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 3.52,
+      "route": "graph",
+      "retries": 0
+    },
+    {
+      "id": "gen-2998",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does staged release help manage risks associated with larger language models?",
+      "relevant": [
+        2998
+      ],
+      "top5": [
+        2998,
+        3469,
+        3100,
+        3493,
+        3677
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.14
+    },
+    {
+      "id": "gen-2998",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does staged release help manage risks associated with larger language models?",
+      "relevant": [
+        2998
+      ],
+      "top5": [
+        2998,
+        3677,
+        3297,
+        1132,
+        3504
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.98
+    },
+    {
+      "id": "gen-2998",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does staged release help manage risks associated with larger language models?",
+      "relevant": [
+        2998
+      ],
+      "top5": [
+        2998,
+        3299,
+        3817,
+        3469,
+        3100
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.17
+    },
+    {
+      "id": "gen-2998",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does staged release help manage risks associated with larger language models?",
+      "relevant": [
+        2998
+      ],
+      "top5": [
+        2998,
+        3677,
+        3297,
+        1132,
+        3504
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.73
+    },
+    {
+      "id": "gen-2998",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does staged release help manage risks associated with larger language models?",
+      "relevant": [
+        2998
+      ],
+      "top5": [
+        2998,
+        3677,
+        3297,
+        1132,
+        3504
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.97,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-3751",
+      "type": "generated",
+      "system": "vector",
+      "question": "How do competing objectives and mismatched generalization lead to language model vulnerabilities?",
+      "relevant": [
+        3751
+      ],
+      "top5": [
+        1300,
+        5808,
+        3100,
+        3751,
+        3651
+      ],
+      "first_hit_rank": 4,
+      "mrr": 0.25,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.4307,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.4307,
+      "seconds": 0.14
+    },
+    {
+      "id": "gen-3751",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How do competing objectives and mismatched generalization lead to language model vulnerabilities?",
+      "relevant": [
+        3751
+      ],
+      "top5": [
+        3751,
+        1300,
+        3469,
+        3483,
+        5808
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.95
+    },
+    {
+      "id": "gen-3751",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How do competing objectives and mismatched generalization lead to language model vulnerabilities?",
+      "relevant": [
+        3751
+      ],
+      "top5": [
+        3483,
+        3299,
+        1300,
+        3817,
+        5808
+      ],
+      "first_hit_rank": 8,
+      "mrr": 0.125,
+      "recall@5": 0.0,
+      "hit@5": 0.0,
+      "ndcg@5": 0.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.3155,
+      "seconds": 0.17
+    },
+    {
+      "id": "gen-3751",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How do competing objectives and mismatched generalization lead to language model vulnerabilities?",
+      "relevant": [
+        3751
+      ],
+      "top5": [
+        3751,
+        1300,
+        3469,
+        3483,
+        5808
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.62
+    },
+    {
+      "id": "gen-3751",
+      "type": "generated",
+      "system": "agent",
+      "question": "How do competing objectives and mismatched generalization lead to language model vulnerabilities?",
+      "relevant": [
+        3751
+      ],
+      "top5": [
+        3751,
+        1300,
+        3469,
+        3483,
+        5808
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.95,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-3852",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does Video-ChatGPT handle conversations about videos effectively?",
+      "relevant": [
+        3852
+      ],
+      "top5": [
+        3852,
+        3845,
+        2394,
+        3701,
+        3737
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.14
+    },
+    {
+      "id": "gen-3852",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does Video-ChatGPT handle conversations about videos effectively?",
+      "relevant": [
+        3852
+      ],
+      "top5": [
+        3852,
+        2394,
+        3845,
+        3775,
+        3737
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.91
+    },
+    {
+      "id": "gen-3852",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does Video-ChatGPT handle conversations about videos effectively?",
+      "relevant": [
+        3852
+      ],
+      "top5": [
+        3852,
+        3845,
+        2394,
+        3701,
+        3737
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.13
+    },
+    {
+      "id": "gen-3852",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does Video-ChatGPT handle conversations about videos effectively?",
+      "relevant": [
+        3852
+      ],
+      "top5": [
+        3852,
+        2394,
+        3845,
+        3775,
+        3737
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.89
+    },
+    {
+      "id": "gen-3852",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does Video-ChatGPT handle conversations about videos effectively?",
+      "relevant": [
+        3852
+      ],
+      "top5": [
+        3852,
+        2394,
+        3845,
+        3775,
+        3737
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.94,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-3306",
+      "type": "generated",
+      "system": "vector",
+      "question": "How do varying model scales impact performance in different types of language tasks?",
+      "relevant": [
+        3306
+      ],
+      "top5": [
+        3477,
+        3306,
+        388,
+        3302,
+        3100
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6309,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6309,
+      "seconds": 0.13
+    },
+    {
+      "id": "gen-3306",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How do varying model scales impact performance in different types of language tasks?",
+      "relevant": [
+        3306
+      ],
+      "top5": [
+        3306,
+        3861,
+        3100,
+        3302,
+        3477
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.97
+    },
+    {
+      "id": "gen-3306",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How do varying model scales impact performance in different types of language tasks?",
+      "relevant": [
+        3306
+      ],
+      "top5": [
+        3477,
+        2065,
+        3306,
+        388,
+        3302
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.5,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.5,
+      "seconds": 0.17
+    },
+    {
+      "id": "gen-3306",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How do varying model scales impact performance in different types of language tasks?",
+      "relevant": [
+        3306
+      ],
+      "top5": [
+        3306,
+        3861,
+        3100,
+        3302,
+        3477
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.04
+    },
+    {
+      "id": "gen-3306",
+      "type": "generated",
+      "system": "agent",
+      "question": "How do varying model scales impact performance in different types of language tasks?",
+      "relevant": [
+        3306
+      ],
+      "top5": [
+        3306,
+        3861,
+        3100,
+        3302,
+        3477
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.98,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-2546",
+      "type": "generated",
+      "system": "vector",
+      "question": "What are the main open problems in AI-generated multimodal content creation?",
+      "relevant": [
+        2546
+      ],
+      "top5": [
+        2546,
+        604,
+        4705,
+        3494,
+        2710
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.15
+    },
+    {
+      "id": "gen-2546",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "What are the main open problems in AI-generated multimodal content creation?",
+      "relevant": [
+        2546
+      ],
+      "top5": [
+        2546,
+        604,
+        3720,
+        1297,
+        4796
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.93
+    },
+    {
+      "id": "gen-2546",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "What are the main open problems in AI-generated multimodal content creation?",
+      "relevant": [
+        2546
+      ],
+      "top5": [
+        2546,
+        604,
+        4705,
+        3494,
+        2710
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.13
+    },
+    {
+      "id": "gen-2546",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "What are the main open problems in AI-generated multimodal content creation?",
+      "relevant": [
+        2546
+      ],
+      "top5": [
+        2546,
+        604,
+        3720,
+        1297,
+        4796
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.91
+    },
+    {
+      "id": "gen-2546",
+      "type": "generated",
+      "system": "agent",
+      "question": "What are the main open problems in AI-generated multimodal content creation?",
+      "relevant": [
+        2546
+      ],
+      "top5": [
+        2546,
+        604,
+        3720,
+        1297,
+        4796
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.11,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-1157",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does the proposed MIL-based method improve WSI classification and detection without localized annotations?",
+      "relevant": [
+        1157
+      ],
+      "top5": [
+        1157,
+        299,
+        2998,
+        201,
+        396
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.15
+    },
+    {
+      "id": "gen-1157",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does the proposed MIL-based method improve WSI classification and detection without localized annotations?",
+      "relevant": [
+        1157
+      ],
+      "top5": [
+        1157,
+        1259,
+        2067,
+        291,
+        201
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.98
+    },
+    {
+      "id": "gen-1157",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does the proposed MIL-based method improve WSI classification and detection without localized annotations?",
+      "relevant": [
+        1157
+      ],
+      "top5": [
+        1157,
+        975,
+        299,
+        2998,
+        201
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.18
+    },
+    {
+      "id": "gen-1157",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does the proposed MIL-based method improve WSI classification and detection without localized annotations?",
+      "relevant": [
+        1157
+      ],
+      "top5": [
+        1157,
+        1259,
+        2067,
+        291,
+        201
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.24
+    },
+    {
+      "id": "gen-1157",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does the proposed MIL-based method improve WSI classification and detection without localized annotations?",
+      "relevant": [
+        1157
+      ],
+      "top5": [
+        1157,
+        1259,
+        2067,
+        291,
+        201
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.18,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-3835",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does HunyuanVideo achieve comparable or superior performance in video generation compared to leading closed-source models?",
+      "relevant": [
+        3835
+      ],
+      "top5": [
+        3835,
+        3966,
+        3921,
+        3904,
+        4086
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.17
+    },
+    {
+      "id": "gen-3835",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does HunyuanVideo achieve comparable or superior performance in video generation compared to leading closed-source models?",
+      "relevant": [
+        3835
+      ],
+      "top5": [
+        3835,
+        3966,
+        695,
+        1443,
+        3663
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.33
+    },
+    {
+      "id": "gen-3835",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does HunyuanVideo achieve comparable or superior performance in video generation compared to leading closed-source models?",
+      "relevant": [
+        3835
+      ],
+      "top5": [
+        3835,
+        484,
+        3966,
+        3637,
+        3921
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.18
+    },
+    {
+      "id": "gen-3835",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does HunyuanVideo achieve comparable or superior performance in video generation compared to leading closed-source models?",
+      "relevant": [
+        3835
+      ],
+      "top5": [
+        3835,
+        3966,
+        695,
+        1443,
+        3663
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.74
+    },
+    {
+      "id": "gen-3835",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does HunyuanVideo achieve comparable or superior performance in video generation compared to leading closed-source models?",
+      "relevant": [
+        3835
+      ],
+      "top5": [
+        3835,
+        3966,
+        695,
+        1443,
+        3663
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.81,
+      "route": "graph",
+      "retries": 0
+    },
+    {
+      "id": "gen-3982",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does PAIR efficiently identify semantic vulnerabilities in large language models?",
+      "relevant": [
+        3982
+      ],
+      "top5": [
+        3982,
+        1476,
+        4896,
+        3651,
+        3428
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.14
+    },
+    {
+      "id": "gen-3982",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does PAIR efficiently identify semantic vulnerabilities in large language models?",
+      "relevant": [
+        3982
+      ],
+      "top5": [
+        3982,
+        1476,
+        9247,
+        2547,
+        3428
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.01
+    },
+    {
+      "id": "gen-3982",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does PAIR efficiently identify semantic vulnerabilities in large language models?",
+      "relevant": [
+        3982
+      ],
+      "top5": [
+        3968,
+        3982,
+        1132,
+        1476,
+        4896
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6309,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6309,
+      "seconds": 0.16
+    },
+    {
+      "id": "gen-3982",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does PAIR efficiently identify semantic vulnerabilities in large language models?",
+      "relevant": [
+        3982
+      ],
+      "top5": [
+        3982,
+        1476,
+        2547,
+        3428,
+        4896
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.77
+    },
+    {
+      "id": "gen-3982",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does PAIR efficiently identify semantic vulnerabilities in large language models?",
+      "relevant": [
+        3982
+      ],
+      "top5": [
+        3982,
+        1476,
+        9247,
+        2547,
+        3428
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.02,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-1152",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does dynamically learning different channel topologies improve skeleton-based action recognition performance?",
+      "relevant": [
+        1152
+      ],
+      "top5": [
+        1152,
+        885,
+        1255,
+        944,
+        996
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.14
+    },
+    {
+      "id": "gen-1152",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does dynamically learning different channel topologies improve skeleton-based action recognition performance?",
+      "relevant": [
+        1152
+      ],
+      "top5": [
+        1152,
+        944,
+        996,
+        1227,
+        5849
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.81
+    },
+    {
+      "id": "gen-1152",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does dynamically learning different channel topologies improve skeleton-based action recognition performance?",
+      "relevant": [
+        1152
+      ],
+      "top5": [
+        1152,
+        885,
+        1255,
+        944,
+        996
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.13
+    },
+    {
+      "id": "gen-1152",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does dynamically learning different channel topologies improve skeleton-based action recognition performance?",
+      "relevant": [
+        1152
+      ],
+      "top5": [
+        1152,
+        944,
+        996,
+        1227,
+        5849
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.79
+    },
+    {
+      "id": "gen-1152",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does dynamically learning different channel topologies improve skeleton-based action recognition performance?",
+      "relevant": [
+        1152
+      ],
+      "top5": [
+        1152,
+        944,
+        996,
+        1227,
+        5849
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.84,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-3819",
+      "type": "generated",
+      "system": "vector",
+      "question": "How do large language models enable autonomous agents to learn effectively from vast web knowledge?",
+      "relevant": [
+        3819
+      ],
+      "top5": [
+        3819,
+        8667,
+        8561,
+        8823,
+        2544
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.14
+    },
+    {
+      "id": "gen-3819",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How do large language models enable autonomous agents to learn effectively from vast web knowledge?",
+      "relevant": [
+        3819
+      ],
+      "top5": [
+        3819,
+        2544,
+        8823,
+        4670,
+        3836
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.13
+    },
+    {
+      "id": "gen-3819",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How do large language models enable autonomous agents to learn effectively from vast web knowledge?",
+      "relevant": [
+        3819
+      ],
+      "top5": [
+        3819,
+        3648,
+        3968,
+        8667,
+        1132
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.17
+    },
+    {
+      "id": "gen-3819",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How do large language models enable autonomous agents to learn effectively from vast web knowledge?",
+      "relevant": [
+        3819
+      ],
+      "top5": [
+        3819,
+        2544,
+        8823,
+        2806,
+        3551
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.54
+    },
+    {
+      "id": "gen-3819",
+      "type": "generated",
+      "system": "agent",
+      "question": "How do large language models enable autonomous agents to learn effectively from vast web knowledge?",
+      "relevant": [
+        3819
+      ],
+      "top5": [
+        3819,
+        2544,
+        8823,
+        4670,
+        3836
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.92,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-2387",
+      "type": "generated",
+      "system": "vector",
+      "question": "How do pre-trained language models learn generic representations for various NLP tasks?",
+      "relevant": [
+        2387
+      ],
+      "top5": [
+        3100,
+        2387,
+        2246,
+        1155,
+        1752
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6309,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6309,
+      "seconds": 0.14
+    },
+    {
+      "id": "gen-2387",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How do pre-trained language models learn generic representations for various NLP tasks?",
+      "relevant": [
+        2387
+      ],
+      "top5": [
+        1752,
+        3100,
+        3226,
+        1914,
+        2994
+      ],
+      "first_hit_rank": 6,
+      "mrr": 0.1667,
+      "recall@5": 0.0,
+      "hit@5": 0.0,
+      "ndcg@5": 0.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.3562,
+      "seconds": 1.95
+    },
+    {
+      "id": "gen-2387",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How do pre-trained language models learn generic representations for various NLP tasks?",
+      "relevant": [
+        2387
+      ],
+      "top5": [
+        3302,
+        3100,
+        1749,
+        2387,
+        2246
+      ],
+      "first_hit_rank": 4,
+      "mrr": 0.25,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.4307,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.4307,
+      "seconds": 0.17
+    },
+    {
+      "id": "gen-2387",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How do pre-trained language models learn generic representations for various NLP tasks?",
+      "relevant": [
+        2387
+      ],
+      "top5": [
+        1752,
+        3100,
+        3226,
+        1914,
+        2994
+      ],
+      "first_hit_rank": 6,
+      "mrr": 0.1667,
+      "recall@5": 0.0,
+      "hit@5": 0.0,
+      "ndcg@5": 0.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.3562,
+      "seconds": 2.03
+    },
+    {
+      "id": "gen-2387",
+      "type": "generated",
+      "system": "agent",
+      "question": "How do pre-trained language models learn generic representations for various NLP tasks?",
+      "relevant": [
+        2387
+      ],
+      "top5": [
+        1752,
+        3100,
+        3226,
+        1914,
+        2994
+      ],
+      "first_hit_rank": 6,
+      "mrr": 0.1667,
+      "recall@5": 0.0,
+      "hit@5": 0.0,
+      "ndcg@5": 0.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.3562,
+      "seconds": 2.02,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-3873",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does PaliGemma perform across various vision-language tasks?",
+      "relevant": [
+        3873
+      ],
+      "top5": [
+        3873,
+        3519,
+        3702,
+        3871,
+        3662
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.14
+    },
+    {
+      "id": "gen-3873",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does PaliGemma perform across various vision-language tasks?",
+      "relevant": [
+        3873
+      ],
+      "top5": [
+        3873,
+        3519,
+        3668,
+        3871,
+        3484
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.97
+    },
+    {
+      "id": "gen-3873",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does PaliGemma perform across various vision-language tasks?",
+      "relevant": [
+        3873
+      ],
+      "top5": [
+        3873,
+        3519,
+        3702,
+        3871,
+        3662
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.13
+    },
+    {
+      "id": "gen-3873",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does PaliGemma perform across various vision-language tasks?",
+      "relevant": [
+        3873
+      ],
+      "top5": [
+        3873,
+        3519,
+        3668,
+        3871,
+        3484
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.92
+    },
+    {
+      "id": "gen-3873",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does PaliGemma perform across various vision-language tasks?",
+      "relevant": [
+        3873
+      ],
+      "top5": [
+        3873,
+        3519,
+        3668,
+        3871,
+        3484
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.99,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-1063",
+      "type": "generated",
+      "system": "vector",
+      "question": "How do AI technologies enhance solutions to key problems in edge computing?",
+      "relevant": [
+        1063
+      ],
+      "top5": [
+        1063,
+        1059,
+        1162,
+        5292,
+        260
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.14
+    },
+    {
+      "id": "gen-1063",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How do AI technologies enhance solutions to key problems in edge computing?",
+      "relevant": [
+        1063
+      ],
+      "top5": [
+        1063,
+        1162,
+        4460,
+        1357,
+        5292
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.36
+    },
+    {
+      "id": "gen-1063",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How do AI technologies enhance solutions to key problems in edge computing?",
+      "relevant": [
+        1063
+      ],
+      "top5": [
+        1063,
+        3644,
+        1059,
+        1162,
+        5292
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.17
+    },
+    {
+      "id": "gen-1063",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How do AI technologies enhance solutions to key problems in edge computing?",
+      "relevant": [
+        1063
+      ],
+      "top5": [
+        1063,
+        1162,
+        4460,
+        1357,
+        5292
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.55
+    },
+    {
+      "id": "gen-1063",
+      "type": "generated",
+      "system": "agent",
+      "question": "How do AI technologies enhance solutions to key problems in edge computing?",
+      "relevant": [
+        1063
+      ],
+      "top5": [
+        1063,
+        1162,
+        4460,
+        1357,
+        5292
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.38,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-487",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does GTE achieve superior performance with fewer parameters compared to existing models?",
+      "relevant": [
+        487
+      ],
+      "top5": [
+        388,
+        3968,
+        2389,
+        3476,
+        3983
+      ],
+      "first_hit_rank": null,
+      "mrr": 0.0,
+      "recall@5": 0.0,
+      "hit@5": 0.0,
+      "ndcg@5": 0.0,
+      "recall@10": 0.0,
+      "hit@10": 0.0,
+      "ndcg@10": 0.0,
+      "seconds": 0.13
+    },
+    {
+      "id": "gen-487",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does GTE achieve superior performance with fewer parameters compared to existing models?",
+      "relevant": [
+        487
+      ],
+      "top5": [
+        3968,
+        588,
+        3736,
+        388,
+        3476
+      ],
+      "first_hit_rank": null,
+      "mrr": 0.0,
+      "recall@5": 0.0,
+      "hit@5": 0.0,
+      "ndcg@5": 0.0,
+      "recall@10": 0.0,
+      "hit@10": 0.0,
+      "ndcg@10": 0.0,
+      "seconds": 1.97
+    },
+    {
+      "id": "gen-487",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does GTE achieve superior performance with fewer parameters compared to existing models?",
+      "relevant": [
+        487
+      ],
+      "top5": [
+        388,
+        3968,
+        2389,
+        3476,
+        3983
+      ],
+      "first_hit_rank": null,
+      "mrr": 0.0,
+      "recall@5": 0.0,
+      "hit@5": 0.0,
+      "ndcg@5": 0.0,
+      "recall@10": 0.0,
+      "hit@10": 0.0,
+      "ndcg@10": 0.0,
+      "seconds": 0.13
+    },
+    {
+      "id": "gen-487",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does GTE achieve superior performance with fewer parameters compared to existing models?",
+      "relevant": [
+        487
+      ],
+      "top5": [
+        3968,
+        588,
+        3736,
+        388,
+        3476
+      ],
+      "first_hit_rank": null,
+      "mrr": 0.0,
+      "recall@5": 0.0,
+      "hit@5": 0.0,
+      "ndcg@5": 0.0,
+      "recall@10": 0.0,
+      "hit@10": 0.0,
+      "ndcg@10": 0.0,
+      "seconds": 1.95
+    },
+    {
+      "id": "gen-487",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does GTE achieve superior performance with fewer parameters compared to existing models?",
+      "relevant": [
+        487
+      ],
+      "top5": [
+        3968,
+        3736,
+        588,
+        3476,
+        2236
+      ],
+      "first_hit_rank": null,
+      "mrr": 0.0,
+      "recall@5": 0.0,
+      "hit@5": 0.0,
+      "ndcg@5": 0.0,
+      "recall@10": 0.0,
+      "hit@10": 0.0,
+      "ndcg@10": 0.0,
+      "seconds": 3.97,
+      "route": "hybrid",
+      "retries": 1
+    },
+    {
+      "id": "gen-3722",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does filtered and deduplicated web data alone support the creation of powerful language models?",
+      "relevant": [
+        3722
+      ],
+      "top5": [
+        3736,
+        3722,
+        3306,
+        3100,
+        3911
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6309,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6309,
+      "seconds": 0.14
+    },
+    {
+      "id": "gen-3722",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does filtered and deduplicated web data alone support the creation of powerful language models?",
+      "relevant": [
+        3722
+      ],
+      "top5": [
+        3722,
+        3736,
+        2544,
+        3808,
+        3331
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.18
+    },
+    {
+      "id": "gen-3722",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does filtered and deduplicated web data alone support the creation of powerful language models?",
+      "relevant": [
+        3722
+      ],
+      "top5": [
+        3736,
+        3299,
+        3817,
+        3722,
+        3306
+      ],
+      "first_hit_rank": 4,
+      "mrr": 0.25,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.4307,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.4307,
+      "seconds": 0.16
+    },
+    {
+      "id": "gen-3722",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does filtered and deduplicated web data alone support the creation of powerful language models?",
+      "relevant": [
+        3722
+      ],
+      "top5": [
+        3722,
+        3736,
+        2544,
+        3808,
+        3331
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.52
+    },
+    {
+      "id": "gen-3722",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does filtered and deduplicated web data alone support the creation of powerful language models?",
+      "relevant": [
+        3722
+      ],
+      "top5": [
+        3722,
+        3736,
+        2544,
+        3808,
+        3331
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.02,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-3684",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does GPQA's extreme difficulty challenge both expert humans and state-of-the-art AI?",
+      "relevant": [
+        3684
+      ],
+      "top5": [
+        3684,
+        3864,
+        3905,
+        2546,
+        3565
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.14
+    },
+    {
+      "id": "gen-3684",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does GPQA's extreme difficulty challenge both expert humans and state-of-the-art AI?",
+      "relevant": [
+        3684
+      ],
+      "top5": [
+        3684,
+        3754,
+        2546,
+        3864,
+        3669
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.97
+    },
+    {
+      "id": "gen-3684",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does GPQA's extreme difficulty challenge both expert humans and state-of-the-art AI?",
+      "relevant": [
+        3684
+      ],
+      "top5": [
+        3684,
+        101,
+        3864,
+        3815,
+        3905
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.18
+    },
+    {
+      "id": "gen-3684",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does GPQA's extreme difficulty challenge both expert humans and state-of-the-art AI?",
+      "relevant": [
+        3684
+      ],
+      "top5": [
+        3684,
+        3754,
+        2546,
+        3864,
+        3669
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.18
+    },
+    {
+      "id": "gen-3684",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does GPQA's extreme difficulty challenge both expert humans and state-of-the-art AI?",
+      "relevant": [
+        3684
+      ],
+      "top5": [
+        3684,
+        3754,
+        2546,
+        3864,
+        3669
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.0,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-1147",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does static attention in GATs limit their ability to solve certain graph problems?",
+      "relevant": [
+        1147
+      ],
+      "top5": [
+        1147,
+        1053,
+        1406,
+        302,
+        196
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.14
+    },
+    {
+      "id": "gen-1147",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does static attention in GATs limit their ability to solve certain graph problems?",
+      "relevant": [
+        1147
+      ],
+      "top5": [
+        1147,
+        7735,
+        1406,
+        302,
+        196
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.94
+    },
+    {
+      "id": "gen-1147",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does static attention in GATs limit their ability to solve certain graph problems?",
+      "relevant": [
+        1147
+      ],
+      "top5": [
+        1053,
+        1147,
+        1406,
+        302,
+        196
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6309,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6309,
+      "seconds": 0.18
+    },
+    {
+      "id": "gen-1147",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does static attention in GATs limit their ability to solve certain graph problems?",
+      "relevant": [
+        1147
+      ],
+      "top5": [
+        1147,
+        7735,
+        1406,
+        302,
+        196
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.92
+    },
+    {
+      "id": "gen-1147",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does static attention in GATs limit their ability to solve certain graph problems?",
+      "relevant": [
+        1147
+      ],
+      "top5": [
+        1147,
+        7735,
+        1406,
+        302,
+        196
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.98,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-3674",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does Instruction-Following Eval (IFEval) measure a language model's ability to follow instructions?",
+      "relevant": [
+        3674
+      ],
+      "top5": [
+        3674,
+        2545,
+        3665,
+        3469,
+        3847
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.14
+    },
+    {
+      "id": "gen-3674",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does Instruction-Following Eval (IFEval) measure a language model's ability to follow instructions?",
+      "relevant": [
+        3674
+      ],
+      "top5": [
+        3674,
+        2545,
+        3665,
+        3150,
+        8592
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.18
+    },
+    {
+      "id": "gen-3674",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does Instruction-Following Eval (IFEval) measure a language model's ability to follow instructions?",
+      "relevant": [
+        3674
+      ],
+      "top5": [
+        3665,
+        3302,
+        3674,
+        2545,
+        3299
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.5,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.5,
+      "seconds": 0.16
+    },
+    {
+      "id": "gen-3674",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does Instruction-Following Eval (IFEval) measure a language model's ability to follow instructions?",
+      "relevant": [
+        3674
+      ],
+      "top5": [
+        3674,
+        2545,
+        3665,
+        3150,
+        3469
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.78
+    },
+    {
+      "id": "gen-3674",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does Instruction-Following Eval (IFEval) measure a language model's ability to follow instructions?",
+      "relevant": [
+        3674
+      ],
+      "top5": [
+        3674,
+        2545,
+        3665,
+        3150,
+        8592
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.1,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-484",
+      "type": "generated",
+      "system": "vector",
+      "question": "How do diffusion models handle data with special structures?",
+      "relevant": [
+        484
+      ],
+      "top5": [
+        484,
+        3485,
+        3680,
+        3479,
+        3889
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.15
+    },
+    {
+      "id": "gen-484",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How do diffusion models handle data with special structures?",
+      "relevant": [
+        484
+      ],
+      "top5": [
+        484,
+        5431,
+        3485,
+        8152,
+        712
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.13
+    },
+    {
+      "id": "gen-484",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How do diffusion models handle data with special structures?",
+      "relevant": [
+        484
+      ],
+      "top5": [
+        484,
+        3485,
+        3468,
+        712,
+        764
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.16
+    },
+    {
+      "id": "gen-484",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How do diffusion models handle data with special structures?",
+      "relevant": [
+        484
+      ],
+      "top5": [
+        484,
+        5431,
+        3485,
+        8152,
+        712
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 3.51
+    },
+    {
+      "id": "gen-484",
+      "type": "generated",
+      "system": "agent",
+      "question": "How do diffusion models handle data with special structures?",
+      "relevant": [
+        484
+      ],
+      "top5": [
+        484,
+        5431,
+        3485,
+        8152,
+        712
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.75,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-894",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does the personalized propagation of neural predictions (PPNP) model improve graph classification by considering a larger neighborhood?",
+      "relevant": [
+        894
+      ],
+      "top5": [
+        894,
+        1218,
+        497,
+        6502,
+        6159
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.15
+    },
+    {
+      "id": "gen-894",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does the personalized propagation of neural predictions (PPNP) model improve graph classification by considering a larger neighborhood?",
+      "relevant": [
+        894
+      ],
+      "top5": [
+        894,
+        6159,
+        1102,
+        1122,
+        911
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 3.04
+    },
+    {
+      "id": "gen-894",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does the personalized propagation of neural predictions (PPNP) model improve graph classification by considering a larger neighborhood?",
+      "relevant": [
+        894
+      ],
+      "top5": [
+        975,
+        894,
+        1218,
+        497,
+        6502
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6309,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6309,
+      "seconds": 0.19
+    },
+    {
+      "id": "gen-894",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does the personalized propagation of neural predictions (PPNP) model improve graph classification by considering a larger neighborhood?",
+      "relevant": [
+        894
+      ],
+      "top5": [
+        894,
+        6159,
+        1102,
+        1122,
+        911
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.6
+    },
+    {
+      "id": "gen-894",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does the personalized propagation of neural predictions (PPNP) model improve graph classification by considering a larger neighborhood?",
+      "relevant": [
+        894
+      ],
+      "top5": [
+        894,
+        6159,
+        1102,
+        1122,
+        911
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.23,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-3969",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does InternVL3's unified multimodal pre-training approach improve performance compared to post-hoc methods?",
+      "relevant": [
+        3969
+      ],
+      "top5": [
+        3969,
+        3832,
+        3843,
+        1155,
+        3914
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.16
+    },
+    {
+      "id": "gen-3969",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does InternVL3's unified multimodal pre-training approach improve performance compared to post-hoc methods?",
+      "relevant": [
+        3969
+      ],
+      "top5": [
+        3969,
+        3832,
+        3871,
+        3864,
+        2546
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.77
+    },
+    {
+      "id": "gen-3969",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does InternVL3's unified multimodal pre-training approach improve performance compared to post-hoc methods?",
+      "relevant": [
+        3969
+      ],
+      "top5": [
+        3969,
+        3832,
+        1910,
+        3295,
+        3843
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.17
+    },
+    {
+      "id": "gen-3969",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does InternVL3's unified multimodal pre-training approach improve performance compared to post-hoc methods?",
+      "relevant": [
+        3969
+      ],
+      "top5": [
+        3969,
+        3832,
+        3871,
+        3864,
+        2546
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 4.23
+    },
+    {
+      "id": "gen-3969",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does InternVL3's unified multimodal pre-training approach improve performance compared to post-hoc methods?",
+      "relevant": [
+        3969
+      ],
+      "top5": [
+        3969,
+        3832,
+        3871,
+        3864,
+        2546
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 3.17,
+      "route": "graph",
+      "retries": 0
+    },
+    {
+      "id": "gen-1301",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does CodeT5+'s flexible architecture and diverse pretraining objectives improve model performance across various code tasks?",
+      "relevant": [
+        1301
+      ],
+      "top5": [
+        1301,
+        1138,
+        3566,
+        3968,
+        2543
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.16
+    },
+    {
+      "id": "gen-1301",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does CodeT5+'s flexible architecture and diverse pretraining objectives improve model performance across various code tasks?",
+      "relevant": [
+        1301
+      ],
+      "top5": [
+        1301,
+        1138,
+        3968,
+        3603,
+        3566
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.76
+    },
+    {
+      "id": "gen-1301",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does CodeT5+'s flexible architecture and diverse pretraining objectives improve model performance across various code tasks?",
+      "relevant": [
+        1301
+      ],
+      "top5": [
+        1138,
+        1438,
+        1301,
+        1910,
+        3566
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.5,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.5,
+      "seconds": 0.17
+    },
+    {
+      "id": "gen-1301",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does CodeT5+'s flexible architecture and diverse pretraining objectives improve model performance across various code tasks?",
+      "relevant": [
+        1301
+      ],
+      "top5": [
+        1301,
+        1138,
+        3968,
+        3603,
+        3566
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 4.99
+    },
+    {
+      "id": "gen-1301",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does CodeT5+'s flexible architecture and diverse pretraining objectives improve model performance across various code tasks?",
+      "relevant": [
+        1301
+      ],
+      "top5": [
+        1301,
+        1138,
+        3968,
+        3603,
+        3566
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 4.09,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-4315",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does fine-tuning GPT-3 with behavior cloning improve its ability to provide accurate factual answers?",
+      "relevant": [
+        4315
+      ],
+      "top5": [
+        2688,
+        3791,
+        4315,
+        3469,
+        4477
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.5,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.5,
+      "seconds": 0.24
+    },
+    {
+      "id": "gen-4315",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does fine-tuning GPT-3 with behavior cloning improve its ability to provide accurate factual answers?",
+      "relevant": [
+        4315
+      ],
+      "top5": [
+        4315,
+        2688,
+        3635,
+        3612,
+        3469
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 3.71
+    },
+    {
+      "id": "gen-4315",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does fine-tuning GPT-3 with behavior cloning improve its ability to provide accurate factual answers?",
+      "relevant": [
+        4315
+      ],
+      "top5": [
+        4315,
+        3469,
+        2688,
+        3791,
+        3100
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.24
+    },
+    {
+      "id": "gen-4315",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does fine-tuning GPT-3 with behavior cloning improve its ability to provide accurate factual answers?",
+      "relevant": [
+        4315
+      ],
+      "top5": [
+        4315,
+        3968,
+        2688,
+        3612,
+        3469
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 3.51
+    },
+    {
+      "id": "gen-4315",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does fine-tuning GPT-3 with behavior cloning improve its ability to provide accurate factual answers?",
+      "relevant": [
+        4315
+      ],
+      "top5": [
+        4315,
+        2688,
+        3635,
+        3612,
+        3469
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 3.02,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-489",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does MLOps help automate and operationalize machine learning products?",
+      "relevant": [
+        489
+      ],
+      "top5": [
+        489,
+        399,
+        5562,
+        870,
+        5397
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.22
+    },
+    {
+      "id": "gen-489",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does MLOps help automate and operationalize machine learning products?",
+      "relevant": [
+        489
+      ],
+      "top5": [
+        489,
+        5562,
+        45,
+        399,
+        782
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.33
+    },
+    {
+      "id": "gen-489",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does MLOps help automate and operationalize machine learning products?",
+      "relevant": [
+        489
+      ],
+      "top5": [
+        1293,
+        489,
+        399,
+        5562,
+        870
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6309,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6309,
+      "seconds": 0.19
+    },
+    {
+      "id": "gen-489",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does MLOps help automate and operationalize machine learning products?",
+      "relevant": [
+        489
+      ],
+      "top5": [
+        489,
+        5562,
+        45,
+        399,
+        782
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.22
+    },
+    {
+      "id": "gen-489",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does MLOps help automate and operationalize machine learning products?",
+      "relevant": [
+        489
+      ],
+      "top5": [
+        489,
+        5562,
+        45,
+        399,
+        782
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.29,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-3757",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does interleaving retrieval with steps improve multi-step question answering for large language models?",
+      "relevant": [
+        3757
+      ],
+      "top5": [
+        3757,
+        8339,
+        2753,
+        3304,
+        4367
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.16
+    },
+    {
+      "id": "gen-3757",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does interleaving retrieval with steps improve multi-step question answering for large language models?",
+      "relevant": [
+        3757
+      ],
+      "top5": [
+        3757,
+        9254,
+        8606,
+        2753,
+        4430
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.74
+    },
+    {
+      "id": "gen-3757",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does interleaving retrieval with steps improve multi-step question answering for large language models?",
+      "relevant": [
+        3757
+      ],
+      "top5": [
+        3757,
+        3968,
+        8339,
+        1132,
+        2753
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.17
+    },
+    {
+      "id": "gen-3757",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does interleaving retrieval with steps improve multi-step question answering for large language models?",
+      "relevant": [
+        3757
+      ],
+      "top5": [
+        3757,
+        9254,
+        8606,
+        2753,
+        4430
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.85
+    },
+    {
+      "id": "gen-3757",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does interleaving retrieval with steps improve multi-step question answering for large language models?",
+      "relevant": [
+        3757
+      ],
+      "top5": [
+        3757,
+        9254,
+        8606,
+        2753,
+        4430
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.79,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-3984",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does Segment Anything Model 3 improve object detection and segmentation across images and videos using concept prompts?",
+      "relevant": [
+        3984
+      ],
+      "top5": [
+        3638,
+        3984,
+        3884,
+        3854,
+        1500
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6309,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6309,
+      "seconds": 0.23
+    },
+    {
+      "id": "gen-3984",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does Segment Anything Model 3 improve object detection and segmentation across images and videos using concept prompts?",
+      "relevant": [
+        3984
+      ],
+      "top5": [
+        3984,
+        1500,
+        3638,
+        3854,
+        1334
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.17
+    },
+    {
+      "id": "gen-3984",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does Segment Anything Model 3 improve object detection and segmentation across images and videos using concept prompts?",
+      "relevant": [
+        3984
+      ],
+      "top5": [
+        3638,
+        3824,
+        3984,
+        3884,
+        975
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.5,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.5,
+      "seconds": 0.18
+    },
+    {
+      "id": "gen-3984",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does Segment Anything Model 3 improve object detection and segmentation across images and videos using concept prompts?",
+      "relevant": [
+        3984
+      ],
+      "top5": [
+        3984,
+        1500,
+        3638,
+        3854,
+        1334
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.76
+    },
+    {
+      "id": "gen-3984",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does Segment Anything Model 3 improve object detection and segmentation across images and videos using concept prompts?",
+      "relevant": [
+        3984
+      ],
+      "top5": [
+        3984,
+        1500,
+        3638,
+        3854,
+        1334
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.09,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-1071",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does the use of Earth Mover's Distance for image region matching improve few-shot classification performance?",
+      "relevant": [
+        1071
+      ],
+      "top5": [
+        1071,
+        1143,
+        1004,
+        106,
+        1302
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.14
+    },
+    {
+      "id": "gen-1071",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does the use of Earth Mover's Distance for image region matching improve few-shot classification performance?",
+      "relevant": [
+        1071
+      ],
+      "top5": [
+        1071,
+        106,
+        255,
+        1004,
+        5859
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 1.97
+    },
+    {
+      "id": "gen-1071",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does the use of Earth Mover's Distance for image region matching improve few-shot classification performance?",
+      "relevant": [
+        1071
+      ],
+      "top5": [
+        975,
+        1071,
+        1143,
+        1004,
+        106
+      ],
+      "first_hit_rank": 2,
+      "mrr": 0.5,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.6309,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.6309,
+      "seconds": 0.17
+    },
+    {
+      "id": "gen-1071",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does the use of Earth Mover's Distance for image region matching improve few-shot classification performance?",
+      "relevant": [
+        1071
+      ],
+      "top5": [
+        1071,
+        106,
+        255,
+        1004,
+        5859
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.24
+    },
+    {
+      "id": "gen-1071",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does the use of Earth Mover's Distance for image region matching improve few-shot classification performance?",
+      "relevant": [
+        1071
+      ],
+      "top5": [
+        1071,
+        106,
+        255,
+        1004,
+        5859
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.3,
+      "route": "graph",
+      "retries": 0
+    },
+    {
+      "id": "gen-212",
+      "type": "generated",
+      "system": "vector",
+      "question": "What are the common inductive biases present in all contrastive learning systems?",
+      "relevant": [
+        212
+      ],
+      "top5": [
+        886,
+        1283,
+        212,
+        393,
+        3696
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.5,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.5,
+      "seconds": 0.15
+    },
+    {
+      "id": "gen-212",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "What are the common inductive biases present in all contrastive learning systems?",
+      "relevant": [
+        212
+      ],
+      "top5": [
+        212,
+        886,
+        393,
+        966,
+        1283
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.11
+    },
+    {
+      "id": "gen-212",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "What are the common inductive biases present in all contrastive learning systems?",
+      "relevant": [
+        212
+      ],
+      "top5": [
+        1137,
+        886,
+        1283,
+        212,
+        393
+      ],
+      "first_hit_rank": 4,
+      "mrr": 0.25,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.4307,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.4307,
+      "seconds": 0.17
+    },
+    {
+      "id": "gen-212",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "What are the common inductive biases present in all contrastive learning systems?",
+      "relevant": [
+        212
+      ],
+      "top5": [
+        212,
+        886,
+        393,
+        966,
+        1283
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.23
+    },
+    {
+      "id": "gen-212",
+      "type": "generated",
+      "system": "agent",
+      "question": "What are the common inductive biases present in all contrastive learning systems?",
+      "relevant": [
+        212
+      ],
+      "top5": [
+        212,
+        886,
+        393,
+        966,
+        1283
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.19,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-1919",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does K-BERT handle the knowledge noise issue while incorporating domain knowledge into language models?",
+      "relevant": [
+        1919
+      ],
+      "top5": [
+        1919,
+        7468,
+        4441,
+        1750,
+        4442
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 0.15
+    },
+    {
+      "id": "gen-1919",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does K-BERT handle the knowledge noise issue while incorporating domain knowledge into language models?",
+      "relevant": [
+        1919
+      ],
+      "top5": [
+        1919,
+        7468,
+        1884,
+        4442,
+        4300
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.04
+    },
+    {
+      "id": "gen-1919",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does K-BERT handle the knowledge noise issue while incorporating domain knowledge into language models?",
+      "relevant": [
+        1919
+      ],
+      "top5": [
+        1750,
+        3299,
+        1919,
+        3817,
+        7468
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.5,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.5,
+      "seconds": 0.18
+    },
+    {
+      "id": "gen-1919",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does K-BERT handle the knowledge noise issue while incorporating domain knowledge into language models?",
+      "relevant": [
+        1919
+      ],
+      "top5": [
+        1919,
+        7468,
+        1884,
+        4442,
+        4300
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.84
+    },
+    {
+      "id": "gen-1919",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does K-BERT handle the knowledge noise issue while incorporating domain knowledge into language models?",
+      "relevant": [
+        1919
+      ],
+      "top5": [
+        1919,
+        7468,
+        1884,
+        4442,
+        4300
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 2.95,
+      "route": "vector",
+      "retries": 0
+    },
+    {
+      "id": "gen-3677",
+      "type": "generated",
+      "system": "vector",
+      "question": "How does the use of a mixed dataset improve financial task performance in language models?",
+      "relevant": [
+        3677
+      ],
+      "top5": [
+        3306,
+        3302,
+        3677,
+        1300,
+        8517
+      ],
+      "first_hit_rank": 3,
+      "mrr": 0.3333,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.5,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.5,
+      "seconds": 0.23
+    },
+    {
+      "id": "gen-3677",
+      "type": "generated",
+      "system": "vector+rerank",
+      "question": "How does the use of a mixed dataset improve financial task performance in language models?",
+      "relevant": [
+        3677
+      ],
+      "top5": [
+        3677,
+        8517,
+        5703,
+        1300,
+        3302
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 3.55
+    },
+    {
+      "id": "gen-3677",
+      "type": "generated",
+      "system": "hybrid",
+      "question": "How does the use of a mixed dataset improve financial task performance in language models?",
+      "relevant": [
+        3677
+      ],
+      "top5": [
+        3302,
+        3306,
+        3299,
+        3817,
+        3677
+      ],
+      "first_hit_rank": 5,
+      "mrr": 0.2,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 0.3869,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 0.3869,
+      "seconds": 0.23
+    },
+    {
+      "id": "gen-3677",
+      "type": "generated",
+      "system": "hybrid+rerank",
+      "question": "How does the use of a mixed dataset improve financial task performance in language models?",
+      "relevant": [
+        3677
+      ],
+      "top5": [
+        3677,
+        8517,
+        1300,
+        3665,
+        3302
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 5.18
+    },
+    {
+      "id": "gen-3677",
+      "type": "generated",
+      "system": "agent",
+      "question": "How does the use of a mixed dataset improve financial task performance in language models?",
+      "relevant": [
+        3677
+      ],
+      "top5": [
+        3677,
+        8517,
+        1300,
+        3665,
+        3302
+      ],
+      "first_hit_rank": 1,
+      "mrr": 1.0,
+      "recall@5": 1.0,
+      "hit@5": 1.0,
+      "ndcg@5": 1.0,
+      "recall@10": 1.0,
+      "hit@10": 1.0,
+      "ndcg@10": 1.0,
+      "seconds": 5.41,
+      "route": "graph",
+      "retries": 0
+    }
+  ]
+}

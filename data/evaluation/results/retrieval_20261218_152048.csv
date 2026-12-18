@@ -1,0 +1,101 @@
+first_hit_rank,hit@10,hit@5,id,mrr,ndcg@10,ndcg@5,question,recall@10,recall@5,relevant,retries,route,seconds,system,top5,type
+1,1.0,1.0,m01,1.0,1.0,1.0,How does Self-RAG decide when to retrieve?,1.0,1.0,[3715],,,1.56,vector,"[3715, 2542, 9482, 9716, 1371]",vector
+1,1.0,1.0,m01,1.0,1.0,1.0,How does Self-RAG decide when to retrieve?,1.0,1.0,[3715],,,3.42,vector+rerank,"[3715, 3740, 3884, 584, 4801]",vector
+1,1.0,1.0,m01,1.0,1.0,1.0,How does Self-RAG decide when to retrieve?,1.0,1.0,[3715],,,0.11,hybrid,"[3715, 2542, 9482, 9716, 1371]",vector
+1,1.0,1.0,m01,1.0,1.0,1.0,How does Self-RAG decide when to retrieve?,1.0,1.0,[3715],,,1.49,hybrid+rerank,"[3715, 3740, 3884, 584, 4801]",vector
+1,1.0,1.0,m01,1.0,1.0,1.0,How does Self-RAG decide when to retrieve?,1.0,1.0,[3715],0,vector,1.42,agent,"[3715, 3740, 3884, 584, 4801]",vector
+2,1.0,1.0,m02,0.5,0.6309,0.6309,Which metrics can evaluate a RAG pipeline without human reference answers?,1.0,1.0,[3803],,,0.09,vector,"[1292, 3803, 9533, 4871, 9239]",vector
+1,1.0,1.0,m02,1.0,1.0,1.0,Which metrics can evaluate a RAG pipeline without human reference answers?,1.0,1.0,[3803],,,1.43,vector+rerank,"[3803, 9701, 9379, 1292, 9533]",vector
+2,1.0,1.0,m02,0.5,0.6309,0.6309,Which metrics can evaluate a RAG pipeline without human reference answers?,1.0,1.0,[3803],,,0.46,hybrid,"[1292, 3803, 4291, 9533, 4871]",vector
+1,1.0,1.0,m02,1.0,1.0,1.0,Which metrics can evaluate a RAG pipeline without human reference answers?,1.0,1.0,[3803],,,2.01,hybrid+rerank,"[3803, 9701, 1292, 9533, 3715]",vector
+1,1.0,1.0,m02,1.0,1.0,1.0,Which metrics can evaluate a RAG pipeline without human reference answers?,1.0,1.0,[3803],0,hybrid,2.2,agent,"[3803, 9701, 1292, 9533, 3715]",vector
+1,1.0,1.0,m03,1.0,1.0,1.0,Can dense passage retrieval beat BM25 for open-domain question answering?,1.0,1.0,[1909],,,0.1,vector,"[1909, 4361, 3304, 4463, 4302]",vector
+1,1.0,1.0,m03,1.0,1.0,1.0,Can dense passage retrieval beat BM25 for open-domain question answering?,1.0,1.0,[1909],,,1.47,vector+rerank,"[1909, 4437, 3304, 4361, 4316]",vector
+1,1.0,1.0,m03,1.0,1.0,1.0,Can dense passage retrieval beat BM25 for open-domain question answering?,1.0,1.0,[1909],,,0.63,hybrid,"[1909, 3304, 1750, 4361, 1142]",vector
+1,1.0,1.0,m03,1.0,1.0,1.0,Can dense passage retrieval beat BM25 for open-domain question answering?,1.0,1.0,[1909],,,1.91,hybrid+rerank,"[1909, 4437, 3304, 4361, 4316]",vector
+1,1.0,1.0,m03,1.0,1.0,1.0,Can dense passage retrieval beat BM25 for open-domain question answering?,1.0,1.0,[1909],0,graph,2.14,agent,"[1909, 4437, 3304, 4361, 4316]",vector
+1,1.0,1.0,m04,1.0,1.0,1.0,How can an entity graph with community summaries answer global questions about a whole corpus?,1.0,1.0,[584],,,0.1,vector,"[584, 8148, 1739, 7004, 7908]",vector
+1,1.0,1.0,m04,1.0,1.0,1.0,How can an entity graph with community summaries answer global questions about a whole corpus?,1.0,1.0,[584],,,1.76,vector+rerank,"[584, 4456, 6655, 7748, 8148]",vector
+1,1.0,1.0,m04,1.0,1.0,1.0,How can an entity graph with community summaries answer global questions about a whole corpus?,1.0,1.0,[584],,,0.09,hybrid,"[584, 8148, 1739, 7004, 7908]",vector
+1,1.0,1.0,m04,1.0,1.0,1.0,How can an entity graph with community summaries answer global questions about a whole corpus?,1.0,1.0,[584],,,1.48,hybrid+rerank,"[584, 4456, 6655, 7748, 8148]",vector
+1,1.0,1.0,m04,1.0,1.0,1.0,How can an entity graph with community summaries answer global questions about a whole corpus?,1.0,1.0,[584],0,vector,1.57,agent,"[584, 4456, 6655, 7748, 8148]",vector
+12,0.0,0.0,m05,0.0833,0.0,0.0,"What are the naive, advanced and modular paradigms of retrieval-augmented generation?",0.0,0.0,[1292],,,0.12,vector,"[4826, 9434, 2566, 9805, 9307]",vector
+2,1.0,1.0,m05,0.5,0.6309,0.6309,"What are the naive, advanced and modular paradigms of retrieval-augmented generation?",1.0,1.0,[1292],,,2.08,vector+rerank,"[2762, 1292, 9505, 9597, 3578]",vector
+1,1.0,1.0,m05,1.0,1.0,1.0,"What are the naive, advanced and modular paradigms of retrieval-augmented generation?",1.0,1.0,[1292],,,0.2,hybrid,"[1292, 4826, 9434, 2566, 4291]",vector
+2,1.0,1.0,m05,0.5,0.6309,0.6309,"What are the naive, advanced and modular paradigms of retrieval-augmented generation?",1.0,1.0,[1292],,,5.76,hybrid+rerank,"[2762, 1292, 9597, 3578, 2566]",vector
+2,1.0,1.0,m05,0.5,0.6309,0.6309,"What are the naive, advanced and modular paradigms of retrieval-augmented generation?",1.0,1.0,[1292],0,vector,3.73,agent,"[2762, 1292, 9505, 9597, 3578]",vector
+2,1.0,1.0,m06,0.5,0.6309,0.6309,How can language model pipelines be optimized automatically instead of hand-writing prompts?,1.0,1.0,[3740],,,0.22,vector,"[3759, 3740, 3503, 8353, 8373]",vector
+1,1.0,1.0,m06,1.0,1.0,1.0,How can language model pipelines be optimized automatically instead of hand-writing prompts?,1.0,1.0,[3740],,,4.69,vector+rerank,"[3740, 3759, 1911, 2688, 3503]",vector
+3,1.0,1.0,m06,0.3333,0.5,0.5,How can language model pipelines be optimized automatically instead of hand-writing prompts?,1.0,1.0,[3740],,,0.53,hybrid,"[3824, 3759, 3740, 3503, 3299]",vector
+1,1.0,1.0,m06,1.0,1.0,1.0,How can language model pipelines be optimized automatically instead of hand-writing prompts?,1.0,1.0,[3740],,,5.19,hybrid+rerank,"[3740, 3759, 1911, 2688, 3503]",vector
+1,1.0,1.0,m06,1.0,1.0,1.0,How can language model pipelines be optimized automatically instead of hand-writing prompts?,1.0,1.0,[3740],0,vector,3.8,agent,"[3740, 3759, 1911, 2688, 3503]",vector
+9,1.0,0.0,m07,0.1111,0.301,0.0,How are hard negatives built from an asynchronously updated ANN index for dense retriever training?,1.0,0.0,[4293],,,0.27,vector,"[3, 1145, 1909, 3257, 261]",vector
+1,1.0,1.0,m07,1.0,1.0,1.0,How are hard negatives built from an asynchronously updated ANN index for dense retriever training?,1.0,1.0,[4293],,,2.97,vector+rerank,"[4293, 1909, 3, 4436, 3757]",vector
+9,1.0,0.0,m07,0.1111,0.301,0.0,How are hard negatives built from an asynchronously updated ANN index for dense retriever training?,1.0,0.0,[4293],,,0.15,hybrid,"[3, 1145, 1909, 3257, 261]",vector
+1,1.0,1.0,m07,1.0,1.0,1.0,How are hard negatives built from an asynchronously updated ANN index for dense retriever training?,1.0,1.0,[4293],,,3.31,hybrid+rerank,"[4293, 1909, 3, 4436, 3757]",vector
+1,1.0,1.0,m07,1.0,1.0,1.0,How are hard negatives built from an asynchronously updated ANN index for dense retriever training?,1.0,1.0,[4293],0,vector,3.2,agent,"[4293, 1909, 3, 4436, 3757]",vector
+1,1.0,1.0,m08,1.0,1.0,1.0,Should a corpus be indexed by propositions instead of passages or sentences?,1.0,1.0,[4868],,,0.18,vector,"[4868, 1292, 4481, 4991, 3304]",vector
+1,1.0,1.0,m08,1.0,1.0,1.0,Should a corpus be indexed by propositions instead of passages or sentences?,1.0,1.0,[4868],,,2.49,vector+rerank,"[4868, 1292, 4991, 113, 3803]",vector
+1,1.0,1.0,m08,1.0,1.0,1.0,Should a corpus be indexed by propositions instead of passages or sentences?,1.0,1.0,[4868],,,0.22,hybrid,"[4868, 1292, 4481, 4991, 3304]",vector
+1,1.0,1.0,m08,1.0,1.0,1.0,Should a corpus be indexed by propositions instead of passages or sentences?,1.0,1.0,[4868],,,2.68,hybrid+rerank,"[4868, 1292, 4991, 113, 3803]",vector
+1,1.0,1.0,m08,1.0,1.0,1.0,Should a corpus be indexed by propositions instead of passages or sentences?,1.0,1.0,[4868],0,hybrid,2.64,agent,"[4868, 1292, 4991, 113, 3803]",vector
+3,1.0,1.0,m09,0.3333,0.3066,0.3066,How can a model decide when and what to retrieve during long-form generation?,0.5,0.5,"[3715, 3721]",,,0.15,vector,"[3834, 3817, 3721, 9535, 2542]",vector
+3,1.0,1.0,m09,0.3333,0.3066,0.3066,How can a model decide when and what to retrieve during long-form generation?,0.5,0.5,"[3715, 3721]",,,2.0,vector+rerank,"[9535, 2542, 3721, 1292, 3980]",vector
+3,1.0,1.0,m09,0.3333,0.3066,0.3066,How can a model decide when and what to retrieve during long-form generation?,0.5,0.5,"[3715, 3721]",,,0.14,hybrid,"[3834, 3817, 3721, 9535, 2542]",vector
+3,1.0,1.0,m09,0.3333,0.3066,0.3066,How can a model decide when and what to retrieve during long-form generation?,0.5,0.5,"[3715, 3721]",,,1.87,hybrid+rerank,"[9535, 2542, 3721, 1292, 3980]",vector
+3,1.0,1.0,m09,0.3333,0.3066,0.3066,How can a model decide when and what to retrieve during long-form generation?,0.5,0.5,"[3715, 3721]",0,vector,1.97,agent,"[9535, 2542, 3721, 1292, 3980]",vector
+1,1.0,1.0,m10,1.0,1.0,1.0,How can an LLM agent organize its long-term memory as linked notes?,1.0,1.0,[685],,,0.15,vector,"[685, 2693, 2716, 2833, 3819]",vector
+1,1.0,1.0,m10,1.0,1.0,1.0,How can an LLM agent organize its long-term memory as linked notes?,1.0,1.0,[685],,,1.98,vector+rerank,"[685, 3819, 2932, 8630, 2716]",vector
+2,1.0,1.0,m10,0.5,0.6309,0.6309,How can an LLM agent organize its long-term memory as linked notes?,1.0,1.0,[685],,,0.37,hybrid,"[3968, 685, 2693, 1132, 2716]",vector
+1,1.0,1.0,m10,1.0,1.0,1.0,How can an LLM agent organize its long-term memory as linked notes?,1.0,1.0,[685],,,3.05,hybrid+rerank,"[685, 3819, 2932, 8630, 2716]",vector
+1,1.0,1.0,m10,1.0,1.0,1.0,How can an LLM agent organize its long-term memory as linked notes?,1.0,1.0,[685],0,vector,2.01,agent,"[685, 3819, 2932, 8630, 2716]",vector
+10,1.0,0.0,m11,0.1,0.2891,0.0,Can adding random irrelevant documents to the context improve RAG accuracy?,1.0,0.0,[4801],,,0.13,vector,"[1292, 9325, 3803, 4952, 4902]",vector
+2,1.0,1.0,m11,0.5,0.6309,0.6309,Can adding random irrelevant documents to the context improve RAG accuracy?,1.0,1.0,[4801],,,1.94,vector+rerank,"[1292, 4801, 9520, 9325, 9510]",vector
+,0.0,0.0,m11,0.0,0.0,0.0,Can adding random irrelevant documents to the context improve RAG accuracy?,0.0,0.0,[4801],,,0.16,hybrid,"[1292, 9325, 4291, 3803, 4952]",vector
+2,1.0,1.0,m11,0.5,0.6309,0.6309,Can adding random irrelevant documents to the context improve RAG accuracy?,1.0,1.0,[4801],,,2.91,hybrid+rerank,"[1292, 4801, 9520, 9325, 2542]",vector
+2,1.0,1.0,m11,0.5,0.6309,0.6309,Can adding random irrelevant documents to the context improve RAG accuracy?,1.0,1.0,[4801],0,hybrid,3.04,agent,"[1292, 4801, 9520, 9325, 2542]",vector
+1,1.0,1.0,m12,1.0,1.0,1.0,How are hallucinations of large language models categorized and what causes them?,1.0,1.0,[2542],,,0.15,vector,"[2542, 2427, 3929, 4163, 8872]",vector
+4,1.0,1.0,m12,0.25,0.4307,0.4307,How are hallucinations of large language models categorized and what causes them?,1.0,1.0,[2542],,,1.88,vector+rerank,"[2550, 4163, 3876, 2542, 2544]",vector
+3,1.0,1.0,m12,0.3333,0.5,0.5,How are hallucinations of large language models categorized and what causes them?,1.0,1.0,[2542],,,0.21,hybrid,"[1214, 3968, 2542, 1132, 2427]",vector
+4,1.0,1.0,m12,0.25,0.4307,0.4307,How are hallucinations of large language models categorized and what causes them?,1.0,1.0,[2542],,,3.69,hybrid+rerank,"[2550, 4163, 3876, 2542, 2544]",vector
+4,1.0,1.0,m12,0.25,0.4307,0.4307,How are hallucinations of large language models categorized and what causes them?,1.0,1.0,[2542],0,vector,2.45,agent,"[2550, 4163, 3876, 2542, 2544]",vector
+1,1.0,1.0,m13,1.0,1.0,1.0,What is the taxonomy of prompting techniques for generative AI?,1.0,1.0,[3884],,,0.16,vector,"[3884, 2544, 3471, 498, 4803]",vector
+1,1.0,1.0,m13,1.0,1.0,1.0,What is the taxonomy of prompting techniques for generative AI?,1.0,1.0,[3884],,,1.9,vector+rerank,"[3884, 2544, 498, 3743, 1304]",vector
+2,1.0,1.0,m13,0.5,0.6309,0.6309,What is the taxonomy of prompting techniques for generative AI?,1.0,1.0,[3884],,,0.2,hybrid,"[3669, 3884, 2544, 290, 3471]",vector
+1,1.0,1.0,m13,1.0,1.0,1.0,What is the taxonomy of prompting techniques for generative AI?,1.0,1.0,[3884],,,2.93,hybrid+rerank,"[3884, 2544, 3669, 498, 3648]",vector
+1,1.0,1.0,m13,1.0,1.0,1.0,What is the taxonomy of prompting techniques for generative AI?,1.0,1.0,[3884],0,vector,1.95,agent,"[3884, 2544, 498, 3743, 1304]",vector
+4,1.0,1.0,m14,0.25,0.4307,0.4307,Should we use retrieval or long-context LLMs to process very long inputs?,1.0,1.0,[9368],,,0.15,vector,"[747, 4653, 1292, 9368, 1300]",vector
+1,1.0,1.0,m14,1.0,1.0,1.0,Should we use retrieval or long-context LLMs to process very long inputs?,1.0,1.0,[9368],,,1.9,vector+rerank,"[9368, 747, 2718, 9616, 4653]",vector
+6,1.0,0.0,m14,0.1667,0.3562,0.0,Should we use retrieval or long-context LLMs to process very long inputs?,1.0,0.0,[9368],,,0.18,hybrid,"[3968, 747, 4653, 1292, 1132]",vector
+1,1.0,1.0,m14,1.0,1.0,1.0,Should we use retrieval or long-context LLMs to process very long inputs?,1.0,1.0,[9368],,,3.13,hybrid+rerank,"[9368, 747, 2718, 9616, 4653]",vector
+1,1.0,1.0,m14,1.0,1.0,1.0,Should we use retrieval or long-context LLMs to process very long inputs?,1.0,1.0,[9368],0,graph,3.03,agent,"[9368, 747, 2718, 4653, 1292]",vector
+1,1.0,1.0,m15,1.0,0.6131,0.6131,Which papers combine large language models with knowledge graphs?,0.5,0.5,"[1369, 7890]",,,0.14,vector,"[1369, 2450, 2499, 2656, 2647]",graph
+6,1.0,0.0,m15,0.1667,0.2184,0.0,Which papers combine large language models with knowledge graphs?,0.5,0.0,"[1369, 7890]",,,1.79,vector+rerank,"[2450, 7926, 2499, 1405, 2647]",graph
+1,1.0,1.0,m15,1.0,0.6131,0.6131,Which papers combine large language models with knowledge graphs?,0.5,0.5,"[1369, 7890]",,,0.26,hybrid,"[1369, 1136, 3968, 2450, 1132]",graph
+5,1.0,1.0,m15,0.2,0.2372,0.2372,Which papers combine large language models with knowledge graphs?,0.5,0.5,"[1369, 7890]",,,2.58,hybrid+rerank,"[2450, 2499, 1405, 2647, 1369]",graph
+4,1.0,1.0,m15,0.25,0.2641,0.2641,Which papers combine large language models with knowledge graphs?,0.5,0.5,"[1369, 7890]",0,graph,2.6,agent,"[2450, 2499, 2647, 1369, 2049]",graph
+4,1.0,1.0,m16,0.25,0.3378,0.2021,Which methods are used to evaluate the retrieval component of retrieval-augmented generation?,0.6667,0.3333,"[2577, 3803, 9434]",,,0.13,vector,"[3578, 9805, 4826, 2577, 9355]",graph
+1,1.0,1.0,m16,1.0,0.6714,0.6714,Which methods are used to evaluate the retrieval component of retrieval-augmented generation?,0.6667,0.6667,"[2577, 3803, 9434]",,,2.05,vector+rerank,"[2577, 9355, 9670, 9434, 4826]",graph
+6,1.0,0.0,m16,0.1667,0.1672,0.0,Which methods are used to evaluate the retrieval component of retrieval-augmented generation?,0.3333,0.0,"[2577, 3803, 9434]",,,0.27,hybrid,"[1292, 3578, 9805, 4826, 4291]",graph
+1,1.0,1.0,m16,1.0,0.6714,0.6714,Which methods are used to evaluate the retrieval component of retrieval-augmented generation?,0.6667,0.6667,"[2577, 3803, 9434]",,,3.8,hybrid+rerank,"[2577, 9355, 9670, 9434, 4826]",graph
+1,1.0,1.0,m16,1.0,0.7039,0.7039,Which methods are used to evaluate the retrieval component of retrieval-augmented generation?,0.6667,0.6667,"[2577, 3803, 9434]",0,graph,3.26,agent,"[2577, 9355, 9434, 4826, 3721]",graph
+1,1.0,1.0,m17,1.0,0.8194,0.6714,Which graph neural network methods are used for recommender systems?,1.0,0.6667,"[497, 624, 1516]",,,0.29,vector,"[497, 1218, 3, 1516, 103]",graph
+2,1.0,1.0,m17,0.5,0.6546,0.4982,Which graph neural network methods are used for recommender systems?,1.0,0.6667,"[497, 624, 1516]",,,1.88,vector+rerank,"[6025, 624, 1218, 497, 3]",graph
+3,1.0,1.0,m17,0.3333,0.3911,0.2346,Which graph neural network methods are used for recommender systems?,0.6667,0.3333,"[497, 624, 1516]",,,0.21,hybrid,"[103, 101, 497, 99, 1218]",graph
+2,1.0,1.0,m17,0.5,0.6546,0.4982,Which graph neural network methods are used for recommender systems?,1.0,0.6667,"[497, 624, 1516]",,,3.52,hybrid+rerank,"[6025, 624, 1218, 497, 3]",graph
+2,1.0,1.0,m17,0.5,0.6546,0.4982,Which graph neural network methods are used for recommender systems?,1.0,0.6667,"[497, 624, 1516]",0,graph,3.56,agent,"[6025, 624, 1218, 497, 3]",graph
+2,1.0,1.0,m18,0.5,0.5854,0.2961,Compare dense and sparse retrieval,1.0,0.3333,"[1909, 4293, 4463]",,,0.17,vector,"[1337, 1909, 4868, 1371, 5758]",comparison
+3,1.0,1.0,m18,0.3333,0.5833,0.4162,Compare dense and sparse retrieval,1.0,0.6667,"[1909, 4293, 4463]",,,2.21,vector+rerank,"[4381, 4364, 4293, 4436, 1909]",comparison
+3,1.0,1.0,m18,0.3333,0.5116,0.2346,Compare dense and sparse retrieval,1.0,0.3333,"[1909, 4293, 4463]",,,0.16,hybrid,"[3828, 1337, 1909, 4868, 1371]",comparison
+3,1.0,1.0,m18,0.3333,0.5833,0.4162,Compare dense and sparse retrieval,1.0,0.6667,"[1909, 4293, 4463]",,,2.29,hybrid+rerank,"[4381, 4364, 4293, 4436, 1909]",comparison
+3,1.0,1.0,m18,0.3333,0.5833,0.4162,Compare dense and sparse retrieval,1.0,0.6667,"[1909, 4293, 4463]",0,decompose,2.97,agent,"[4381, 4364, 4293, 4436, 1909]",comparison
+2,1.0,1.0,m19,0.5,0.3869,0.3869,Compare Self-RAG and active retrieval augmented generation,0.5,0.5,"[3715, 3721]",,,0.16,vector,"[4826, 3715, 9351, 2566, 9434]",comparison
+5,1.0,1.0,m19,0.2,0.2372,0.2372,Compare Self-RAG and active retrieval augmented generation,0.5,0.5,"[3715, 3721]",,,2.39,vector+rerank,"[9368, 9351, 9369, 9434, 3715]",comparison
+3,1.0,1.0,m19,0.3333,0.3066,0.3066,Compare Self-RAG and active retrieval augmented generation,0.5,0.5,"[3715, 3721]",,,0.21,hybrid,"[1292, 4826, 3715, 4291, 9351]",comparison
+4,1.0,1.0,m19,0.25,0.2641,0.2641,Compare Self-RAG and active retrieval augmented generation,0.5,0.5,"[3715, 3721]",,,3.61,hybrid+rerank,"[9351, 9369, 9434, 3715, 2762]",comparison
+4,1.0,1.0,m19,0.25,0.2641,0.2641,Compare Self-RAG and active retrieval augmented generation,0.5,0.5,"[3715, 3721]",0,decompose,4.02,agent,"[9351, 9369, 9434, 3715, 4153]",comparison
+7,1.0,0.0,m20,0.1429,0.3978,0.0,Retrieval-augmented generation vs long-context language models?,1.0,0.0,"[1292, 9368]",,,0.14,vector,"[3578, 4653, 3817, 9510, 9453]",comparison
+1,1.0,1.0,m20,1.0,0.8316,0.6131,Retrieval-augmented generation vs long-context language models?,1.0,0.5,"[1292, 9368]",,,2.31,vector+rerank,"[9368, 2718, 4653, 9453, 9246]",comparison
+1,1.0,1.0,m20,1.0,0.6131,0.6131,Retrieval-augmented generation vs long-context language models?,0.5,0.5,"[1292, 9368]",,,0.22,hybrid,"[1292, 3817, 3578, 4653, 4291]",comparison
+1,1.0,1.0,m20,1.0,0.8316,0.6131,Retrieval-augmented generation vs long-context language models?,1.0,0.5,"[1292, 9368]",,,3.13,hybrid+rerank,"[9368, 2718, 4653, 9453, 9246]",comparison
+3,1.0,1.0,m20,0.3333,0.3066,0.3066,Retrieval-augmented generation vs long-context language models?,0.5,0.5,"[1292, 9368]",0,decompose,3.89,agent,"[4653, 9453, 1292, 9510, 4634]",comparison

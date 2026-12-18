@@ -1,0 +1,22 @@
+[
+  {"id": "m01", "type": "vector", "question": "How does Self-RAG decide when to retrieve?", "relevant_paper_ids": [3715], "note": "Self-RAG"},
+  {"id": "m02", "type": "vector", "question": "Which metrics can evaluate a RAG pipeline without human reference answers?", "relevant_paper_ids": [3803], "note": "Ragas"},
+  {"id": "m03", "type": "vector", "question": "Can dense passage retrieval beat BM25 for open-domain question answering?", "relevant_paper_ids": [1909], "note": "DPR"},
+  {"id": "m04", "type": "vector", "question": "How can an entity graph with community summaries answer global questions about a whole corpus?", "relevant_paper_ids": [584], "note": "GraphRAG"},
+  {"id": "m05", "type": "vector", "question": "What are the naive, advanced and modular paradigms of retrieval-augmented generation?", "relevant_paper_ids": [1292], "note": "RAG survey"},
+  {"id": "m06", "type": "vector", "question": "How can language model pipelines be optimized automatically instead of hand-writing prompts?", "relevant_paper_ids": [3740], "note": "DSPy"},
+  {"id": "m07", "type": "vector", "question": "How are hard negatives built from an asynchronously updated ANN index for dense retriever training?", "relevant_paper_ids": [4293], "note": "ANCE"},
+  {"id": "m08", "type": "vector", "question": "Should a corpus be indexed by propositions instead of passages or sentences?", "relevant_paper_ids": [4868], "note": "Dense X Retrieval"},
+  {"id": "m09", "type": "vector", "question": "How can a model decide when and what to retrieve during long-form generation?", "relevant_paper_ids": [3721, 3715], "note": "FLARE, Self-RAG"},
+  {"id": "m10", "type": "vector", "question": "How can an LLM agent organize its long-term memory as linked notes?", "relevant_paper_ids": [685], "note": "A-Mem"},
+  {"id": "m11", "type": "vector", "question": "Can adding random irrelevant documents to the context improve RAG accuracy?", "relevant_paper_ids": [4801], "note": "The Power of Noise"},
+  {"id": "m12", "type": "vector", "question": "How are hallucinations of large language models categorized and what causes them?", "relevant_paper_ids": [2542], "note": "Hallucination survey"},
+  {"id": "m13", "type": "vector", "question": "What is the taxonomy of prompting techniques for generative AI?", "relevant_paper_ids": [3884], "note": "The Prompt Report"},
+  {"id": "m14", "type": "vector", "question": "Should we use retrieval or long-context LLMs to process very long inputs?", "relevant_paper_ids": [9368], "note": "RAG or long-context"},
+  {"id": "m15", "type": "graph", "question": "Which papers combine large language models with knowledge graphs?", "relevant_paper_ids": [1369, 7890], "note": "LLM+KG roadmap, LLM KG construction survey"},
+  {"id": "m16", "type": "graph", "question": "Which methods are used to evaluate the retrieval component of retrieval-augmented generation?", "relevant_paper_ids": [2577, 9434, 3803], "note": "eval papers"},
+  {"id": "m17", "type": "graph", "question": "Which graph neural network methods are used for recommender systems?", "relevant_paper_ids": [497, 1516, 624], "note": "GNN recsys surveys"},
+  {"id": "m18", "type": "comparison", "question": "Compare dense and sparse retrieval", "relevant_paper_ids": [1909, 4293, 4463], "note": "DPR, ANCE, universal DR"},
+  {"id": "m19", "type": "comparison", "question": "Compare Self-RAG and active retrieval augmented generation", "relevant_paper_ids": [3715, 3721], "note": "Self-RAG vs FLARE"},
+  {"id": "m20", "type": "comparison", "question": "Retrieval-augmented generation vs long-context language models?", "relevant_paper_ids": [9368, 1292], "note": ""}
+]

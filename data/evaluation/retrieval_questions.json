@@ -1,0 +1,552 @@
+[
+  {
+    "id": "m01",
+    "type": "vector",
+    "question": "How does Self-RAG decide when to retrieve?",
+    "relevant_paper_ids": [
+      3715
+    ],
+    "note": "Self-RAG"
+  },
+  {
+    "id": "m02",
+    "type": "vector",
+    "question": "Which metrics can evaluate a RAG pipeline without human reference answers?",
+    "relevant_paper_ids": [
+      3803
+    ],
+    "note": "Ragas"
+  },
+  {
+    "id": "m03",
+    "type": "vector",
+    "question": "Can dense passage retrieval beat BM25 for open-domain question answering?",
+    "relevant_paper_ids": [
+      1909
+    ],
+    "note": "DPR"
+  },
+  {
+    "id": "m04",
+    "type": "vector",
+    "question": "How can an entity graph with community summaries answer global questions about a whole corpus?",
+    "relevant_paper_ids": [
+      584
+    ],
+    "note": "GraphRAG"
+  },
+  {
+    "id": "m05",
+    "type": "vector",
+    "question": "What are the naive, advanced and modular paradigms of retrieval-augmented generation?",
+    "relevant_paper_ids": [
+      1292
+    ],
+    "note": "RAG survey"
+  },
+  {
+    "id": "m06",
+    "type": "vector",
+    "question": "How can language model pipelines be optimized automatically instead of hand-writing prompts?",
+    "relevant_paper_ids": [
+      3740
+    ],
+    "note": "DSPy"
+  },
+  {
+    "id": "m07",
+    "type": "vector",
+    "question": "How are hard negatives built from an asynchronously updated ANN index for dense retriever training?",
+    "relevant_paper_ids": [
+      4293
+    ],
+    "note": "ANCE"
+  },
+  {
+    "id": "m08",
+    "type": "vector",
+    "question": "Should a corpus be indexed by propositions instead of passages or sentences?",
+    "relevant_paper_ids": [
+      4868
+    ],
+    "note": "Dense X Retrieval"
+  },
+  {
+    "id": "m09",
+    "type": "vector",
+    "question": "How can a model decide when and what to retrieve during long-form generation?",
+    "relevant_paper_ids": [
+      3721,
+      3715
+    ],
+    "note": "FLARE, Self-RAG"
+  },
+  {
+    "id": "m10",
+    "type": "vector",
+    "question": "How can an LLM agent organize its long-term memory as linked notes?",
+    "relevant_paper_ids": [
+      685
+    ],
+    "note": "A-Mem"
+  },
+  {
+    "id": "m11",
+    "type": "vector",
+    "question": "Can adding random irrelevant documents to the context improve RAG accuracy?",
+    "relevant_paper_ids": [
+      4801
+    ],
+    "note": "The Power of Noise"
+  },
+  {
+    "id": "m12",
+    "type": "vector",
+    "question": "How are hallucinations of large language models categorized and what causes them?",
+    "relevant_paper_ids": [
+      2542
+    ],
+    "note": "Hallucination survey"
+  },
+  {
+    "id": "m13",
+    "type": "vector",
+    "question": "What is the taxonomy of prompting techniques for generative AI?",
+    "relevant_paper_ids": [
+      3884
+    ],
+    "note": "The Prompt Report"
+  },
+  {
+    "id": "m14",
+    "type": "vector",
+    "question": "Should we use retrieval or long-context LLMs to process very long inputs?",
+    "relevant_paper_ids": [
+      9368
+    ],
+    "note": "RAG or long-context"
+  },
+  {
+    "id": "m15",
+    "type": "graph",
+    "question": "Which papers combine large language models with knowledge graphs?",
+    "relevant_paper_ids": [
+      1369,
+      7890
+    ],
+    "note": "LLM+KG roadmap, LLM KG construction survey"
+  },
+  {
+    "id": "m16",
+    "type": "graph",
+    "question": "Which methods are used to evaluate the retrieval component of retrieval-augmented generation?",
+    "relevant_paper_ids": [
+      2577,
+      9434,
+      3803
+    ],
+    "note": "eval papers"
+  },
+  {
+    "id": "m17",
+    "type": "graph",
+    "question": "Which graph neural network methods are used for recommender systems?",
+    "relevant_paper_ids": [
+      497,
+      1516,
+      624
+    ],
+    "note": "GNN recsys surveys"
+  },
+  {
+    "id": "m18",
+    "type": "comparison",
+    "question": "Compare dense and sparse retrieval",
+    "relevant_paper_ids": [
+      1909,
+      4293,
+      4463
+    ],
+    "note": "DPR, ANCE, universal DR"
+  },
+  {
+    "id": "m19",
+    "type": "comparison",
+    "question": "Compare Self-RAG and active retrieval augmented generation",
+    "relevant_paper_ids": [
+      3715,
+      3721
+    ],
+    "note": "Self-RAG vs FLARE"
+  },
+  {
+    "id": "m20",
+    "type": "comparison",
+    "question": "Retrieval-augmented generation vs long-context language models?",
+    "relevant_paper_ids": [
+      9368,
+      1292
+    ],
+    "note": ""
+  },
+  {
+    "id": "gen-3667",
+    "question": "How does G-EVAL framework using LLMs with CoT improve NLG quality assessment compared to previous methods?",
+    "relevant_paper_ids": [
+      3667
+    ],
+    "type": "generated",
+    "note": "G-Eval: NLG Evaluation using Gpt-4 with Better Human Alignment"
+  },
+  {
+    "id": "gen-3651",
+    "question": "How does automatically generated adversarial suffixes affect the generation of objectionable content across different LLMs?",
+    "relevant_paper_ids": [
+      3651
+    ],
+    "type": "generated",
+    "note": "Universal and Transferable Adversarial Attacks on Aligned Language Models"
+  },
+  {
+    "id": "gen-3503",
+    "question": "How does Automatic Prompt Engineer (APE) compare to human-generated instructions across different NLP tasks?",
+    "relevant_paper_ids": [
+      3503
+    ],
+    "type": "generated",
+    "note": "Large Language Models Are Human-Level Prompt Engineers"
+  },
+  {
+    "id": "gen-3308",
+    "question": "How do 0-shot prompts outperform few-shot ones in evaluating generative language models?",
+    "relevant_paper_ids": [
+      3308
+    ],
+    "type": "generated",
+    "note": "Prompt Programming for Large Language Models: Beyond the Few-Shot Paradigm"
+  },
+  {
+    "id": "gen-589",
+    "question": "How does Chronos framework achieve superior zero-shot performance in forecasting new datasets?",
+    "relevant_paper_ids": [
+      589
+    ],
+    "type": "generated",
+    "note": "Chronos: Learning the Language of Time Series"
+  },
+  {
+    "id": "gen-2541",
+    "question": "How does GPT-4o improve upon existing models in understanding audio and visual inputs?",
+    "relevant_paper_ids": [
+      2541
+    ],
+    "type": "generated",
+    "note": "GPT-4o System Card"
+  },
+  {
+    "id": "gen-1148",
+    "question": "How does combining structure learning with graph neural networks improve anomaly detection in complex inter-sensor relationships?",
+    "relevant_paper_ids": [
+      1148
+    ],
+    "type": "generated",
+    "note": "Graph Neural Network-Based Anomaly Detection in Multivariate Time Series"
+  },
+  {
+    "id": "gen-3875",
+    "question": "What inductive biases are most appropriate for maximizing human utility in language models?",
+    "relevant_paper_ids": [
+      3875
+    ],
+    "type": "generated",
+    "note": "KTO: Model Alignment as Prospect Theoretic Optimization"
+  },
+  {
+    "id": "gen-1146",
+    "question": "How can post hoc explanations improve our understanding of deep neural networks?",
+    "relevant_paper_ids": [
+      1146
+    ],
+    "type": "generated",
+    "note": "Explaining Deep Neural Networks and Beyond: A Review of Methods and Applications"
+  },
+  {
+    "id": "gen-1073",
+    "question": "How does the updated GNN benchmark framework facilitate new insights into graph positional encoding?",
+    "relevant_paper_ids": [
+      1073
+    ],
+    "type": "generated",
+    "note": "Benchmarking Graph Neural Networks"
+  },
+  {
+    "id": "gen-2998",
+    "question": "How does staged release help manage risks associated with larger language models?",
+    "relevant_paper_ids": [
+      2998
+    ],
+    "type": "generated",
+    "note": "Release Strategies and the Social Impacts of Language Models"
+  },
+  {
+    "id": "gen-3751",
+    "question": "How do competing objectives and mismatched generalization lead to language model vulnerabilities?",
+    "relevant_paper_ids": [
+      3751
+    ],
+    "type": "generated",
+    "note": "Jailbroken: How Does LLM Safety Training Fail?"
+  },
+  {
+    "id": "gen-3852",
+    "question": "How does Video-ChatGPT handle conversations about videos effectively?",
+    "relevant_paper_ids": [
+      3852
+    ],
+    "type": "generated",
+    "note": "Video-ChatGPT: Towards Detailed Video Understanding via Large Vision and Language Models"
+  },
+  {
+    "id": "gen-3306",
+    "question": "How do varying model scales impact performance in different types of language tasks?",
+    "relevant_paper_ids": [
+      3306
+    ],
+    "type": "generated",
+    "note": "Scaling Language Models: Methods, Analysis & Insights from Training Gopher"
+  },
+  {
+    "id": "gen-2546",
+    "question": "What are the main open problems in AI-generated multimodal content creation?",
+    "relevant_paper_ids": [
+      2546
+    ],
+    "type": "generated",
+    "note": "A Survey of AI-Generated Content (AIGC)"
+  },
+  {
+    "id": "gen-1157",
+    "question": "How does the proposed MIL-based method improve WSI classification and detection without localized annotations?",
+    "relevant_paper_ids": [
+      1157
+    ],
+    "type": "generated",
+    "note": "Dual-stream Multiple Instance Learning Network for Whole Slide Image Classification with Self-supervised Contrastive Learning"
+  },
+  {
+    "id": "gen-3835",
+    "question": "How does HunyuanVideo achieve comparable or superior performance in video generation compared to leading closed-source models?",
+    "relevant_paper_ids": [
+      3835
+    ],
+    "type": "generated",
+    "note": "HunyuanVideo: A Systematic Framework For Large Video Generative Models"
+  },
+  {
+    "id": "gen-3982",
+    "question": "How does PAIR efficiently identify semantic vulnerabilities in large language models?",
+    "relevant_paper_ids": [
+      3982
+    ],
+    "type": "generated",
+    "note": "Jailbreaking Black Box Large Language Models in Twenty Queries"
+  },
+  {
+    "id": "gen-1152",
+    "question": "How does dynamically learning different channel topologies improve skeleton-based action recognition performance?",
+    "relevant_paper_ids": [
+      1152
+    ],
+    "type": "generated",
+    "note": "Channel-wise Topology Refinement Graph Convolution for Skeleton-Based Action Recognition"
+  },
+  {
+    "id": "gen-3819",
+    "question": "How do large language models enable autonomous agents to learn effectively from vast web knowledge?",
+    "relevant_paper_ids": [
+      3819
+    ],
+    "type": "generated",
+    "note": "A survey on large language model based autonomous agents"
+  },
+  {
+    "id": "gen-2387",
+    "question": "How do pre-trained language models learn generic representations for various NLP tasks?",
+    "relevant_paper_ids": [
+      2387
+    ],
+    "type": "generated",
+    "note": "Recent Advances in Natural Language Processing via Large Pre-trained Language Models: A Survey"
+  },
+  {
+    "id": "gen-3873",
+    "question": "How does PaliGemma perform across various vision-language tasks?",
+    "relevant_paper_ids": [
+      3873
+    ],
+    "type": "generated",
+    "note": "PaliGemma: A versatile 3B VLM for transfer"
+  },
+  {
+    "id": "gen-1063",
+    "question": "How do AI technologies enhance solutions to key problems in edge computing?",
+    "relevant_paper_ids": [
+      1063
+    ],
+    "type": "generated",
+    "note": "Edge Intelligence: The Confluence of Edge Computing and Artificial Intelligence"
+  },
+  {
+    "id": "gen-487",
+    "question": "How does GTE achieve superior performance with fewer parameters compared to existing models?",
+    "relevant_paper_ids": [
+      487
+    ],
+    "type": "generated",
+    "note": "Towards General Text Embeddings with Multi-stage Contrastive Learning"
+  },
+  {
+    "id": "gen-3722",
+    "question": "How does filtered and deduplicated web data alone support the creation of powerful language models?",
+    "relevant_paper_ids": [
+      3722
+    ],
+    "type": "generated",
+    "note": "The RefinedWeb Dataset for Falcon LLM: Outperforming Curated Corpora with Web Data, and Web Data Only"
+  },
+  {
+    "id": "gen-3684",
+    "question": "How does GPQA's extreme difficulty challenge both expert humans and state-of-the-art AI?",
+    "relevant_paper_ids": [
+      3684
+    ],
+    "type": "generated",
+    "note": "GPQA: A Graduate-Level Google-Proof Q&A Benchmark"
+  },
+  {
+    "id": "gen-1147",
+    "question": "How does static attention in GATs limit their ability to solve certain graph problems?",
+    "relevant_paper_ids": [
+      1147
+    ],
+    "type": "generated",
+    "note": "How Attentive are Graph Attention Networks?"
+  },
+  {
+    "id": "gen-3674",
+    "question": "How does Instruction-Following Eval (IFEval) measure a language model's ability to follow instructions?",
+    "relevant_paper_ids": [
+      3674
+    ],
+    "type": "generated",
+    "note": "Instruction-Following Evaluation for Large Language Models"
+  },
+  {
+    "id": "gen-484",
+    "question": "How do diffusion models handle data with special structures?",
+    "relevant_paper_ids": [
+      484
+    ],
+    "type": "generated",
+    "note": "Diffusion Models: A Comprehensive Survey of Methods and Applications"
+  },
+  {
+    "id": "gen-894",
+    "question": "How does the personalized propagation of neural predictions (PPNP) model improve graph classification by considering a larger neighborhood?",
+    "relevant_paper_ids": [
+      894
+    ],
+    "type": "generated",
+    "note": "Predict then Propagate: Graph Neural Networks meet Personalized PageRank"
+  },
+  {
+    "id": "gen-3969",
+    "question": "How does InternVL3's unified multimodal pre-training approach improve performance compared to post-hoc methods?",
+    "relevant_paper_ids": [
+      3969
+    ],
+    "type": "generated",
+    "note": "InternVL3: Exploring Advanced Training and Test-Time Recipes for Open-Source Multimodal Models"
+  },
+  {
+    "id": "gen-1301",
+    "question": "How does CodeT5+'s flexible architecture and diverse pretraining objectives improve model performance across various code tasks?",
+    "relevant_paper_ids": [
+      1301
+    ],
+    "type": "generated",
+    "note": "CodeT5+: Open Code Large Language Models for Code Understanding and Generation"
+  },
+  {
+    "id": "gen-4315",
+    "question": "How does fine-tuning GPT-3 with behavior cloning improve its ability to provide accurate factual answers?",
+    "relevant_paper_ids": [
+      4315
+    ],
+    "type": "generated",
+    "note": "WebGPT: Browser-assisted question-answering with human feedback"
+  },
+  {
+    "id": "gen-489",
+    "question": "How does MLOps help automate and operationalize machine learning products?",
+    "relevant_paper_ids": [
+      489
+    ],
+    "type": "generated",
+    "note": "Machine Learning Operations (MLOps): Overview, Definition, and Architecture"
+  },
+  {
+    "id": "gen-3757",
+    "question": "How does interleaving retrieval with steps improve multi-step question answering for large language models?",
+    "relevant_paper_ids": [
+      3757
+    ],
+    "type": "generated",
+    "note": "Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions"
+  },
+  {
+    "id": "gen-3984",
+    "question": "How does Segment Anything Model 3 improve object detection and segmentation across images and videos using concept prompts?",
+    "relevant_paper_ids": [
+      3984
+    ],
+    "type": "generated",
+    "note": "SAM 3: Segment Anything with Concepts"
+  },
+  {
+    "id": "gen-1071",
+    "question": "How does the use of Earth Mover's Distance for image region matching improve few-shot classification performance?",
+    "relevant_paper_ids": [
+      1071
+    ],
+    "type": "generated",
+    "note": "DeepEMD: Few-Shot Image Classification With Differentiable Earth Mover’s Distance and Structured Classifiers"
+  },
+  {
+    "id": "gen-212",
+    "question": "What are the common inductive biases present in all contrastive learning systems?",
+    "relevant_paper_ids": [
+      212
+    ],
+    "type": "generated",
+    "note": "Contrastive Representation Learning: A Framework and Review"
+  },
+  {
+    "id": "gen-1919",
+    "question": "How does K-BERT handle the knowledge noise issue while incorporating domain knowledge into language models?",
+    "relevant_paper_ids": [
+      1919
+    ],
+    "type": "generated",
+    "note": "K-BERT: Enabling Language Representation with Knowledge Graph"
+  },
+  {
+    "id": "gen-3677",
+    "question": "How does the use of a mixed dataset improve financial task performance in language models?",
+    "relevant_paper_ids": [
+      3677
+    ],
+    "type": "generated",
+    "note": "BloombergGPT: A Large Language Model for Finance"
+  }
+]

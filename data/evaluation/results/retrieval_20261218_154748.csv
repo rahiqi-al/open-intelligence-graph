@@ -1,0 +1,301 @@
+first_hit_rank,hit@10,hit@5,id,mrr,ndcg@10,ndcg@5,question,recall@10,recall@5,relevant,retries,route,seconds,system,top5,type
+1,1.0,1.0,m01,1.0,1.0,1.0,How does Self-RAG decide when to retrieve?,1.0,1.0,[3715],,,1.38,vector,"[3715, 2542, 9482, 9716, 1371]",vector
+1,1.0,1.0,m01,1.0,1.0,1.0,How does Self-RAG decide when to retrieve?,1.0,1.0,[3715],,,3.26,vector+rerank,"[3715, 3740, 3884, 584, 4801]",vector
+1,1.0,1.0,m01,1.0,1.0,1.0,How does Self-RAG decide when to retrieve?,1.0,1.0,[3715],,,0.11,hybrid,"[3715, 2542, 9482, 9716, 1371]",vector
+1,1.0,1.0,m01,1.0,1.0,1.0,How does Self-RAG decide when to retrieve?,1.0,1.0,[3715],,,1.51,hybrid+rerank,"[3715, 3740, 3884, 584, 4801]",vector
+1,1.0,1.0,m01,1.0,1.0,1.0,How does Self-RAG decide when to retrieve?,1.0,1.0,[3715],0,vector,1.4,agent,"[3715, 3740, 3884, 584, 4801]",vector
+2,1.0,1.0,m02,0.5,0.6309,0.6309,Which metrics can evaluate a RAG pipeline without human reference answers?,1.0,1.0,[3803],,,0.09,vector,"[1292, 3803, 9533, 4871, 9239]",vector
+1,1.0,1.0,m02,1.0,1.0,1.0,Which metrics can evaluate a RAG pipeline without human reference answers?,1.0,1.0,[3803],,,1.46,vector+rerank,"[3803, 9701, 9379, 1292, 9533]",vector
+2,1.0,1.0,m02,0.5,0.6309,0.6309,Which metrics can evaluate a RAG pipeline without human reference answers?,1.0,1.0,[3803],,,0.13,hybrid,"[1292, 3803, 4291, 9533, 4871]",vector
+1,1.0,1.0,m02,1.0,1.0,1.0,Which metrics can evaluate a RAG pipeline without human reference answers?,1.0,1.0,[3803],,,2.02,hybrid+rerank,"[3803, 9701, 1292, 9533, 3715]",vector
+1,1.0,1.0,m02,1.0,1.0,1.0,Which metrics can evaluate a RAG pipeline without human reference answers?,1.0,1.0,[3803],0,hybrid,1.97,agent,"[3803, 9701, 1292, 9533, 3715]",vector
+1,1.0,1.0,m03,1.0,1.0,1.0,Can dense passage retrieval beat BM25 for open-domain question answering?,1.0,1.0,[1909],,,0.1,vector,"[1909, 4361, 3304, 4463, 4302]",vector
+1,1.0,1.0,m03,1.0,1.0,1.0,Can dense passage retrieval beat BM25 for open-domain question answering?,1.0,1.0,[1909],,,1.41,vector+rerank,"[1909, 4437, 3304, 4361, 4316]",vector
+1,1.0,1.0,m03,1.0,1.0,1.0,Can dense passage retrieval beat BM25 for open-domain question answering?,1.0,1.0,[1909],,,0.14,hybrid,"[1909, 3304, 1750, 4361, 1142]",vector
+1,1.0,1.0,m03,1.0,1.0,1.0,Can dense passage retrieval beat BM25 for open-domain question answering?,1.0,1.0,[1909],,,1.91,hybrid+rerank,"[1909, 4437, 3304, 4361, 4316]",vector
+1,1.0,1.0,m03,1.0,1.0,1.0,Can dense passage retrieval beat BM25 for open-domain question answering?,1.0,1.0,[1909],0,graph,1.81,agent,"[1909, 4437, 3304, 4361, 4316]",vector
+1,1.0,1.0,m04,1.0,1.0,1.0,How can an entity graph with community summaries answer global questions about a whole corpus?,1.0,1.0,[584],,,0.12,vector,"[584, 8148, 1739, 7004, 7908]",vector
+1,1.0,1.0,m04,1.0,1.0,1.0,How can an entity graph with community summaries answer global questions about a whole corpus?,1.0,1.0,[584],,,2.05,vector+rerank,"[584, 4456, 6655, 7748, 8148]",vector
+1,1.0,1.0,m04,1.0,1.0,1.0,How can an entity graph with community summaries answer global questions about a whole corpus?,1.0,1.0,[584],,,0.19,hybrid,"[584, 8148, 1739, 7004, 7908]",vector
+1,1.0,1.0,m04,1.0,1.0,1.0,How can an entity graph with community summaries answer global questions about a whole corpus?,1.0,1.0,[584],,,2.1,hybrid+rerank,"[584, 4456, 6655, 7748, 8148]",vector
+1,1.0,1.0,m04,1.0,1.0,1.0,How can an entity graph with community summaries answer global questions about a whole corpus?,1.0,1.0,[584],0,vector,2.17,agent,"[584, 4456, 6655, 7748, 8148]",vector
+12,0.0,0.0,m05,0.0833,0.0,0.0,"What are the naive, advanced and modular paradigms of retrieval-augmented generation?",0.0,0.0,[1292],,,0.19,vector,"[4826, 9434, 2566, 9805, 9307]",vector
+2,1.0,1.0,m05,0.5,0.6309,0.6309,"What are the naive, advanced and modular paradigms of retrieval-augmented generation?",1.0,1.0,[1292],,,3.53,vector+rerank,"[2762, 1292, 9505, 9597, 3578]",vector
+1,1.0,1.0,m05,1.0,1.0,1.0,"What are the naive, advanced and modular paradigms of retrieval-augmented generation?",1.0,1.0,[1292],,,0.29,hybrid,"[1292, 4826, 9434, 2566, 4291]",vector
+2,1.0,1.0,m05,0.5,0.6309,0.6309,"What are the naive, advanced and modular paradigms of retrieval-augmented generation?",1.0,1.0,[1292],,,3.16,hybrid+rerank,"[2762, 1292, 9597, 3578, 2566]",vector
+2,1.0,1.0,m05,0.5,0.6309,0.6309,"What are the naive, advanced and modular paradigms of retrieval-augmented generation?",1.0,1.0,[1292],0,vector,2.03,agent,"[2762, 1292, 9505, 9597, 3578]",vector
+2,1.0,1.0,m06,0.5,0.6309,0.6309,How can language model pipelines be optimized automatically instead of hand-writing prompts?,1.0,1.0,[3740],,,0.15,vector,"[3759, 3740, 3503, 8353, 8373]",vector
+1,1.0,1.0,m06,1.0,1.0,1.0,How can language model pipelines be optimized automatically instead of hand-writing prompts?,1.0,1.0,[3740],,,2.09,vector+rerank,"[3740, 3759, 1911, 2688, 3503]",vector
+3,1.0,1.0,m06,0.3333,0.5,0.5,How can language model pipelines be optimized automatically instead of hand-writing prompts?,1.0,1.0,[3740],,,0.18,hybrid,"[3824, 3759, 3740, 3503, 3299]",vector
+1,1.0,1.0,m06,1.0,1.0,1.0,How can language model pipelines be optimized automatically instead of hand-writing prompts?,1.0,1.0,[3740],,,2.8,hybrid+rerank,"[3740, 3759, 1911, 2688, 3503]",vector
+1,1.0,1.0,m06,1.0,1.0,1.0,How can language model pipelines be optimized automatically instead of hand-writing prompts?,1.0,1.0,[3740],0,vector,2.11,agent,"[3740, 3759, 1911, 2688, 3503]",vector
+9,1.0,0.0,m07,0.1111,0.301,0.0,How are hard negatives built from an asynchronously updated ANN index for dense retriever training?,1.0,0.0,[4293],,,0.16,vector,"[3, 1145, 1909, 3257, 261]",vector
+1,1.0,1.0,m07,1.0,1.0,1.0,How are hard negatives built from an asynchronously updated ANN index for dense retriever training?,1.0,1.0,[4293],,,1.99,vector+rerank,"[4293, 1909, 3, 4436, 3757]",vector
+9,1.0,0.0,m07,0.1111,0.301,0.0,How are hard negatives built from an asynchronously updated ANN index for dense retriever training?,1.0,0.0,[4293],,,0.13,hybrid,"[3, 1145, 1909, 3257, 261]",vector
+1,1.0,1.0,m07,1.0,1.0,1.0,How are hard negatives built from an asynchronously updated ANN index for dense retriever training?,1.0,1.0,[4293],,,1.95,hybrid+rerank,"[4293, 1909, 3, 4436, 3757]",vector
+1,1.0,1.0,m07,1.0,1.0,1.0,How are hard negatives built from an asynchronously updated ANN index for dense retriever training?,1.0,1.0,[4293],0,vector,3.15,agent,"[4293, 1909, 3, 4436, 3757]",vector
+1,1.0,1.0,m08,1.0,1.0,1.0,Should a corpus be indexed by propositions instead of passages or sentences?,1.0,1.0,[4868],,,0.21,vector,"[4868, 1292, 4481, 4991, 3304]",vector
+1,1.0,1.0,m08,1.0,1.0,1.0,Should a corpus be indexed by propositions instead of passages or sentences?,1.0,1.0,[4868],,,3.84,vector+rerank,"[4868, 1292, 4991, 113, 3803]",vector
+1,1.0,1.0,m08,1.0,1.0,1.0,Should a corpus be indexed by propositions instead of passages or sentences?,1.0,1.0,[4868],,,0.28,hybrid,"[4868, 1292, 4481, 4991, 3304]",vector
+1,1.0,1.0,m08,1.0,1.0,1.0,Should a corpus be indexed by propositions instead of passages or sentences?,1.0,1.0,[4868],,,5.01,hybrid+rerank,"[4868, 1292, 4991, 113, 3803]",vector
+1,1.0,1.0,m08,1.0,1.0,1.0,Should a corpus be indexed by propositions instead of passages or sentences?,1.0,1.0,[4868],0,hybrid,4.9,agent,"[4868, 1292, 4991, 113, 3803]",vector
+3,1.0,1.0,m09,0.3333,0.3066,0.3066,How can a model decide when and what to retrieve during long-form generation?,0.5,0.5,"[3715, 3721]",,,0.34,vector,"[3834, 3817, 3721, 9535, 2542]",vector
+3,1.0,1.0,m09,0.3333,0.3066,0.3066,How can a model decide when and what to retrieve during long-form generation?,0.5,0.5,"[3715, 3721]",,,5.24,vector+rerank,"[9535, 2542, 3721, 1292, 3980]",vector
+3,1.0,1.0,m09,0.3333,0.3066,0.3066,How can a model decide when and what to retrieve during long-form generation?,0.5,0.5,"[3715, 3721]",,,0.35,hybrid,"[3834, 3817, 3721, 9535, 2542]",vector
+3,1.0,1.0,m09,0.3333,0.3066,0.3066,How can a model decide when and what to retrieve during long-form generation?,0.5,0.5,"[3715, 3721]",,,4.84,hybrid+rerank,"[9535, 2542, 3721, 1292, 3980]",vector
+3,1.0,1.0,m09,0.3333,0.3066,0.3066,How can a model decide when and what to retrieve during long-form generation?,0.5,0.5,"[3715, 3721]",0,vector,4.07,agent,"[9535, 2542, 3721, 1292, 3980]",vector
+1,1.0,1.0,m10,1.0,1.0,1.0,How can an LLM agent organize its long-term memory as linked notes?,1.0,1.0,[685],,,0.32,vector,"[685, 2693, 2716, 2833, 3819]",vector
+1,1.0,1.0,m10,1.0,1.0,1.0,How can an LLM agent organize its long-term memory as linked notes?,1.0,1.0,[685],,,4.17,vector+rerank,"[685, 3819, 2932, 8630, 2716]",vector
+2,1.0,1.0,m10,0.5,0.6309,0.6309,How can an LLM agent organize its long-term memory as linked notes?,1.0,1.0,[685],,,0.31,hybrid,"[3968, 685, 2693, 1132, 2716]",vector
+1,1.0,1.0,m10,1.0,1.0,1.0,How can an LLM agent organize its long-term memory as linked notes?,1.0,1.0,[685],,,5.08,hybrid+rerank,"[685, 3819, 2932, 8630, 2716]",vector
+1,1.0,1.0,m10,1.0,1.0,1.0,How can an LLM agent organize its long-term memory as linked notes?,1.0,1.0,[685],0,vector,3.27,agent,"[685, 3819, 2932, 8630, 2716]",vector
+10,1.0,0.0,m11,0.1,0.2891,0.0,Can adding random irrelevant documents to the context improve RAG accuracy?,1.0,0.0,[4801],,,0.29,vector,"[1292, 9325, 3803, 4952, 4902]",vector
+2,1.0,1.0,m11,0.5,0.6309,0.6309,Can adding random irrelevant documents to the context improve RAG accuracy?,1.0,1.0,[4801],,,3.75,vector+rerank,"[1292, 4801, 9520, 9325, 9510]",vector
+,0.0,0.0,m11,0.0,0.0,0.0,Can adding random irrelevant documents to the context improve RAG accuracy?,0.0,0.0,[4801],,,0.21,hybrid,"[1292, 9325, 4291, 3803, 4952]",vector
+2,1.0,1.0,m11,0.5,0.6309,0.6309,Can adding random irrelevant documents to the context improve RAG accuracy?,1.0,1.0,[4801],,,3.99,hybrid+rerank,"[1292, 4801, 9520, 9325, 2542]",vector
+2,1.0,1.0,m11,0.5,0.6309,0.6309,Can adding random irrelevant documents to the context improve RAG accuracy?,1.0,1.0,[4801],0,hybrid,3.88,agent,"[1292, 4801, 9520, 9325, 2542]",vector
+1,1.0,1.0,m12,1.0,1.0,1.0,How are hallucinations of large language models categorized and what causes them?,1.0,1.0,[2542],,,0.18,vector,"[2542, 2427, 3929, 4163, 8872]",vector
+4,1.0,1.0,m12,0.25,0.4307,0.4307,How are hallucinations of large language models categorized and what causes them?,1.0,1.0,[2542],,,2.75,vector+rerank,"[2550, 4163, 3876, 2542, 2544]",vector
+3,1.0,1.0,m12,0.3333,0.5,0.5,How are hallucinations of large language models categorized and what causes them?,1.0,1.0,[2542],,,0.18,hybrid,"[1214, 3968, 2542, 1132, 2427]",vector
+4,1.0,1.0,m12,0.25,0.4307,0.4307,How are hallucinations of large language models categorized and what causes them?,1.0,1.0,[2542],,,4.03,hybrid+rerank,"[2550, 4163, 3876, 2542, 2544]",vector
+4,1.0,1.0,m12,0.25,0.4307,0.4307,How are hallucinations of large language models categorized and what causes them?,1.0,1.0,[2542],0,vector,2.76,agent,"[2550, 4163, 3876, 2542, 2544]",vector
+1,1.0,1.0,m13,1.0,1.0,1.0,What is the taxonomy of prompting techniques for generative AI?,1.0,1.0,[3884],,,0.22,vector,"[3884, 2544, 3471, 498, 4803]",vector
+1,1.0,1.0,m13,1.0,1.0,1.0,What is the taxonomy of prompting techniques for generative AI?,1.0,1.0,[3884],,,3.58,vector+rerank,"[3884, 2544, 498, 3743, 1304]",vector
+2,1.0,1.0,m13,0.5,0.6309,0.6309,What is the taxonomy of prompting techniques for generative AI?,1.0,1.0,[3884],,,0.18,hybrid,"[3669, 3884, 2544, 290, 3471]",vector
+1,1.0,1.0,m13,1.0,1.0,1.0,What is the taxonomy of prompting techniques for generative AI?,1.0,1.0,[3884],,,5.16,hybrid+rerank,"[3884, 2544, 3669, 498, 3648]",vector
+1,1.0,1.0,m13,1.0,1.0,1.0,What is the taxonomy of prompting techniques for generative AI?,1.0,1.0,[3884],0,vector,3.22,agent,"[3884, 2544, 498, 3743, 1304]",vector
+4,1.0,1.0,m14,0.25,0.4307,0.4307,Should we use retrieval or long-context LLMs to process very long inputs?,1.0,1.0,[9368],,,0.22,vector,"[747, 4653, 1292, 9368, 1300]",vector
+1,1.0,1.0,m14,1.0,1.0,1.0,Should we use retrieval or long-context LLMs to process very long inputs?,1.0,1.0,[9368],,,3.36,vector+rerank,"[9368, 747, 2718, 9616, 4653]",vector
+6,1.0,0.0,m14,0.1667,0.3562,0.0,Should we use retrieval or long-context LLMs to process very long inputs?,1.0,0.0,[9368],,,0.24,hybrid,"[3968, 747, 4653, 1292, 1132]",vector
+1,1.0,1.0,m14,1.0,1.0,1.0,Should we use retrieval or long-context LLMs to process very long inputs?,1.0,1.0,[9368],,,4.8,hybrid+rerank,"[9368, 747, 2718, 9616, 4653]",vector
+1,1.0,1.0,m14,1.0,1.0,1.0,Should we use retrieval or long-context LLMs to process very long inputs?,1.0,1.0,[9368],0,graph,4.98,agent,"[9368, 747, 2718, 4653, 1292]",vector
+1,1.0,1.0,m15,1.0,0.6131,0.6131,Which papers combine large language models with knowledge graphs?,0.5,0.5,"[1369, 7890]",,,0.18,vector,"[1369, 2450, 2499, 2656, 2647]",graph
+6,1.0,0.0,m15,0.1667,0.2184,0.0,Which papers combine large language models with knowledge graphs?,0.5,0.0,"[1369, 7890]",,,2.76,vector+rerank,"[2450, 7926, 2499, 1405, 2647]",graph
+1,1.0,1.0,m15,1.0,0.6131,0.6131,Which papers combine large language models with knowledge graphs?,0.5,0.5,"[1369, 7890]",,,0.33,hybrid,"[1369, 1136, 3968, 2450, 1132]",graph
+5,1.0,1.0,m15,0.2,0.2372,0.2372,Which papers combine large language models with knowledge graphs?,0.5,0.5,"[1369, 7890]",,,4.17,hybrid+rerank,"[2450, 2499, 1405, 2647, 1369]",graph
+4,1.0,1.0,m15,0.25,0.2641,0.2641,Which papers combine large language models with knowledge graphs?,0.5,0.5,"[1369, 7890]",0,graph,4.05,agent,"[2450, 2499, 2647, 1369, 2049]",graph
+4,1.0,1.0,m16,0.25,0.3378,0.2021,Which methods are used to evaluate the retrieval component of retrieval-augmented generation?,0.6667,0.3333,"[2577, 3803, 9434]",,,0.17,vector,"[3578, 9805, 4826, 2577, 9355]",graph
+1,1.0,1.0,m16,1.0,0.6714,0.6714,Which methods are used to evaluate the retrieval component of retrieval-augmented generation?,0.6667,0.6667,"[2577, 3803, 9434]",,,3.11,vector+rerank,"[2577, 9355, 9670, 9434, 4826]",graph
+6,1.0,0.0,m16,0.1667,0.1672,0.0,Which methods are used to evaluate the retrieval component of retrieval-augmented generation?,0.3333,0.0,"[2577, 3803, 9434]",,,0.16,hybrid,"[1292, 3578, 9805, 4826, 4291]",graph
+1,1.0,1.0,m16,1.0,0.6714,0.6714,Which methods are used to evaluate the retrieval component of retrieval-augmented generation?,0.6667,0.6667,"[2577, 3803, 9434]",,,4.64,hybrid+rerank,"[2577, 9355, 9670, 9434, 4826]",graph
+1,1.0,1.0,m16,1.0,0.7039,0.7039,Which methods are used to evaluate the retrieval component of retrieval-augmented generation?,0.6667,0.6667,"[2577, 3803, 9434]",0,graph,4.07,agent,"[2577, 9355, 9434, 4826, 3721]",graph
+1,1.0,1.0,m17,1.0,0.8194,0.6714,Which graph neural network methods are used for recommender systems?,1.0,0.6667,"[497, 624, 1516]",,,0.15,vector,"[497, 1218, 3, 1516, 103]",graph
+2,1.0,1.0,m17,0.5,0.6546,0.4982,Which graph neural network methods are used for recommender systems?,1.0,0.6667,"[497, 624, 1516]",,,1.81,vector+rerank,"[6025, 624, 1218, 497, 3]",graph
+3,1.0,1.0,m17,0.3333,0.3911,0.2346,Which graph neural network methods are used for recommender systems?,0.6667,0.3333,"[497, 624, 1516]",,,0.17,hybrid,"[103, 101, 497, 99, 1218]",graph
+2,1.0,1.0,m17,0.5,0.6546,0.4982,Which graph neural network methods are used for recommender systems?,1.0,0.6667,"[497, 624, 1516]",,,3.23,hybrid+rerank,"[6025, 624, 1218, 497, 3]",graph
+2,1.0,1.0,m17,0.5,0.6546,0.4982,Which graph neural network methods are used for recommender systems?,1.0,0.6667,"[497, 624, 1516]",0,graph,2.99,agent,"[6025, 624, 1218, 497, 3]",graph
+2,1.0,1.0,m18,0.5,0.5854,0.2961,Compare dense and sparse retrieval,1.0,0.3333,"[1909, 4293, 4463]",,,0.38,vector,"[1337, 1909, 4868, 1371, 5758]",comparison
+3,1.0,1.0,m18,0.3333,0.5833,0.4162,Compare dense and sparse retrieval,1.0,0.6667,"[1909, 4293, 4463]",,,1.79,vector+rerank,"[4381, 4364, 4293, 4436, 1909]",comparison
+3,1.0,1.0,m18,0.3333,0.5116,0.2346,Compare dense and sparse retrieval,1.0,0.3333,"[1909, 4293, 4463]",,,0.21,hybrid,"[3828, 1337, 1909, 4868, 1371]",comparison
+3,1.0,1.0,m18,0.3333,0.5833,0.4162,Compare dense and sparse retrieval,1.0,0.6667,"[1909, 4293, 4463]",,,2.09,hybrid+rerank,"[4381, 4364, 4293, 4436, 1909]",comparison
+3,1.0,1.0,m18,0.3333,0.5833,0.4162,Compare dense and sparse retrieval,1.0,0.6667,"[1909, 4293, 4463]",0,decompose,2.79,agent,"[4381, 4364, 4293, 4436, 1909]",comparison
+2,1.0,1.0,m19,0.5,0.3869,0.3869,Compare Self-RAG and active retrieval augmented generation,0.5,0.5,"[3715, 3721]",,,0.13,vector,"[4826, 3715, 9351, 2566, 9434]",comparison
+5,1.0,1.0,m19,0.2,0.2372,0.2372,Compare Self-RAG and active retrieval augmented generation,0.5,0.5,"[3715, 3721]",,,2.09,vector+rerank,"[9368, 9351, 9369, 9434, 3715]",comparison
+3,1.0,1.0,m19,0.3333,0.3066,0.3066,Compare Self-RAG and active retrieval augmented generation,0.5,0.5,"[3715, 3721]",,,0.16,hybrid,"[1292, 4826, 3715, 4291, 9351]",comparison
+4,1.0,1.0,m19,0.25,0.2641,0.2641,Compare Self-RAG and active retrieval augmented generation,0.5,0.5,"[3715, 3721]",,,2.82,hybrid+rerank,"[9351, 9369, 9434, 3715, 2762]",comparison
+4,1.0,1.0,m19,0.25,0.2641,0.2641,Compare Self-RAG and active retrieval augmented generation,0.5,0.5,"[3715, 3721]",0,decompose,3.06,agent,"[9351, 9369, 9434, 3715, 4153]",comparison
+7,1.0,0.0,m20,0.1429,0.3978,0.0,Retrieval-augmented generation vs long-context language models?,1.0,0.0,"[1292, 9368]",,,0.13,vector,"[3578, 4653, 3817, 9510, 9453]",comparison
+1,1.0,1.0,m20,1.0,0.8316,0.6131,Retrieval-augmented generation vs long-context language models?,1.0,0.5,"[1292, 9368]",,,1.9,vector+rerank,"[9368, 2718, 4653, 9453, 9246]",comparison
+1,1.0,1.0,m20,1.0,0.6131,0.6131,Retrieval-augmented generation vs long-context language models?,0.5,0.5,"[1292, 9368]",,,0.16,hybrid,"[1292, 3817, 3578, 4653, 4291]",comparison
+1,1.0,1.0,m20,1.0,0.8316,0.6131,Retrieval-augmented generation vs long-context language models?,1.0,0.5,"[1292, 9368]",,,2.48,hybrid+rerank,"[9368, 2718, 4653, 9453, 9246]",comparison
+3,1.0,1.0,m20,0.3333,0.3066,0.3066,Retrieval-augmented generation vs long-context language models?,0.5,0.5,"[1292, 9368]",0,decompose,2.79,agent,"[4653, 9453, 1292, 9510, 4634]",comparison
+1,1.0,1.0,gen-3667,1.0,1.0,1.0,How does G-EVAL framework using LLMs with CoT improve NLG quality assessment compared to previous methods?,1.0,1.0,[3667],,,0.14,vector,"[3667, 4908, 2543, 3884, 2554]",generated
+1,1.0,1.0,gen-3667,1.0,1.0,1.0,How does G-EVAL framework using LLMs with CoT improve NLG quality assessment compared to previous methods?,1.0,1.0,[3667],,,1.89,vector+rerank,"[3667, 3884, 2551, 3505, 4908]",generated
+1,1.0,1.0,gen-3667,1.0,1.0,1.0,How does G-EVAL framework using LLMs with CoT improve NLG quality assessment compared to previous methods?,1.0,1.0,[3667],,,0.18,hybrid,"[3667, 3968, 4908, 2543, 1132]",generated
+1,1.0,1.0,gen-3667,1.0,1.0,1.0,How does G-EVAL framework using LLMs with CoT improve NLG quality assessment compared to previous methods?,1.0,1.0,[3667],,,3.21,hybrid+rerank,"[3667, 3884, 2551, 3505, 4908]",generated
+1,1.0,1.0,gen-3667,1.0,1.0,1.0,How does G-EVAL framework using LLMs with CoT improve NLG quality assessment compared to previous methods?,1.0,1.0,[3667],0,graph,3.13,agent,"[3667, 3884, 2551, 4908, 3470]",generated
+1,1.0,1.0,gen-3651,1.0,1.0,1.0,How does automatically generated adversarial suffixes affect the generation of objectionable content across different LLMs?,1.0,1.0,[3651],,,0.19,vector,"[3651, 9414, 3676, 9416, 1300]",generated
+1,1.0,1.0,gen-3651,1.0,1.0,1.0,How does automatically generated adversarial suffixes affect the generation of objectionable content across different LLMs?,1.0,1.0,[3651],,,1.94,vector+rerank,"[3651, 3982, 1438, 3676, 1300]",generated
+2,1.0,1.0,gen-3651,0.5,0.6309,0.6309,How does automatically generated adversarial suffixes affect the generation of objectionable content across different LLMs?,1.0,1.0,[3651],,,0.17,hybrid,"[3968, 3651, 1132, 9414, 3676]",generated
+1,1.0,1.0,gen-3651,1.0,1.0,1.0,How does automatically generated adversarial suffixes affect the generation of objectionable content across different LLMs?,1.0,1.0,[3651],,,3.14,hybrid+rerank,"[3651, 3968, 3676, 1300, 2547]",generated
+1,1.0,1.0,gen-3651,1.0,1.0,1.0,How does automatically generated adversarial suffixes affect the generation of objectionable content across different LLMs?,1.0,1.0,[3651],0,vector,2.05,agent,"[3651, 3982, 1438, 3676, 1300]",generated
+1,1.0,1.0,gen-3503,1.0,1.0,1.0,How does Automatic Prompt Engineer (APE) compare to human-generated instructions across different NLP tasks?,1.0,1.0,[3503],,,0.13,vector,"[3503, 3884, 3750, 3023, 3620]",generated
+1,1.0,1.0,gen-3503,1.0,1.0,1.0,How does Automatic Prompt Engineer (APE) compare to human-generated instructions across different NLP tasks?,1.0,1.0,[3503],,,1.92,vector+rerank,"[3503, 1300, 4864, 1911, 3033]",generated
+1,1.0,1.0,gen-3503,1.0,1.0,1.0,How does Automatic Prompt Engineer (APE) compare to human-generated instructions across different NLP tasks?,1.0,1.0,[3503],,,0.16,hybrid,"[3503, 3665, 3824, 3884, 3750]",generated
+1,1.0,1.0,gen-3503,1.0,1.0,1.0,How does Automatic Prompt Engineer (APE) compare to human-generated instructions across different NLP tasks?,1.0,1.0,[3503],,,2.37,hybrid+rerank,"[3503, 1300, 4864, 1911, 3665]",generated
+1,1.0,1.0,gen-3503,1.0,1.0,1.0,How does Automatic Prompt Engineer (APE) compare to human-generated instructions across different NLP tasks?,1.0,1.0,[3503],0,graph,2.45,agent,"[3503, 1300, 4864, 1911, 3665]",generated
+2,1.0,1.0,gen-3308,0.5,0.6309,0.6309,How do 0-shot prompts outperform few-shot ones in evaluating generative language models?,1.0,1.0,[3308],,,0.15,vector,"[3100, 3308, 3477, 3968, 3302]",generated
+3,1.0,1.0,gen-3308,0.3333,0.5,0.5,How do 0-shot prompts outperform few-shot ones in evaluating generative language models?,1.0,1.0,[3308],,,1.94,vector+rerank,"[3302, 3480, 3308, 3100, 3968]",generated
+5,1.0,1.0,gen-3308,0.2,0.3869,0.3869,How do 0-shot prompts outperform few-shot ones in evaluating generative language models?,1.0,1.0,[3308],,,0.17,hybrid,"[3302, 3471, 3824, 3100, 3308]",generated
+2,1.0,1.0,gen-3308,0.5,0.6309,0.6309,How do 0-shot prompts outperform few-shot ones in evaluating generative language models?,1.0,1.0,[3308],,,2.61,hybrid+rerank,"[3302, 3308, 3100, 3968, 388]",generated
+2,1.0,1.0,gen-3308,0.5,0.6309,0.6309,How do 0-shot prompts outperform few-shot ones in evaluating generative language models?,1.0,1.0,[3308],0,graph,2.67,agent,"[3302, 3308, 3100, 3968, 388]",generated
+1,1.0,1.0,gen-589,1.0,1.0,1.0,How does Chronos framework achieve superior zero-shot performance in forecasting new datasets?,1.0,1.0,[589],,,0.14,vector,"[589, 3736, 3968, 3512, 3302]",generated
+1,1.0,1.0,gen-589,1.0,1.0,1.0,How does Chronos framework achieve superior zero-shot performance in forecasting new datasets?,1.0,1.0,[589],,,1.9,vector+rerank,"[589, 3370, 3480, 3295, 3722]",generated
+1,1.0,1.0,gen-589,1.0,1.0,1.0,How does Chronos framework achieve superior zero-shot performance in forecasting new datasets?,1.0,1.0,[589],,,0.13,hybrid,"[589, 3736, 3968, 3512, 3302]",generated
+1,1.0,1.0,gen-589,1.0,1.0,1.0,How does Chronos framework achieve superior zero-shot performance in forecasting new datasets?,1.0,1.0,[589],,,1.87,hybrid+rerank,"[589, 3370, 3480, 3295, 3722]",generated
+1,1.0,1.0,gen-589,1.0,1.0,1.0,How does Chronos framework achieve superior zero-shot performance in forecasting new datasets?,1.0,1.0,[589],0,vector,1.92,agent,"[589, 3370, 3480, 3295, 3722]",generated
+1,1.0,1.0,gen-2541,1.0,1.0,1.0,How does GPT-4o improve upon existing models in understanding audio and visual inputs?,1.0,1.0,[2541],,,0.14,vector,"[2541, 3662, 3654, 3881, 3864]",generated
+1,1.0,1.0,gen-2541,1.0,1.0,1.0,How does GPT-4o improve upon existing models in understanding audio and visual inputs?,1.0,1.0,[2541],,,1.99,vector+rerank,"[2541, 1488, 3728, 9299, 3635]",generated
+1,1.0,1.0,gen-2541,1.0,1.0,1.0,How does GPT-4o improve upon existing models in understanding audio and visual inputs?,1.0,1.0,[2541],,,0.16,hybrid,"[2541, 3662, 3813, 3963, 3654]",generated
+1,1.0,1.0,gen-2541,1.0,1.0,1.0,How does GPT-4o improve upon existing models in understanding audio and visual inputs?,1.0,1.0,[2541],,,3.24,hybrid+rerank,"[2541, 3728, 9299, 3635, 3662]",generated
+1,1.0,1.0,gen-2541,1.0,1.0,1.0,How does GPT-4o improve upon existing models in understanding audio and visual inputs?,1.0,1.0,[2541],0,graph,3.06,agent,"[2541, 3728, 9299, 3635, 3662]",generated
+1,1.0,1.0,gen-1148,1.0,1.0,1.0,How does combining structure learning with graph neural networks improve anomaly detection in complex inter-sensor relationships?,1.0,1.0,[1148],,,0.17,vector,"[1148, 1160, 291, 1529, 1185]",generated
+1,1.0,1.0,gen-1148,1.0,1.0,1.0,How does combining structure learning with graph neural networks improve anomaly detection in complex inter-sensor relationships?,1.0,1.0,[1148],,,2.17,vector+rerank,"[1148, 1160, 6021, 321, 5284]",generated
+3,1.0,1.0,gen-1148,0.3333,0.5,0.5,How does combining structure learning with graph neural networks improve anomaly detection in complex inter-sensor relationships?,1.0,1.0,[1148],,,0.17,hybrid,"[291, 1053, 1148, 104, 99]",generated
+1,1.0,1.0,gen-1148,1.0,1.0,1.0,How does combining structure learning with graph neural networks improve anomaly detection in complex inter-sensor relationships?,1.0,1.0,[1148],,,3.27,hybrid+rerank,"[1148, 1160, 6021, 321, 1185]",generated
+1,1.0,1.0,gen-1148,1.0,1.0,1.0,How does combining structure learning with graph neural networks improve anomaly detection in complex inter-sensor relationships?,1.0,1.0,[1148],0,vector,1.97,agent,"[1148, 1160, 6021, 321, 5284]",generated
+,0.0,0.0,gen-3875,0.0,0.0,0.0,What inductive biases are most appropriate for maximizing human utility in language models?,0.0,0.0,[3875],,,0.14,vector,"[1283, 393, 2402, 388, 3851]",generated
+,0.0,0.0,gen-3875,0.0,0.0,0.0,What inductive biases are most appropriate for maximizing human utility in language models?,0.0,0.0,[3875],,,1.96,vector+rerank,"[393, 3658, 3724, 388, 3100]",generated
+,0.0,0.0,gen-3875,0.0,0.0,0.0,What inductive biases are most appropriate for maximizing human utility in language models?,0.0,0.0,[3875],,,0.17,hybrid,"[3299, 1283, 3817, 393, 2402]",generated
+,0.0,0.0,gen-3875,0.0,0.0,0.0,What inductive biases are most appropriate for maximizing human utility in language models?,0.0,0.0,[3875],,,2.8,hybrid+rerank,"[393, 3658, 3724, 3817, 388]",generated
+,0.0,0.0,gen-3875,0.0,0.0,0.0,What inductive biases are most appropriate for maximizing human utility in language models?,0.0,0.0,[3875],0,vector,1.98,agent,"[393, 3658, 3724, 388, 3100]",generated
+2,1.0,1.0,gen-1146,0.5,0.6309,0.6309,How can post hoc explanations improve our understanding of deep neural networks?,1.0,1.0,[1146],,,0.14,vector,"[4, 1146, 459, 6080, 408]",generated
+3,1.0,1.0,gen-1146,0.3333,0.5,0.5,How can post hoc explanations improve our understanding of deep neural networks?,1.0,1.0,[1146],,,1.86,vector+rerank,"[6138, 4, 1146, 6080, 459]",generated
+3,1.0,1.0,gen-1146,0.3333,0.5,0.5,How can post hoc explanations improve our understanding of deep neural networks?,1.0,1.0,[1146],,,0.19,hybrid,"[4, 3, 1146, 459, 6080]",generated
+3,1.0,1.0,gen-1146,0.3333,0.5,0.5,How can post hoc explanations improve our understanding of deep neural networks?,1.0,1.0,[1146],,,2.04,hybrid+rerank,"[6138, 4, 1146, 6080, 459]",generated
+3,1.0,1.0,gen-1146,0.3333,0.5,0.5,How can post hoc explanations improve our understanding of deep neural networks?,1.0,1.0,[1146],0,vector,1.93,agent,"[6138, 4, 1146, 6080, 459]",generated
+1,1.0,1.0,gen-1073,1.0,1.0,1.0,How does the updated GNN benchmark framework facilitate new insights into graph positional encoding?,1.0,1.0,[1073],,,0.14,vector,"[1073, 6105, 1069, 1053, 179]",generated
+1,1.0,1.0,gen-1073,1.0,1.0,1.0,How does the updated GNN benchmark framework facilitate new insights into graph positional encoding?,1.0,1.0,[1073],,,2.0,vector+rerank,"[1073, 6531, 2107, 1069, 197]",generated
+3,1.0,1.0,gen-1073,0.3333,0.5,0.5,How does the updated GNN benchmark framework facilitate new insights into graph positional encoding?,1.0,1.0,[1073],,,0.19,hybrid,"[1053, 99, 1073, 6105, 103]",generated
+1,1.0,1.0,gen-1073,1.0,1.0,1.0,How does the updated GNN benchmark framework facilitate new insights into graph positional encoding?,1.0,1.0,[1073],,,2.86,hybrid+rerank,"[1073, 6531, 2107, 1069, 197]",generated
+1,1.0,1.0,gen-1073,1.0,1.0,1.0,How does the updated GNN benchmark framework facilitate new insights into graph positional encoding?,1.0,1.0,[1073],0,graph,3.52,agent,"[1073, 2107, 1069, 197, 6105]",generated
+1,1.0,1.0,gen-2998,1.0,1.0,1.0,How does staged release help manage risks associated with larger language models?,1.0,1.0,[2998],,,0.14,vector,"[2998, 3469, 3100, 3493, 3677]",generated
+1,1.0,1.0,gen-2998,1.0,1.0,1.0,How does staged release help manage risks associated with larger language models?,1.0,1.0,[2998],,,1.98,vector+rerank,"[2998, 3677, 3297, 1132, 3504]",generated
+1,1.0,1.0,gen-2998,1.0,1.0,1.0,How does staged release help manage risks associated with larger language models?,1.0,1.0,[2998],,,0.17,hybrid,"[2998, 3299, 3817, 3469, 3100]",generated
+1,1.0,1.0,gen-2998,1.0,1.0,1.0,How does staged release help manage risks associated with larger language models?,1.0,1.0,[2998],,,2.73,hybrid+rerank,"[2998, 3677, 3297, 1132, 3504]",generated
+1,1.0,1.0,gen-2998,1.0,1.0,1.0,How does staged release help manage risks associated with larger language models?,1.0,1.0,[2998],0,vector,1.97,agent,"[2998, 3677, 3297, 1132, 3504]",generated
+4,1.0,1.0,gen-3751,0.25,0.4307,0.4307,How do competing objectives and mismatched generalization lead to language model vulnerabilities?,1.0,1.0,[3751],,,0.14,vector,"[1300, 5808, 3100, 3751, 3651]",generated
+1,1.0,1.0,gen-3751,1.0,1.0,1.0,How do competing objectives and mismatched generalization lead to language model vulnerabilities?,1.0,1.0,[3751],,,1.95,vector+rerank,"[3751, 1300, 3469, 3483, 5808]",generated
+8,1.0,0.0,gen-3751,0.125,0.3155,0.0,How do competing objectives and mismatched generalization lead to language model vulnerabilities?,1.0,0.0,[3751],,,0.17,hybrid,"[3483, 3299, 1300, 3817, 5808]",generated
+1,1.0,1.0,gen-3751,1.0,1.0,1.0,How do competing objectives and mismatched generalization lead to language model vulnerabilities?,1.0,1.0,[3751],,,2.62,hybrid+rerank,"[3751, 1300, 3469, 3483, 5808]",generated
+1,1.0,1.0,gen-3751,1.0,1.0,1.0,How do competing objectives and mismatched generalization lead to language model vulnerabilities?,1.0,1.0,[3751],0,vector,1.95,agent,"[3751, 1300, 3469, 3483, 5808]",generated
+1,1.0,1.0,gen-3852,1.0,1.0,1.0,How does Video-ChatGPT handle conversations about videos effectively?,1.0,1.0,[3852],,,0.14,vector,"[3852, 3845, 2394, 3701, 3737]",generated
+1,1.0,1.0,gen-3852,1.0,1.0,1.0,How does Video-ChatGPT handle conversations about videos effectively?,1.0,1.0,[3852],,,1.91,vector+rerank,"[3852, 2394, 3845, 3775, 3737]",generated
+1,1.0,1.0,gen-3852,1.0,1.0,1.0,How does Video-ChatGPT handle conversations about videos effectively?,1.0,1.0,[3852],,,0.13,hybrid,"[3852, 3845, 2394, 3701, 3737]",generated
+1,1.0,1.0,gen-3852,1.0,1.0,1.0,How does Video-ChatGPT handle conversations about videos effectively?,1.0,1.0,[3852],,,1.89,hybrid+rerank,"[3852, 2394, 3845, 3775, 3737]",generated
+1,1.0,1.0,gen-3852,1.0,1.0,1.0,How does Video-ChatGPT handle conversations about videos effectively?,1.0,1.0,[3852],0,vector,1.94,agent,"[3852, 2394, 3845, 3775, 3737]",generated
+2,1.0,1.0,gen-3306,0.5,0.6309,0.6309,How do varying model scales impact performance in different types of language tasks?,1.0,1.0,[3306],,,0.13,vector,"[3477, 3306, 388, 3302, 3100]",generated
+1,1.0,1.0,gen-3306,1.0,1.0,1.0,How do varying model scales impact performance in different types of language tasks?,1.0,1.0,[3306],,,1.97,vector+rerank,"[3306, 3861, 3100, 3302, 3477]",generated
+3,1.0,1.0,gen-3306,0.3333,0.5,0.5,How do varying model scales impact performance in different types of language tasks?,1.0,1.0,[3306],,,0.17,hybrid,"[3477, 2065, 3306, 388, 3302]",generated
+1,1.0,1.0,gen-3306,1.0,1.0,1.0,How do varying model scales impact performance in different types of language tasks?,1.0,1.0,[3306],,,2.04,hybrid+rerank,"[3306, 3861, 3100, 3302, 3477]",generated
+1,1.0,1.0,gen-3306,1.0,1.0,1.0,How do varying model scales impact performance in different types of language tasks?,1.0,1.0,[3306],0,vector,1.98,agent,"[3306, 3861, 3100, 3302, 3477]",generated
+1,1.0,1.0,gen-2546,1.0,1.0,1.0,What are the main open problems in AI-generated multimodal content creation?,1.0,1.0,[2546],,,0.15,vector,"[2546, 604, 4705, 3494, 2710]",generated
+1,1.0,1.0,gen-2546,1.0,1.0,1.0,What are the main open problems in AI-generated multimodal content creation?,1.0,1.0,[2546],,,1.93,vector+rerank,"[2546, 604, 3720, 1297, 4796]",generated
+1,1.0,1.0,gen-2546,1.0,1.0,1.0,What are the main open problems in AI-generated multimodal content creation?,1.0,1.0,[2546],,,0.13,hybrid,"[2546, 604, 4705, 3494, 2710]",generated
+1,1.0,1.0,gen-2546,1.0,1.0,1.0,What are the main open problems in AI-generated multimodal content creation?,1.0,1.0,[2546],,,1.91,hybrid+rerank,"[2546, 604, 3720, 1297, 4796]",generated
+1,1.0,1.0,gen-2546,1.0,1.0,1.0,What are the main open problems in AI-generated multimodal content creation?,1.0,1.0,[2546],0,vector,2.11,agent,"[2546, 604, 3720, 1297, 4796]",generated
+1,1.0,1.0,gen-1157,1.0,1.0,1.0,How does the proposed MIL-based method improve WSI classification and detection without localized annotations?,1.0,1.0,[1157],,,0.15,vector,"[1157, 299, 2998, 201, 396]",generated
+1,1.0,1.0,gen-1157,1.0,1.0,1.0,How does the proposed MIL-based method improve WSI classification and detection without localized annotations?,1.0,1.0,[1157],,,1.98,vector+rerank,"[1157, 1259, 2067, 291, 201]",generated
+1,1.0,1.0,gen-1157,1.0,1.0,1.0,How does the proposed MIL-based method improve WSI classification and detection without localized annotations?,1.0,1.0,[1157],,,0.18,hybrid,"[1157, 975, 299, 2998, 201]",generated
+1,1.0,1.0,gen-1157,1.0,1.0,1.0,How does the proposed MIL-based method improve WSI classification and detection without localized annotations?,1.0,1.0,[1157],,,2.24,hybrid+rerank,"[1157, 1259, 2067, 291, 201]",generated
+1,1.0,1.0,gen-1157,1.0,1.0,1.0,How does the proposed MIL-based method improve WSI classification and detection without localized annotations?,1.0,1.0,[1157],0,vector,2.18,agent,"[1157, 1259, 2067, 291, 201]",generated
+1,1.0,1.0,gen-3835,1.0,1.0,1.0,How does HunyuanVideo achieve comparable or superior performance in video generation compared to leading closed-source models?,1.0,1.0,[3835],,,0.17,vector,"[3835, 3966, 3921, 3904, 4086]",generated
+1,1.0,1.0,gen-3835,1.0,1.0,1.0,How does HunyuanVideo achieve comparable or superior performance in video generation compared to leading closed-source models?,1.0,1.0,[3835],,,1.33,vector+rerank,"[3835, 3966, 695, 1443, 3663]",generated
+1,1.0,1.0,gen-3835,1.0,1.0,1.0,How does HunyuanVideo achieve comparable or superior performance in video generation compared to leading closed-source models?,1.0,1.0,[3835],,,0.18,hybrid,"[3835, 484, 3966, 3637, 3921]",generated
+1,1.0,1.0,gen-3835,1.0,1.0,1.0,How does HunyuanVideo achieve comparable or superior performance in video generation compared to leading closed-source models?,1.0,1.0,[3835],,,1.74,hybrid+rerank,"[3835, 3966, 695, 1443, 3663]",generated
+1,1.0,1.0,gen-3835,1.0,1.0,1.0,How does HunyuanVideo achieve comparable or superior performance in video generation compared to leading closed-source models?,1.0,1.0,[3835],0,graph,1.81,agent,"[3835, 3966, 695, 1443, 3663]",generated
+1,1.0,1.0,gen-3982,1.0,1.0,1.0,How does PAIR efficiently identify semantic vulnerabilities in large language models?,1.0,1.0,[3982],,,0.14,vector,"[3982, 1476, 4896, 3651, 3428]",generated
+1,1.0,1.0,gen-3982,1.0,1.0,1.0,How does PAIR efficiently identify semantic vulnerabilities in large language models?,1.0,1.0,[3982],,,2.01,vector+rerank,"[3982, 1476, 9247, 2547, 3428]",generated
+2,1.0,1.0,gen-3982,0.5,0.6309,0.6309,How does PAIR efficiently identify semantic vulnerabilities in large language models?,1.0,1.0,[3982],,,0.16,hybrid,"[3968, 3982, 1132, 1476, 4896]",generated
+1,1.0,1.0,gen-3982,1.0,1.0,1.0,How does PAIR efficiently identify semantic vulnerabilities in large language models?,1.0,1.0,[3982],,,2.77,hybrid+rerank,"[3982, 1476, 2547, 3428, 4896]",generated
+1,1.0,1.0,gen-3982,1.0,1.0,1.0,How does PAIR efficiently identify semantic vulnerabilities in large language models?,1.0,1.0,[3982],0,vector,2.02,agent,"[3982, 1476, 9247, 2547, 3428]",generated
+1,1.0,1.0,gen-1152,1.0,1.0,1.0,How does dynamically learning different channel topologies improve skeleton-based action recognition performance?,1.0,1.0,[1152],,,0.14,vector,"[1152, 885, 1255, 944, 996]",generated
+1,1.0,1.0,gen-1152,1.0,1.0,1.0,How does dynamically learning different channel topologies improve skeleton-based action recognition performance?,1.0,1.0,[1152],,,1.81,vector+rerank,"[1152, 944, 996, 1227, 5849]",generated
+1,1.0,1.0,gen-1152,1.0,1.0,1.0,How does dynamically learning different channel topologies improve skeleton-based action recognition performance?,1.0,1.0,[1152],,,0.13,hybrid,"[1152, 885, 1255, 944, 996]",generated
+1,1.0,1.0,gen-1152,1.0,1.0,1.0,How does dynamically learning different channel topologies improve skeleton-based action recognition performance?,1.0,1.0,[1152],,,1.79,hybrid+rerank,"[1152, 944, 996, 1227, 5849]",generated
+1,1.0,1.0,gen-1152,1.0,1.0,1.0,How does dynamically learning different channel topologies improve skeleton-based action recognition performance?,1.0,1.0,[1152],0,vector,1.84,agent,"[1152, 944, 996, 1227, 5849]",generated
+1,1.0,1.0,gen-3819,1.0,1.0,1.0,How do large language models enable autonomous agents to learn effectively from vast web knowledge?,1.0,1.0,[3819],,,0.14,vector,"[3819, 8667, 8561, 8823, 2544]",generated
+1,1.0,1.0,gen-3819,1.0,1.0,1.0,How do large language models enable autonomous agents to learn effectively from vast web knowledge?,1.0,1.0,[3819],,,2.13,vector+rerank,"[3819, 2544, 8823, 4670, 3836]",generated
+1,1.0,1.0,gen-3819,1.0,1.0,1.0,How do large language models enable autonomous agents to learn effectively from vast web knowledge?,1.0,1.0,[3819],,,0.17,hybrid,"[3819, 3648, 3968, 8667, 1132]",generated
+1,1.0,1.0,gen-3819,1.0,1.0,1.0,How do large language models enable autonomous agents to learn effectively from vast web knowledge?,1.0,1.0,[3819],,,2.54,hybrid+rerank,"[3819, 2544, 8823, 2806, 3551]",generated
+1,1.0,1.0,gen-3819,1.0,1.0,1.0,How do large language models enable autonomous agents to learn effectively from vast web knowledge?,1.0,1.0,[3819],0,vector,1.92,agent,"[3819, 2544, 8823, 4670, 3836]",generated
+2,1.0,1.0,gen-2387,0.5,0.6309,0.6309,How do pre-trained language models learn generic representations for various NLP tasks?,1.0,1.0,[2387],,,0.14,vector,"[3100, 2387, 2246, 1155, 1752]",generated
+6,1.0,0.0,gen-2387,0.1667,0.3562,0.0,How do pre-trained language models learn generic representations for various NLP tasks?,1.0,0.0,[2387],,,1.95,vector+rerank,"[1752, 3100, 3226, 1914, 2994]",generated
+4,1.0,1.0,gen-2387,0.25,0.4307,0.4307,How do pre-trained language models learn generic representations for various NLP tasks?,1.0,1.0,[2387],,,0.17,hybrid,"[3302, 3100, 1749, 2387, 2246]",generated
+6,1.0,0.0,gen-2387,0.1667,0.3562,0.0,How do pre-trained language models learn generic representations for various NLP tasks?,1.0,0.0,[2387],,,2.03,hybrid+rerank,"[1752, 3100, 3226, 1914, 2994]",generated
+6,1.0,0.0,gen-2387,0.1667,0.3562,0.0,How do pre-trained language models learn generic representations for various NLP tasks?,1.0,0.0,[2387],0,vector,2.02,agent,"[1752, 3100, 3226, 1914, 2994]",generated
+1,1.0,1.0,gen-3873,1.0,1.0,1.0,How does PaliGemma perform across various vision-language tasks?,1.0,1.0,[3873],,,0.14,vector,"[3873, 3519, 3702, 3871, 3662]",generated
+1,1.0,1.0,gen-3873,1.0,1.0,1.0,How does PaliGemma perform across various vision-language tasks?,1.0,1.0,[3873],,,1.97,vector+rerank,"[3873, 3519, 3668, 3871, 3484]",generated
+1,1.0,1.0,gen-3873,1.0,1.0,1.0,How does PaliGemma perform across various vision-language tasks?,1.0,1.0,[3873],,,0.13,hybrid,"[3873, 3519, 3702, 3871, 3662]",generated
+1,1.0,1.0,gen-3873,1.0,1.0,1.0,How does PaliGemma perform across various vision-language tasks?,1.0,1.0,[3873],,,1.92,hybrid+rerank,"[3873, 3519, 3668, 3871, 3484]",generated
+1,1.0,1.0,gen-3873,1.0,1.0,1.0,How does PaliGemma perform across various vision-language tasks?,1.0,1.0,[3873],0,vector,1.99,agent,"[3873, 3519, 3668, 3871, 3484]",generated
+1,1.0,1.0,gen-1063,1.0,1.0,1.0,How do AI technologies enhance solutions to key problems in edge computing?,1.0,1.0,[1063],,,0.14,vector,"[1063, 1059, 1162, 5292, 260]",generated
+1,1.0,1.0,gen-1063,1.0,1.0,1.0,How do AI technologies enhance solutions to key problems in edge computing?,1.0,1.0,[1063],,,1.36,vector+rerank,"[1063, 1162, 4460, 1357, 5292]",generated
+1,1.0,1.0,gen-1063,1.0,1.0,1.0,How do AI technologies enhance solutions to key problems in edge computing?,1.0,1.0,[1063],,,0.17,hybrid,"[1063, 3644, 1059, 1162, 5292]",generated
+1,1.0,1.0,gen-1063,1.0,1.0,1.0,How do AI technologies enhance solutions to key problems in edge computing?,1.0,1.0,[1063],,,1.55,hybrid+rerank,"[1063, 1162, 4460, 1357, 5292]",generated
+1,1.0,1.0,gen-1063,1.0,1.0,1.0,How do AI technologies enhance solutions to key problems in edge computing?,1.0,1.0,[1063],0,vector,1.38,agent,"[1063, 1162, 4460, 1357, 5292]",generated
+,0.0,0.0,gen-487,0.0,0.0,0.0,How does GTE achieve superior performance with fewer parameters compared to existing models?,0.0,0.0,[487],,,0.13,vector,"[388, 3968, 2389, 3476, 3983]",generated
+,0.0,0.0,gen-487,0.0,0.0,0.0,How does GTE achieve superior performance with fewer parameters compared to existing models?,0.0,0.0,[487],,,1.97,vector+rerank,"[3968, 588, 3736, 388, 3476]",generated
+,0.0,0.0,gen-487,0.0,0.0,0.0,How does GTE achieve superior performance with fewer parameters compared to existing models?,0.0,0.0,[487],,,0.13,hybrid,"[388, 3968, 2389, 3476, 3983]",generated
+,0.0,0.0,gen-487,0.0,0.0,0.0,How does GTE achieve superior performance with fewer parameters compared to existing models?,0.0,0.0,[487],,,1.95,hybrid+rerank,"[3968, 588, 3736, 388, 3476]",generated
+,0.0,0.0,gen-487,0.0,0.0,0.0,How does GTE achieve superior performance with fewer parameters compared to existing models?,0.0,0.0,[487],1,hybrid,3.97,agent,"[3968, 3736, 588, 3476, 2236]",generated
+2,1.0,1.0,gen-3722,0.5,0.6309,0.6309,How does filtered and deduplicated web data alone support the creation of powerful language models?,1.0,1.0,[3722],,,0.14,vector,"[3736, 3722, 3306, 3100, 3911]",generated
+1,1.0,1.0,gen-3722,1.0,1.0,1.0,How does filtered and deduplicated web data alone support the creation of powerful language models?,1.0,1.0,[3722],,,2.18,vector+rerank,"[3722, 3736, 2544, 3808, 3331]",generated
+4,1.0,1.0,gen-3722,0.25,0.4307,0.4307,How does filtered and deduplicated web data alone support the creation of powerful language models?,1.0,1.0,[3722],,,0.16,hybrid,"[3736, 3299, 3817, 3722, 3306]",generated
+1,1.0,1.0,gen-3722,1.0,1.0,1.0,How does filtered and deduplicated web data alone support the creation of powerful language models?,1.0,1.0,[3722],,,2.52,hybrid+rerank,"[3722, 3736, 2544, 3808, 3331]",generated
+1,1.0,1.0,gen-3722,1.0,1.0,1.0,How does filtered and deduplicated web data alone support the creation of powerful language models?,1.0,1.0,[3722],0,vector,2.02,agent,"[3722, 3736, 2544, 3808, 3331]",generated
+1,1.0,1.0,gen-3684,1.0,1.0,1.0,How does GPQA's extreme difficulty challenge both expert humans and state-of-the-art AI?,1.0,1.0,[3684],,,0.14,vector,"[3684, 3864, 3905, 2546, 3565]",generated
+1,1.0,1.0,gen-3684,1.0,1.0,1.0,How does GPQA's extreme difficulty challenge both expert humans and state-of-the-art AI?,1.0,1.0,[3684],,,1.97,vector+rerank,"[3684, 3754, 2546, 3864, 3669]",generated
+1,1.0,1.0,gen-3684,1.0,1.0,1.0,How does GPQA's extreme difficulty challenge both expert humans and state-of-the-art AI?,1.0,1.0,[3684],,,0.18,hybrid,"[3684, 101, 3864, 3815, 3905]",generated
+1,1.0,1.0,gen-3684,1.0,1.0,1.0,How does GPQA's extreme difficulty challenge both expert humans and state-of-the-art AI?,1.0,1.0,[3684],,,2.18,hybrid+rerank,"[3684, 3754, 2546, 3864, 3669]",generated
+1,1.0,1.0,gen-3684,1.0,1.0,1.0,How does GPQA's extreme difficulty challenge both expert humans and state-of-the-art AI?,1.0,1.0,[3684],0,vector,2.0,agent,"[3684, 3754, 2546, 3864, 3669]",generated
+1,1.0,1.0,gen-1147,1.0,1.0,1.0,How does static attention in GATs limit their ability to solve certain graph problems?,1.0,1.0,[1147],,,0.14,vector,"[1147, 1053, 1406, 302, 196]",generated
+1,1.0,1.0,gen-1147,1.0,1.0,1.0,How does static attention in GATs limit their ability to solve certain graph problems?,1.0,1.0,[1147],,,1.94,vector+rerank,"[1147, 7735, 1406, 302, 196]",generated
+2,1.0,1.0,gen-1147,0.5,0.6309,0.6309,How does static attention in GATs limit their ability to solve certain graph problems?,1.0,1.0,[1147],,,0.18,hybrid,"[1053, 1147, 1406, 302, 196]",generated
+1,1.0,1.0,gen-1147,1.0,1.0,1.0,How does static attention in GATs limit their ability to solve certain graph problems?,1.0,1.0,[1147],,,1.92,hybrid+rerank,"[1147, 7735, 1406, 302, 196]",generated
+1,1.0,1.0,gen-1147,1.0,1.0,1.0,How does static attention in GATs limit their ability to solve certain graph problems?,1.0,1.0,[1147],0,vector,1.98,agent,"[1147, 7735, 1406, 302, 196]",generated
+1,1.0,1.0,gen-3674,1.0,1.0,1.0,How does Instruction-Following Eval (IFEval) measure a language model's ability to follow instructions?,1.0,1.0,[3674],,,0.14,vector,"[3674, 2545, 3665, 3469, 3847]",generated
+1,1.0,1.0,gen-3674,1.0,1.0,1.0,How does Instruction-Following Eval (IFEval) measure a language model's ability to follow instructions?,1.0,1.0,[3674],,,2.18,vector+rerank,"[3674, 2545, 3665, 3150, 8592]",generated
+3,1.0,1.0,gen-3674,0.3333,0.5,0.5,How does Instruction-Following Eval (IFEval) measure a language model's ability to follow instructions?,1.0,1.0,[3674],,,0.16,hybrid,"[3665, 3302, 3674, 2545, 3299]",generated
+1,1.0,1.0,gen-3674,1.0,1.0,1.0,How does Instruction-Following Eval (IFEval) measure a language model's ability to follow instructions?,1.0,1.0,[3674],,,2.78,hybrid+rerank,"[3674, 2545, 3665, 3150, 3469]",generated
+1,1.0,1.0,gen-3674,1.0,1.0,1.0,How does Instruction-Following Eval (IFEval) measure a language model's ability to follow instructions?,1.0,1.0,[3674],0,vector,2.1,agent,"[3674, 2545, 3665, 3150, 8592]",generated
+1,1.0,1.0,gen-484,1.0,1.0,1.0,How do diffusion models handle data with special structures?,1.0,1.0,[484],,,0.15,vector,"[484, 3485, 3680, 3479, 3889]",generated
+1,1.0,1.0,gen-484,1.0,1.0,1.0,How do diffusion models handle data with special structures?,1.0,1.0,[484],,,2.13,vector+rerank,"[484, 5431, 3485, 8152, 712]",generated
+1,1.0,1.0,gen-484,1.0,1.0,1.0,How do diffusion models handle data with special structures?,1.0,1.0,[484],,,0.16,hybrid,"[484, 3485, 3468, 712, 764]",generated
+1,1.0,1.0,gen-484,1.0,1.0,1.0,How do diffusion models handle data with special structures?,1.0,1.0,[484],,,3.51,hybrid+rerank,"[484, 5431, 3485, 8152, 712]",generated
+1,1.0,1.0,gen-484,1.0,1.0,1.0,How do diffusion models handle data with special structures?,1.0,1.0,[484],0,vector,2.75,agent,"[484, 5431, 3485, 8152, 712]",generated
+1,1.0,1.0,gen-894,1.0,1.0,1.0,How does the personalized propagation of neural predictions (PPNP) model improve graph classification by considering a larger neighborhood?,1.0,1.0,[894],,,0.15,vector,"[894, 1218, 497, 6502, 6159]",generated
+1,1.0,1.0,gen-894,1.0,1.0,1.0,How does the personalized propagation of neural predictions (PPNP) model improve graph classification by considering a larger neighborhood?,1.0,1.0,[894],,,3.04,vector+rerank,"[894, 6159, 1102, 1122, 911]",generated
+2,1.0,1.0,gen-894,0.5,0.6309,0.6309,How does the personalized propagation of neural predictions (PPNP) model improve graph classification by considering a larger neighborhood?,1.0,1.0,[894],,,0.19,hybrid,"[975, 894, 1218, 497, 6502]",generated
+1,1.0,1.0,gen-894,1.0,1.0,1.0,How does the personalized propagation of neural predictions (PPNP) model improve graph classification by considering a larger neighborhood?,1.0,1.0,[894],,,2.6,hybrid+rerank,"[894, 6159, 1102, 1122, 911]",generated
+1,1.0,1.0,gen-894,1.0,1.0,1.0,How does the personalized propagation of neural predictions (PPNP) model improve graph classification by considering a larger neighborhood?,1.0,1.0,[894],0,vector,2.23,agent,"[894, 6159, 1102, 1122, 911]",generated
+1,1.0,1.0,gen-3969,1.0,1.0,1.0,How does InternVL3's unified multimodal pre-training approach improve performance compared to post-hoc methods?,1.0,1.0,[3969],,,0.16,vector,"[3969, 3832, 3843, 1155, 3914]",generated
+1,1.0,1.0,gen-3969,1.0,1.0,1.0,How does InternVL3's unified multimodal pre-training approach improve performance compared to post-hoc methods?,1.0,1.0,[3969],,,1.77,vector+rerank,"[3969, 3832, 3871, 3864, 2546]",generated
+1,1.0,1.0,gen-3969,1.0,1.0,1.0,How does InternVL3's unified multimodal pre-training approach improve performance compared to post-hoc methods?,1.0,1.0,[3969],,,0.17,hybrid,"[3969, 3832, 1910, 3295, 3843]",generated
+1,1.0,1.0,gen-3969,1.0,1.0,1.0,How does InternVL3's unified multimodal pre-training approach improve performance compared to post-hoc methods?,1.0,1.0,[3969],,,4.23,hybrid+rerank,"[3969, 3832, 3871, 3864, 2546]",generated
+1,1.0,1.0,gen-3969,1.0,1.0,1.0,How does InternVL3's unified multimodal pre-training approach improve performance compared to post-hoc methods?,1.0,1.0,[3969],0,graph,3.17,agent,"[3969, 3832, 3871, 3864, 2546]",generated
+1,1.0,1.0,gen-1301,1.0,1.0,1.0,How does CodeT5+'s flexible architecture and diverse pretraining objectives improve model performance across various code tasks?,1.0,1.0,[1301],,,0.16,vector,"[1301, 1138, 3566, 3968, 2543]",generated
+1,1.0,1.0,gen-1301,1.0,1.0,1.0,How does CodeT5+'s flexible architecture and diverse pretraining objectives improve model performance across various code tasks?,1.0,1.0,[1301],,,2.76,vector+rerank,"[1301, 1138, 3968, 3603, 3566]",generated
+3,1.0,1.0,gen-1301,0.3333,0.5,0.5,How does CodeT5+'s flexible architecture and diverse pretraining objectives improve model performance across various code tasks?,1.0,1.0,[1301],,,0.17,hybrid,"[1138, 1438, 1301, 1910, 3566]",generated
+1,1.0,1.0,gen-1301,1.0,1.0,1.0,How does CodeT5+'s flexible architecture and diverse pretraining objectives improve model performance across various code tasks?,1.0,1.0,[1301],,,4.99,hybrid+rerank,"[1301, 1138, 3968, 3603, 3566]",generated
+1,1.0,1.0,gen-1301,1.0,1.0,1.0,How does CodeT5+'s flexible architecture and diverse pretraining objectives improve model performance across various code tasks?,1.0,1.0,[1301],0,vector,4.09,agent,"[1301, 1138, 3968, 3603, 3566]",generated
+3,1.0,1.0,gen-4315,0.3333,0.5,0.5,How does fine-tuning GPT-3 with behavior cloning improve its ability to provide accurate factual answers?,1.0,1.0,[4315],,,0.24,vector,"[2688, 3791, 4315, 3469, 4477]",generated
+1,1.0,1.0,gen-4315,1.0,1.0,1.0,How does fine-tuning GPT-3 with behavior cloning improve its ability to provide accurate factual answers?,1.0,1.0,[4315],,,3.71,vector+rerank,"[4315, 2688, 3635, 3612, 3469]",generated
+1,1.0,1.0,gen-4315,1.0,1.0,1.0,How does fine-tuning GPT-3 with behavior cloning improve its ability to provide accurate factual answers?,1.0,1.0,[4315],,,0.24,hybrid,"[4315, 3469, 2688, 3791, 3100]",generated
+1,1.0,1.0,gen-4315,1.0,1.0,1.0,How does fine-tuning GPT-3 with behavior cloning improve its ability to provide accurate factual answers?,1.0,1.0,[4315],,,3.51,hybrid+rerank,"[4315, 3968, 2688, 3612, 3469]",generated
+1,1.0,1.0,gen-4315,1.0,1.0,1.0,How does fine-tuning GPT-3 with behavior cloning improve its ability to provide accurate factual answers?,1.0,1.0,[4315],0,vector,3.02,agent,"[4315, 2688, 3635, 3612, 3469]",generated
+1,1.0,1.0,gen-489,1.0,1.0,1.0,How does MLOps help automate and operationalize machine learning products?,1.0,1.0,[489],,,0.22,vector,"[489, 399, 5562, 870, 5397]",generated
+1,1.0,1.0,gen-489,1.0,1.0,1.0,How does MLOps help automate and operationalize machine learning products?,1.0,1.0,[489],,,2.33,vector+rerank,"[489, 5562, 45, 399, 782]",generated
+2,1.0,1.0,gen-489,0.5,0.6309,0.6309,How does MLOps help automate and operationalize machine learning products?,1.0,1.0,[489],,,0.19,hybrid,"[1293, 489, 399, 5562, 870]",generated
+1,1.0,1.0,gen-489,1.0,1.0,1.0,How does MLOps help automate and operationalize machine learning products?,1.0,1.0,[489],,,2.22,hybrid+rerank,"[489, 5562, 45, 399, 782]",generated
+1,1.0,1.0,gen-489,1.0,1.0,1.0,How does MLOps help automate and operationalize machine learning products?,1.0,1.0,[489],0,vector,2.29,agent,"[489, 5562, 45, 399, 782]",generated
+1,1.0,1.0,gen-3757,1.0,1.0,1.0,How does interleaving retrieval with steps improve multi-step question answering for large language models?,1.0,1.0,[3757],,,0.16,vector,"[3757, 8339, 2753, 3304, 4367]",generated
+1,1.0,1.0,gen-3757,1.0,1.0,1.0,How does interleaving retrieval with steps improve multi-step question answering for large language models?,1.0,1.0,[3757],,,1.74,vector+rerank,"[3757, 9254, 8606, 2753, 4430]",generated
+1,1.0,1.0,gen-3757,1.0,1.0,1.0,How does interleaving retrieval with steps improve multi-step question answering for large language models?,1.0,1.0,[3757],,,0.17,hybrid,"[3757, 3968, 8339, 1132, 2753]",generated
+1,1.0,1.0,gen-3757,1.0,1.0,1.0,How does interleaving retrieval with steps improve multi-step question answering for large language models?,1.0,1.0,[3757],,,2.85,hybrid+rerank,"[3757, 9254, 8606, 2753, 4430]",generated
+1,1.0,1.0,gen-3757,1.0,1.0,1.0,How does interleaving retrieval with steps improve multi-step question answering for large language models?,1.0,1.0,[3757],0,vector,1.79,agent,"[3757, 9254, 8606, 2753, 4430]",generated
+2,1.0,1.0,gen-3984,0.5,0.6309,0.6309,How does Segment Anything Model 3 improve object detection and segmentation across images and videos using concept prompts?,1.0,1.0,[3984],,,0.23,vector,"[3638, 3984, 3884, 3854, 1500]",generated
+1,1.0,1.0,gen-3984,1.0,1.0,1.0,How does Segment Anything Model 3 improve object detection and segmentation across images and videos using concept prompts?,1.0,1.0,[3984],,,2.17,vector+rerank,"[3984, 1500, 3638, 3854, 1334]",generated
+3,1.0,1.0,gen-3984,0.3333,0.5,0.5,How does Segment Anything Model 3 improve object detection and segmentation across images and videos using concept prompts?,1.0,1.0,[3984],,,0.18,hybrid,"[3638, 3824, 3984, 3884, 975]",generated
+1,1.0,1.0,gen-3984,1.0,1.0,1.0,How does Segment Anything Model 3 improve object detection and segmentation across images and videos using concept prompts?,1.0,1.0,[3984],,,2.76,hybrid+rerank,"[3984, 1500, 3638, 3854, 1334]",generated
+1,1.0,1.0,gen-3984,1.0,1.0,1.0,How does Segment Anything Model 3 improve object detection and segmentation across images and videos using concept prompts?,1.0,1.0,[3984],0,vector,2.09,agent,"[3984, 1500, 3638, 3854, 1334]",generated
+1,1.0,1.0,gen-1071,1.0,1.0,1.0,How does the use of Earth Mover's Distance for image region matching improve few-shot classification performance?,1.0,1.0,[1071],,,0.14,vector,"[1071, 1143, 1004, 106, 1302]",generated
+1,1.0,1.0,gen-1071,1.0,1.0,1.0,How does the use of Earth Mover's Distance for image region matching improve few-shot classification performance?,1.0,1.0,[1071],,,1.97,vector+rerank,"[1071, 106, 255, 1004, 5859]",generated
+2,1.0,1.0,gen-1071,0.5,0.6309,0.6309,How does the use of Earth Mover's Distance for image region matching improve few-shot classification performance?,1.0,1.0,[1071],,,0.17,hybrid,"[975, 1071, 1143, 1004, 106]",generated
+1,1.0,1.0,gen-1071,1.0,1.0,1.0,How does the use of Earth Mover's Distance for image region matching improve few-shot classification performance?,1.0,1.0,[1071],,,2.24,hybrid+rerank,"[1071, 106, 255, 1004, 5859]",generated
+1,1.0,1.0,gen-1071,1.0,1.0,1.0,How does the use of Earth Mover's Distance for image region matching improve few-shot classification performance?,1.0,1.0,[1071],0,graph,2.3,agent,"[1071, 106, 255, 1004, 5859]",generated
+3,1.0,1.0,gen-212,0.3333,0.5,0.5,What are the common inductive biases present in all contrastive learning systems?,1.0,1.0,[212],,,0.15,vector,"[886, 1283, 212, 393, 3696]",generated
+1,1.0,1.0,gen-212,1.0,1.0,1.0,What are the common inductive biases present in all contrastive learning systems?,1.0,1.0,[212],,,2.11,vector+rerank,"[212, 886, 393, 966, 1283]",generated
+4,1.0,1.0,gen-212,0.25,0.4307,0.4307,What are the common inductive biases present in all contrastive learning systems?,1.0,1.0,[212],,,0.17,hybrid,"[1137, 886, 1283, 212, 393]",generated
+1,1.0,1.0,gen-212,1.0,1.0,1.0,What are the common inductive biases present in all contrastive learning systems?,1.0,1.0,[212],,,2.23,hybrid+rerank,"[212, 886, 393, 966, 1283]",generated
+1,1.0,1.0,gen-212,1.0,1.0,1.0,What are the common inductive biases present in all contrastive learning systems?,1.0,1.0,[212],0,vector,2.19,agent,"[212, 886, 393, 966, 1283]",generated
+1,1.0,1.0,gen-1919,1.0,1.0,1.0,How does K-BERT handle the knowledge noise issue while incorporating domain knowledge into language models?,1.0,1.0,[1919],,,0.15,vector,"[1919, 7468, 4441, 1750, 4442]",generated
+1,1.0,1.0,gen-1919,1.0,1.0,1.0,How does K-BERT handle the knowledge noise issue while incorporating domain knowledge into language models?,1.0,1.0,[1919],,,2.04,vector+rerank,"[1919, 7468, 1884, 4442, 4300]",generated
+3,1.0,1.0,gen-1919,0.3333,0.5,0.5,How does K-BERT handle the knowledge noise issue while incorporating domain knowledge into language models?,1.0,1.0,[1919],,,0.18,hybrid,"[1750, 3299, 1919, 3817, 7468]",generated
+1,1.0,1.0,gen-1919,1.0,1.0,1.0,How does K-BERT handle the knowledge noise issue while incorporating domain knowledge into language models?,1.0,1.0,[1919],,,2.84,hybrid+rerank,"[1919, 7468, 1884, 4442, 4300]",generated
+1,1.0,1.0,gen-1919,1.0,1.0,1.0,How does K-BERT handle the knowledge noise issue while incorporating domain knowledge into language models?,1.0,1.0,[1919],0,vector,2.95,agent,"[1919, 7468, 1884, 4442, 4300]",generated
+3,1.0,1.0,gen-3677,0.3333,0.5,0.5,How does the use of a mixed dataset improve financial task performance in language models?,1.0,1.0,[3677],,,0.23,vector,"[3306, 3302, 3677, 1300, 8517]",generated
+1,1.0,1.0,gen-3677,1.0,1.0,1.0,How does the use of a mixed dataset improve financial task performance in language models?,1.0,1.0,[3677],,,3.55,vector+rerank,"[3677, 8517, 5703, 1300, 3302]",generated
+5,1.0,1.0,gen-3677,0.2,0.3869,0.3869,How does the use of a mixed dataset improve financial task performance in language models?,1.0,1.0,[3677],,,0.23,hybrid,"[3302, 3306, 3299, 3817, 3677]",generated
+1,1.0,1.0,gen-3677,1.0,1.0,1.0,How does the use of a mixed dataset improve financial task performance in language models?,1.0,1.0,[3677],,,5.18,hybrid+rerank,"[3677, 8517, 1300, 3665, 3302]",generated
+1,1.0,1.0,gen-3677,1.0,1.0,1.0,How does the use of a mixed dataset improve financial task performance in language models?,1.0,1.0,[3677],0,graph,5.41,agent,"[3677, 8517, 1300, 3665, 3302]",generated

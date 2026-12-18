@@ -53,6 +53,18 @@ agent:
   graph_weight: 2.0       # RRF weight of graph results for relationship questions
   max_sub_questions: 3    # comparison questions are split into one search per compared item
 
+evaluation:
+  manual_questions: data/evaluation/manual_questions.json
+  questions: data/evaluation/retrieval_questions.json   # manual + generated, built by scripts/build_eval_set.py
+  results_dir: data/evaluation/results
+  generated_questions: 40       # one LLM-written question per sampled full-text paper
+  seed: 42
+  k_values: [5, 10]
+  chunks_per_search: 20         # chunks asked from each system; scored at paper level (first time a paper appears)
+  thresholds:                   # pytest fails below these (tests/evaluation/test_retrieval_quality.py)
+    hybrid+rerank:
+      recall@10: 0.5
+      mrr: 0.35
 
 security:
   access_levels: [public, internal, confidential]   # from least to most restricted

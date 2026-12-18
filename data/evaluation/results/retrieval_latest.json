@@ -1,0 +1,281 @@
+{
+  "meta": {
+    "questions": 60,
+    "systems": [
+      "vector",
+      "vector+rerank",
+      "hybrid",
+      "hybrid+rerank",
+      "agent"
+    ],
+    "types": null,
+    "levels": [
+      "public",
+      "internal",
+      "confidential"
+    ],
+    "created_at": "20261218_154748"
+  },
+  "summary": {
+    "vector": {
+      "mrr": 0.742,
+      "recall@5": 0.8472,
+      "hit@5": 0.9,
+      "ndcg@5": 0.7481,
+      "recall@10": 0.9194,
+      "hit@10": 0.95,
+      "ndcg@10": 0.7741,
+      "seconds": 0.1883
+    },
+    "vector+rerank": {
+      "mrr": 0.8436,
+      "recall@5": 0.8917,
+      "hit@5": 0.9333,
+      "ndcg@5": 0.8406,
+      "recall@10": 0.9361,
+      "hit@10": 0.9667,
+      "ndcg@10": 0.8592,
+      "seconds": 2.3222
+    },
+    "hybrid": {
+      "mrr": 0.5981,
+      "recall@5": 0.8278,
+      "hit@5": 0.8833,
+      "ndcg@5": 0.6342,
+      "recall@10": 0.9,
+      "hit@10": 0.95,
+      "ndcg@10": 0.6604,
+      "seconds": 0.1813
+    },
+    "hybrid+rerank": {
+      "mrr": 0.8478,
+      "recall@5": 0.9,
+      "hit@5": 0.95,
+      "ndcg@5": 0.8472,
+      "recall@10": 0.9361,
+      "hit@10": 0.9667,
+      "ndcg@10": 0.8621,
+      "seconds": 2.8911
+    },
+    "agent": {
+      "mrr": 0.8375,
+      "recall@5": 0.9,
+      "hit@5": 0.95,
+      "ndcg@5": 0.8431,
+      "recall@10": 0.9278,
+      "hit@10": 0.9667,
+      "ndcg@10": 0.8544,
+      "seconds": 2.627
+    }
+  },
+  "by_type": {
+    "comparison": {
+      "vector": {
+        "mrr": 0.381,
+        "recall@5": 0.2778,
+        "hit@5": 0.6667,
+        "ndcg@5": 0.2277,
+        "recall@10": 0.8333,
+        "hit@10": 1.0,
+        "ndcg@10": 0.4567,
+        "seconds": 0.2133
+      },
+      "vector+rerank": {
+        "mrr": 0.5111,
+        "recall@5": 0.5556,
+        "hit@5": 1.0,
+        "ndcg@5": 0.4222,
+        "recall@10": 0.8333,
+        "hit@10": 1.0,
+        "ndcg@10": 0.5507,
+        "seconds": 1.9267
+      },
+      "hybrid": {
+        "mrr": 0.5555,
+        "recall@5": 0.4444,
+        "hit@5": 1.0,
+        "ndcg@5": 0.3848,
+        "recall@10": 0.6667,
+        "hit@10": 1.0,
+        "ndcg@10": 0.4771,
+        "seconds": 0.1767
+      },
+      "hybrid+rerank": {
+        "mrr": 0.5278,
+        "recall@5": 0.5556,
+        "hit@5": 1.0,
+        "ndcg@5": 0.4311,
+        "recall@10": 0.8333,
+        "hit@10": 1.0,
+        "ndcg@10": 0.5597,
+        "seconds": 2.4633
+      },
+      "agent": {
+        "mrr": 0.3055,
+        "recall@5": 0.5556,
+        "hit@5": 1.0,
+        "ndcg@5": 0.329,
+        "recall@10": 0.6667,
+        "hit@10": 1.0,
+        "ndcg@10": 0.3847,
+        "seconds": 2.88
+      }
+    },
+    "generated": {
+      "vector": {
+        "mrr": 0.8062,
+        "recall@5": 0.95,
+        "hit@5": 0.95,
+        "ndcg@5": 0.8429,
+        "recall@10": 0.95,
+        "hit@10": 0.95,
+        "ndcg@10": 0.8429,
+        "seconds": 0.1542
+      },
+      "vector+rerank": {
+        "mrr": 0.8958,
+        "recall@5": 0.925,
+        "hit@5": 0.925,
+        "ndcg@5": 0.9,
+        "recall@10": 0.95,
+        "hit@10": 0.95,
+        "ndcg@10": 0.9089,
+        "seconds": 2.0852
+      },
+      "hybrid": {
+        "mrr": 0.6235,
+        "recall@5": 0.925,
+        "hit@5": 0.925,
+        "ndcg@5": 0.6963,
+        "recall@10": 0.95,
+        "hit@10": 0.95,
+        "ndcg@10": 0.7042,
+        "seconds": 0.1695
+      },
+      "hybrid+rerank": {
+        "mrr": 0.9,
+        "recall@5": 0.925,
+        "hit@5": 0.925,
+        "ndcg@5": 0.9033,
+        "recall@10": 0.95,
+        "hit@10": 0.95,
+        "ndcg@10": 0.9122,
+        "seconds": 2.6422
+      },
+      "agent": {
+        "mrr": 0.9,
+        "recall@5": 0.925,
+        "hit@5": 0.925,
+        "ndcg@5": 0.9033,
+        "recall@10": 0.95,
+        "hit@10": 0.95,
+        "ndcg@10": 0.9122,
+        "seconds": 2.4035
+      }
+    },
+    "graph": {
+      "vector": {
+        "mrr": 0.75,
+        "recall@5": 0.5,
+        "hit@5": 1.0,
+        "ndcg@5": 0.4955,
+        "recall@10": 0.7222,
+        "hit@10": 1.0,
+        "ndcg@10": 0.5901,
+        "seconds": 0.1667
+      },
+      "vector+rerank": {
+        "mrr": 0.5556,
+        "recall@5": 0.4445,
+        "hit@5": 0.6667,
+        "ndcg@5": 0.3899,
+        "recall@10": 0.7222,
+        "hit@10": 1.0,
+        "ndcg@10": 0.5148,
+        "seconds": 2.56
+      },
+      "hybrid": {
+        "mrr": 0.5,
+        "recall@5": 0.2778,
+        "hit@5": 0.6667,
+        "ndcg@5": 0.2826,
+        "recall@10": 0.5,
+        "hit@10": 1.0,
+        "ndcg@10": 0.3905,
+        "seconds": 0.22
+      },
+      "hybrid+rerank": {
+        "mrr": 0.5667,
+        "recall@5": 0.6111,
+        "hit@5": 1.0,
+        "ndcg@5": 0.4689,
+        "recall@10": 0.7222,
+        "hit@10": 1.0,
+        "ndcg@10": 0.5211,
+        "seconds": 4.0133
+      },
+      "agent": {
+        "mrr": 0.5833,
+        "recall@5": 0.6111,
+        "hit@5": 1.0,
+        "ndcg@5": 0.4887,
+        "recall@10": 0.7222,
+        "hit@10": 1.0,
+        "ndcg@10": 0.5409,
+        "seconds": 3.7033
+      }
+    },
+    "vector": {
+      "vector": {
+        "mrr": 0.6341,
+        "recall@5": 0.75,
+        "hit@5": 0.7857,
+        "ndcg@5": 0.6428,
+        "recall@10": 0.8929,
+        "hit@10": 0.9286,
+        "ndcg@10": 0.6849,
+        "seconds": 0.2836
+      },
+      "vector+rerank": {
+        "mrr": 0.8274,
+        "recall@5": 0.9643,
+        "hit@5": 1.0,
+        "ndcg@5": 0.8571,
+        "recall@10": 0.9643,
+        "hit@10": 1.0,
+        "ndcg@10": 0.8571,
+        "seconds": 3.0343
+      },
+      "hybrid": {
+        "mrr": 0.5555,
+        "recall@5": 0.75,
+        "hit@5": 0.7857,
+        "ndcg@5": 0.5857,
+        "recall@10": 0.8929,
+        "hit@10": 0.9286,
+        "ndcg@10": 0.6326,
+        "seconds": 0.2086
+      },
+      "hybrid+rerank": {
+        "mrr": 0.8274,
+        "recall@5": 0.9643,
+        "hit@5": 1.0,
+        "ndcg@5": 0.8571,
+        "recall@10": 0.9643,
+        "hit@10": 1.0,
+        "ndcg@10": 0.8571,
+        "seconds": 3.4543
+      },
+      "agent": {
+        "mrr": 0.8274,
+        "recall@5": 0.9643,
+        "hit@5": 1.0,
+        "ndcg@5": 0.8571,
+        "recall@10": 0.9643,
+        "hit@10": 1.0,
+        "ndcg@10": 0.8571,
+        "seconds": 2.98
+      }
+    }
+  }
+}
