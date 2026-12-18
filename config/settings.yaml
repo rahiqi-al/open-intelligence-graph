@@ -45,7 +45,20 @@ retrieval:
   graph_top_k: 20
   rerank_top_k: 8
   max_graph_hops: 2
-  
+
+security:
+  access_levels: [public, internal, confidential]   # from least to most restricted
+  roles:                                            # role -> access levels it may read
+    anonymous: [public]
+    researcher: [public, internal]
+    admin: [public, internal, confidential]
+  default_role: anonymous
+  max_question_chars: 1000
+  question_block_score: 0.8   # injection score of a question that blocks the request
+  question_warn_score: 0.4    # logged, but answered
+  chunk_block_score: 0.9      # retrieved chunks at or above this are removed from the LLM context
+  audit_to_postgres: true     # security events -> table security_events (also always logged)
+
 processing:
   min_title_chars: 8
   min_abstract_chars: 80

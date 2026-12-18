@@ -24,12 +24,13 @@ class Answer:
     retrieval: dict = field(default_factory=dict)    # counts, entities, errors from hybrid search
     llm: dict = field(default_factory=dict)          # model, tokens, seconds
     timings: dict = field(default_factory=dict)
+    security: dict = field(default_factory=dict)     # set by security.secure_answer (Day 15)
 
     def to_dict(self) -> dict:
         return {"question": self.question, "answer": self.text, "status": self.status,
                 "references": self.references, "verification": self.verification,
                 "retrieval": self.retrieval, "llm": self.llm, "timings": self.timings,
-                "sources": [c.to_dict() for c in self.sources]}
+                "security": self.security, "sources": [c.to_dict() for c in self.sources]}
 
 
 def references_for(chunks: list, cited: list[int]) -> list[dict]:
@@ -43,8 +44,10 @@ def references_for(chunks: list, cited: list[int]) -> list[dict]:
 
 def answer(question: str, access_levels: list | None = None, year_from: int | None = None,
            year_to: int | None = None, use_graph: bool = True, use_rerank: bool = True,
-           gen_cfg: dict | None = None, search=None, chat=None) -> Answer:
-    """search and chat can be replaced in tests (defaults: hybrid.search and llm_client.chat)."""
+           gen_cfg: dict | None = None, search=None, chat=None, prepare_chunks=None) -> Answer:
+    """search and chat can be replaced in tests (defaults: hybrid.search and llm_client.chat).
+    prepare_chunks: applied to the retrieved chunks before the prompt (the security trust boundary).
+    Use security.secure_answer.ask() for user-facing questions: it adds RBAC and the guards."""
     gen_cfg = gen_cfg or llm_client.get_config()
     search = search or hybrid.search
     chat = chat or llm_client.chat
@@ -52,7 +55,10 @@ def answer(question: str, access_levels: list | None = None, year_from: int | No
 
     found = search(question, k=gen_cfg["context_chunks"], access_levels=access_levels, year_from=year_from,
                    year_to=year_to, use_graph=use_graph, use_rerank=use_rerank)
-    chunks = found.chunks[: gen_cfg["context_chunks"]]
+    chunks = found.chunks
+    if prepare_chunks is not None:
+        chunks = prepare_chunks(chunks)
+    chunks = chunks[: gen_cfg["context_chunks"]]
     retrieval = {"counts": found.counts, "errors": found.errors, "timings": found.timings,
                  "entities": [e.name for e in found.entities]}
     result = Answer(question=question, text="", status="no_sources", sources=chunks, retrieval=retrieval)
