@@ -51,12 +51,27 @@ def upsert_points(client: QdrantClient, name: str, ids: list, vectors: list, pay
     )
 
 
-def search(client: QdrantClient, name: str, vector: list, k: int = 5, access_levels: list | None = None):
-    query_filter = None
+def build_filter(access_levels: list | None = None, year_from: int | None = None,
+                 year_to: int | None = None, sections: list | None = None,
+                 paper_ids: list | None = None) -> models.Filter | None:
+    """Qdrant filter from optional conditions. None means: no filter."""
+    must = []
     if access_levels:
-        query_filter = models.Filter(must=[
-            models.FieldCondition(key="access_level", match=models.MatchAny(any=access_levels))
-        ])
+        must.append(models.FieldCondition(key="access_level", match=models.MatchAny(any=list(access_levels))))
+    if year_from is not None or year_to is not None:
+        must.append(models.FieldCondition(key="year", range=models.Range(gte=year_from, lte=year_to)))
+    if sections:
+        must.append(models.FieldCondition(key="section", match=models.MatchAny(any=list(sections))))
+    if paper_ids:
+        must.append(models.FieldCondition(key="paper_id", match=models.MatchAny(any=[int(p) for p in paper_ids])))
+    return models.Filter(must=must) if must else None
+
+
+def search(client: QdrantClient, name: str, vector: list, k: int = 5, access_levels: list | None = None,
+           year_from: int | None = None, year_to: int | None = None, sections: list | None = None,
+           paper_ids: list | None = None):
+    """Nearest chunks to the vector, with optional filters. Returns Qdrant points (id, score, payload)."""
+    query_filter = build_filter(access_levels, year_from, year_to, sections, paper_ids)
     return client.query_points(
         collection_name=name, query=vector, limit=k, query_filter=query_filter, with_payload=True
     ).points

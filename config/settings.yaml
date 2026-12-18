@@ -90,3 +90,14 @@ extraction:
   max_per_run: 100
   max_abstract_chars: 2500
   timeout_s: 600
+
+
+retrieval:
+  vector_top_k: 20           # chunks returned by vector retrieval
+  vector_candidates: 80      # chunks fetched from Qdrant before filtering (more = more variety)
+  max_chunks_per_paper: 2    # so one paper cannot fill all the results
+  min_score: 0.45            # cosine similarity; weaker matches are dropped
+  default_access_levels: [public]
+  graph_top_k: 20
+  rerank_top_k: 8
+  max_graph_hops: 2
