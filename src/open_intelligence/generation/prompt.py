@@ -40,7 +40,8 @@ def shorten(text: str, max_chars: int) -> str:
 def format_sources(chunks: list[RetrievedChunk], max_chars: int) -> str:
     blocks = []
     for n, chunk in enumerate(chunks, start=1):
-        blocks.append(f'<source id="{n}">\n[{n}] {chunk.citation()}\n{shorten(chunk.text, max_chars)}\n</source>')
+        label = chunk.citation().replace('"', "'")
+        blocks.append(f'<source id="{n}" paper="{label}">\n{shorten(chunk.text, max_chars)}\n</source>')
     return "\n\n".join(blocks)
 
 

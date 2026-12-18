@@ -78,6 +78,16 @@ def split_sentences(text: str) -> list[str]:
 def content_words(text: str) -> set:
     return {w for w in WORD_RE.findall(CITE_RE.sub(" ", text.lower())) if len(w) > 2 and w not in STOPWORDS}
 
+def remove_source_labels(text: str, labels: list[str]) -> str:
+    """Small models sometimes copy the source headers ('Ragas: ... (2023), Abstract, p. 1') into the answer.
+    Those are not claims: remove them (and the citation right after them) before checking and showing.
+    A citation just before a label belongs to the previous sentence and is kept."""
+    for label in sorted(set(labels), key=len, reverse=True):
+        if len(label) < 12:
+            continue
+        text = re.sub(re.escape(label) + r"[ \t]*(?:\[\d+\])?", " ", text)
+    text = re.sub(r"[ \t]{2,}", " ", text)
+    return "\n".join(line.strip() for line in text.splitlines()).strip()
 
 def remove_invalid(text: str, valid: set) -> str:
     """Drop citation numbers that point to no source ('[2][9]' -> '[2]' with 8 sources), merge repeats

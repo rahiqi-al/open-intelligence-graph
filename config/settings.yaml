@@ -61,10 +61,18 @@ evaluation:
   seed: 42
   k_values: [5, 10]
   chunks_per_search: 20         # chunks asked from each system; scored at paper level (first time a paper appears)
+  answer_questions: 8           # answers judged by RAGAS (each takes ~3-4 min on CPU: answer + judge)
+  answer_types: [vector, graph, comparison]   # which manual question types to judge
+  judge_model: qwen2.5:3b       # the RAGAS judge (Ollama); a bigger model judges better: qwen2.5:7b
+  ragas_metrics: [faithfulness, answer_relevancy]   # + context_relevance (2 more judge calls each)
   thresholds:                   # pytest fails below these (tests/evaluation/test_retrieval_quality.py)
     hybrid+rerank:
       recall@10: 0.5
       mrr: 0.35
+
+observability:
+  langfuse_enabled: true        # needs LANGFUSE_PUBLIC_KEY, LANGFUSE_SECRET_KEY (.env); LANGFUSE_HOST default below
+  langfuse_host: http://localhost:3000
 
 security:
   access_levels: [public, internal, confidential]   # from least to most restricted

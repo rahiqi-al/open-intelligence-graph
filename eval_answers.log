@@ -1,0 +1,49 @@
+nohup: ignoring input
+HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5 "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3756.36it/s]
+HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5 "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8208.19it/s]
+HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-small-en-v1.5/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+HTTP Request: HEAD https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L-6-v2 "HTTP/1.1 307 Temporary Redirect"
+HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/modules.json "HTTP/1.1 307 Temporary Redirect"
+HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/modules.json "HTTP/1.1 404 Not Found"
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|██████████| 105/105 [00:00<00:00, 5089.94it/s]
+HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L-6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L-6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+HTTP Request: POST http://localhost:11435/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST http://localhost:11435/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST http://localhost:11435/v1/chat/completions "HTTP/1.1 200 OK"
+[1/2] m01 status=ok {'faithfulness': 1.0, 'answer_relevancy': 0.0}
+HTTP Request: POST http://localhost:11435/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST http://localhost:11435/v1/chat/completions "HTTP/1.1 200 OK"
+HTTP Request: POST http://localhost:11435/v1/chat/completions "HTTP/1.1 200 OK"
+[2/2] m02 status=needs_review {'faithfulness': 0.0, 'answer_relevancy': 0.7908791263006201}
+
+2 answers judged by qwen2.5:3b
+
+  faithfulness           0.5
+  faithfulness_valid     2/2
+  answer_relevancy       0.3954
+  answer_relevancy_valid 2/2
+  citation_coverage      0.835
+  citation_supported     1.0
+  source_hit             1.0
+  answer_seconds         386.7
+  statuses               {'ok': 1, 'needs_review': 1}
+
+per question:
+  m01    ok            faithfulness=1.00  answer_relevancy=0.00  coverage=1.0  How does Self-RAG decide when to retrieve?
+  m02    needs_review  faithfulness=0.00  answer_relevancy=0.79  coverage=0.67  Which metrics can evaluate a RAG pipeline without human refe
+
+Langfuse: http://localhost:3000/traces
+saved /home/ali/Desktop/open-intelligence-graph/data/evaluation/results/answers_20261218_164757.json

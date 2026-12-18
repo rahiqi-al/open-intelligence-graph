@@ -13,6 +13,7 @@ import logging
 import textwrap
 
 from open_intelligence.agent import graph as agent_graph
+from open_intelligence.observability import tracing
 from open_intelligence.security import rbac, secure_answer
 
 
@@ -36,6 +37,8 @@ def main() -> None:
     result = secure_answer.ask(args.question, user, year_from=args.year_from, year_to=args.year_to,
                                use_graph=not args.no_graph, use_rerank=not args.no_rerank, cfg=cfg,
                                answer_fn=None if args.no_agent else agent_graph.answer_fn)
+    trace_id = tracing.trace_answer(result, user)
+    tracing.flush()
     if args.json:
         print(json.dumps(result.to_dict(), indent=2, default=str))
         return
@@ -70,6 +73,7 @@ def main() -> None:
     if result.llm:
         print(f"llm: {result.llm}")
     print(f"timings (s): {result.timings}")
+    print(f"langfuse: {tracing.trace_url(trace_id) or 'off (no LANGFUSE keys or langfuse_enabled: false)'}")
 
     if args.show_sources:
         print("\nSources given to the LLM:")

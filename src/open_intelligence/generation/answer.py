@@ -79,6 +79,8 @@ def answer(question: str, access_levels: list | None = None, year_from: int | No
         return result
 
     source_texts = [prompt.shorten(c.text, gen_cfg["max_chars_per_chunk"]) for c in chunks]
+    labels = [c.citation() for c in chunks]
+    reply = {**reply, "text": citations.remove_source_labels(reply["text"], labels)}
     check = citations.verify(reply["text"], source_texts, gen_cfg["min_support"])
     llm_seconds = reply.get("seconds") or 0
 
@@ -88,6 +90,7 @@ def answer(question: str, access_levels: list | None = None, year_from: int | No
                             {"role": "user", "content": prompt.REPAIR_PROMPT.format(n=len(chunks))}]
         try:
             second = chat(retry, gen_cfg)
+            second = {**second, "text": citations.remove_source_labels(second["text"], labels)}
             second_check = citations.verify(second["text"], source_texts, gen_cfg["min_support"])
             llm_seconds += second.get("seconds") or 0
             if better(second_check, check):

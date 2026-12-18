@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "questions": 2,
+    "metrics": [
+      "faithfulness",
+      "answer_relevancy"
+    ],
+    "judge": "qwen2.5:3b",
+    "generator": "qwen2.5:3b"
+  },
+  "summary": {
+    "faithfulness": 0.25,
+    "faithfulness_valid": "2/2",
+    "answer_relevancy": 0.2371,
+    "answer_relevancy_valid": "2/2",
+    "citation_coverage": 1.0,
+    "citation_supported": 0.5,
+    "source_hit": 1.0,
+    "answer_seconds": 400.25,
+    "statuses": {
+      "needs_review": 2
+    }
+  }
+}
